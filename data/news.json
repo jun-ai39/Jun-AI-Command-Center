@@ -1,17 +1,8 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-28T03:16:28+00:00",
+  "updated_at": "2026-11-29T02:01:16+00:00",
   "source": "Official news RSS feeds",
   "items": [
-    {
-      "title": "米沿岸部で大雨と強風、広い範囲で停電　ニューヨークでは感謝祭パレードが初の延期",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cwdd13d25jvyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "north-america",
-      "published_at": "Sat, 28 Nov 2026 01:59:56 GMT"
-    },
     {
       "title": "カナダ最高裁、ケベック州の一部公務員による宗教的シンボルの着用禁止を支持",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
@@ -20,6 +11,15 @@
       "category": "世界情勢",
       "region": "north-america",
       "published_at": "Sat, 28 Nov 2026 01:57:34 GMT"
+    },
+    {
+      "title": "米沿岸部で大雨と強風、広い範囲で停電　ニューヨークでは感謝祭パレードが初の延期",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cwdd13d25jvyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "north-america",
+      "published_at": "Sat, 28 Nov 2026 01:59:56 GMT"
     },
     {
       "title": "ゼレンスキー氏、アメリカは中東に集中しすぎてロシアへの圧力不十分と　BBC単独インタビューで",
@@ -40,6 +40,15 @@
       "published_at": "Fri, 27 Nov 2026 02:28:33 GMT"
     },
     {
+      "title": "イギリスの若者、3人に1人は性交経験なし　「セクスティング」やポルノ視聴は半数以上",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c6074pvlep5po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "europe",
+      "published_at": "Fri, 27 Nov 2026 06:55:34 GMT"
+    },
+    {
       "title": "英列車内での刺傷事件の被告に有罪評決　計14人に対する殺人未遂罪",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
       "url": "https://www.bbc.com/japanese/articles/cwyvdn5mz4lvo?at_medium=RSS&at_campaign=rss",
@@ -56,15 +65,6 @@
       "category": "世界情勢",
       "region": "north-america",
       "published_at": "Fri, 27 Nov 2026 05:57:25 GMT"
-    },
-    {
-      "title": "イギリスの若者、3人に1人は性交経験なし　「セクスティング」やポルノ視聴は半数以上",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c6074pvlep5po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "europe",
-      "published_at": "Fri, 27 Nov 2026 06:55:34 GMT"
     },
     {
       "title": "ミャンマー大統領、ジェノサイド認定したICJ判決の一部には従わないと表明",

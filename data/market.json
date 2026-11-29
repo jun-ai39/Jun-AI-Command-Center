@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-28T03:16:39+00:00",
+  "updated_at": "2026-11-29T02:01:27+00:00",
   "stocks": [
     {
       "symbol": "^N225",
@@ -49,33 +49,33 @@
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 9564136.183666008,
+      "price": 9446258.467966767,
       "currency": "JPY",
-      "change_percent": -2.2622,
+      "change_percent": -1.56631,
       "decimals": 0
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 265423.24786551076,
+      "price": 261852.3316138527,
       "currency": "JPY",
-      "change_percent": -3.43402,
+      "change_percent": -1.64108,
       "decimals": 0
     },
     {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 151.48460517879462,
+      "price": 149.56341439571605,
       "currency": "JPY",
-      "change_percent": -1.17075,
+      "change_percent": -1.69526,
       "decimals": 2
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 11449.118379865127,
+      "price": 11234.237732715479,
       "currency": "JPY",
-      "change_percent": -1.1611,
+      "change_percent": -2.38206,
       "decimals": 0
     }
   ],
@@ -91,9 +91,9 @@
     {
       "symbol": "EUR/JPY",
       "name": "ユーロ円",
-      "price": 174.479,
+      "price": 174.4,
       "currency": "JPY",
-      "change_percent": 0.060215399084736373,
+      "change_percent": 0.014910479773366705,
       "decimals": 3
     }
   ],
@@ -123,10 +123,10 @@
   "sentiment": {
     "name": "Crypto Fear & Greed Index",
     "scope": "Bitcoin market sentiment",
-    "value": 10,
+    "value": 11,
     "classification": "Extreme Fear",
     "classification_ja": "極度の恐怖",
-    "observed_at": "2026-11-28T00:00:00+00:00",
+    "observed_at": "2026-11-29T00:00:00+00:00",
     "source": "Alternative.me"
   }
 }

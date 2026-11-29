@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T03:16:39+00:00",
+  "generated_at": "2026-11-29T02:01:27+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
@@ -36,11 +36,11 @@
     {
       "label": "暗号資産",
       "value": "上昇 0・下落 4・横ばい 0",
-      "detail": "最大変動：Ethereum -3.43%"
+      "detail": "最大変動：Solana -2.38%"
     },
     {
       "label": "市場心理",
-      "value": "10 / 100",
+      "value": "11 / 100",
       "detail": "極度の恐怖"
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは10（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは11（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-11-28T03:16:28+00:00",
-    "market": "2026-11-28T03:16:39+00:00"
+    "news": "2026-11-29T02:01:16+00:00",
+    "market": "2026-11-29T02:01:27+00:00"
   }
 }
