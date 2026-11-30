@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T02:01:27+00:00",
+  "generated_at": "2026-11-30T02:41:24+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
@@ -31,22 +31,22 @@
     {
       "label": "株式",
       "value": "上昇 5・下落 0・横ばい 0",
-      "detail": "最大変動：日経平均 +4.03%"
+      "detail": "最大変動：NYダウ +3.42%"
     },
     {
       "label": "暗号資産",
-      "value": "上昇 0・下落 4・横ばい 0",
-      "detail": "最大変動：Solana -2.38%"
+      "value": "上昇 4・下落 0・横ばい 0",
+      "detail": "最大変動：Solana +1.97%"
     },
     {
       "label": "市場心理",
-      "value": "11 / 100",
+      "value": "19 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "159.515 JPY",
-      "detail": "前日比 +0.37%"
+      "value": "159.402 JPY",
+      "detail": "前日比 +0.25%"
     }
   ],
   "watch_points": [
@@ -58,13 +58,13 @@
     },
     {
       "title": "株式市場の最大変動",
-      "detail": "日経平均が前日比+4.03%です。",
+      "detail": "NYダウが前日比+3.42%です。",
       "meta": "取得対象の中で絶対値が最大",
       "level": "alert"
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは11（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは19（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-11-29T02:01:16+00:00",
-    "market": "2026-11-29T02:01:27+00:00"
+    "news": "2026-11-30T02:41:12+00:00",
+    "market": "2026-11-30T02:41:23+00:00"
   }
 }
