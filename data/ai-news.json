@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-11-30",
+  "verified_at": "2026-12-01",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -21,6 +21,61 @@
     }
   ],
   "items": [
+    {
+      "id": "google-4fa80021a48c",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-01",
+      "category": "model",
+      "title_ja": "How agents are reshaping software engineering",
+      "original_title": "How agents are reshaping software engineering",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+    },
+    {
+      "id": "google-a5b261eb143a",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-01",
+      "category": "model",
+      "title_ja": "We're rolling out a new model training control for Search Services History.",
+      "original_title": "We're rolling out a new model training control for Search Services History.",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    },
+    {
+      "id": "openai-c342853d324f",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-11-30",
+      "category": "business",
+      "title_ja": "Netomi unlocks the agentic web for the enterprise",
+      "original_title": "Netomi unlocks the agentic web for the enterprise",
+      "summary_ja": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "url": "https://openai.com/business/customer-stories/netomi-2026"
+    },
+    {
+      "id": "openai-ed36a6f663dd",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-11-30",
+      "category": "safety",
+      "title_ja": "People must remain in control of the future",
+      "original_title": "People must remain in control of the future",
+      "summary_ja": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+    },
+    {
+      "id": "openai-a435f3dde9cf",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-11-30",
+      "category": "business",
+      "title_ja": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "original_title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "summary_ja": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+    },
     {
       "id": "google-e7f7857605a4",
       "source": "google",
@@ -88,17 +143,6 @@
       "url": "https://openai.com/business/customer-stories/intentful-dots"
     },
     {
-      "id": "openai-89a905d5eae9",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-11-24",
-      "category": "product",
-      "title_ja": "How iFood scales coding agents across 15,000 repositories",
-      "original_title": "How iFood scales coding agents across 15,000 repositories",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://openai.com/business/customer-stories/ifood"
-    },
-    {
       "id": "openai-a3c9028eefd6",
       "source": "openai",
       "source_name": "OpenAI",
@@ -108,6 +152,17 @@
       "original_title": "Clay helps sales teams win with Codex and ChatGPT",
       "summary_ja": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
+    },
+    {
+      "id": "openai-89a905d5eae9",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-11-24",
+      "category": "product",
+      "title_ja": "How iFood scales coding agents across 15,000 repositories",
+      "original_title": "How iFood scales coding agents across 15,000 repositories",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://openai.com/business/customer-stories/ifood"
     },
     {
       "id": "openai-b0689cf87ab5",
@@ -187,61 +242,6 @@
       "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
     },
     {
-      "id": "openai-1259b534687d",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-11-23",
-      "category": "model",
-      "title_ja": "Richpanel helps companies automate 50% of support in 30 days",
-      "original_title": "Richpanel helps companies automate 50% of support in 30 days",
-      "summary_ja": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support"
-    },
-    {
-      "id": "openai-1a10f1676d46",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-11-22",
-      "category": "model",
-      "title_ja": "Perplexity and Intelligence",
-      "original_title": "Perplexity and Intelligence",
-      "summary_ja": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "url": "https://openai.com/index/perplexity-and-intelligence"
-    },
-    {
-      "id": "google-8561578013c2",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-11-21",
-      "category": "model",
-      "title_ja": "Get your year-end tasks done with new Connected Apps.",
-      "original_title": "Get your year-end tasks done with new Connected Apps.",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/"
-    },
-    {
-      "id": "google-c3e6a3cdd219",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-11-21",
-      "category": "model",
-      "title_ja": "How Watch Duty is using Gemini to get wildfire alerts out faster",
-      "original_title": "How Watch Duty is using Gemini to get wildfire alerts out faster",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool/"
-    },
-    {
-      "id": "openai-7ad44f990f0c",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-11-20",
-      "category": "safety",
-      "title_ja": "Combatting adversarial distillation",
-      "original_title": "Combatting adversarial distillation",
-      "summary_ja": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "url": "https://openai.com/index/combatting-adversarial-distillation"
-    },
-    {
       "id": "anthropic-claude-for-teachers-2026-07-14",
       "source": "anthropic",
       "source_name": "Anthropic",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-11-30T02:41:13+00:00",
+  "updated_at": "2026-12-01T09:54:10+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",

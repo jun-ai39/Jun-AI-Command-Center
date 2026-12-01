@@ -1,88 +1,88 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-30T02:41:12+00:00",
+  "updated_at": "2026-12-01T09:54:09+00:00",
   "source": "Official news RSS feeds",
   "items": [
     {
-      "title": "カナダ最高裁、ケベック州の一部公務員による宗教的シンボルの着用禁止を支持",
+      "title": "金総書記、北京に到着　初の国賓訪問で習主席と会談へ",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c9kgmdgv7vpno?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/c3j4r1rd7xzro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "north-america",
-      "published_at": "Sat, 28 Nov 2026 01:57:34 GMT"
-    },
-    {
-      "title": "米沿岸部で大雨と強風、広い範囲で停電　ニューヨークでは感謝祭パレードが初の延期",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cwdd13d25jvyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "north-america",
-      "published_at": "Sat, 28 Nov 2026 01:59:56 GMT"
-    },
-    {
-      "title": "ゼレンスキー氏、アメリカは中東に集中しすぎてロシアへの圧力不十分と　BBC単独インタビューで",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cmj4rww1npreo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "middle-east",
-      "published_at": "Fri, 27 Nov 2026 01:56:33 GMT"
-    },
-    {
-      "title": "ゼレンスキー氏、トランプ氏とプーチン氏の「奇妙な」友情関係に言及　BBCのインタビューで",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/watch/cq782mm7l8jjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "north-america",
-      "published_at": "Fri, 27 Nov 2026 02:28:33 GMT"
-    },
-    {
-      "title": "イギリスの若者、3人に1人は性交経験なし　「セクスティング」やポルノ視聴は半数以上",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c6074pvlep5po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "europe",
-      "published_at": "Fri, 27 Nov 2026 06:55:34 GMT"
-    },
-    {
-      "title": "英列車内での刺傷事件の被告に有罪評決　計14人に対する殺人未遂罪",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cwyvdn5mz4lvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
+      "category": "外交",
       "region": "global",
-      "published_at": "Fri, 27 Nov 2026 08:13:12 GMT"
+      "published_at": "Tue, 01 Dec 2026 07:02:27 GMT"
     },
     {
-      "title": "米政府が「手違い」で中米に強制送還した男性、米国からスペインに到着　トランプ政権との争いに終止符",
+      "title": "フィリピンのドゥテルテ前大統領、人道に対する罪で無罪主張　ICCで初公判",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cm174nxw20qno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "north-america",
-      "published_at": "Fri, 27 Nov 2026 05:57:25 GMT"
-    },
-    {
-      "title": "ミャンマー大統領、ジェノサイド認定したICJ判決の一部には従わないと表明",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c6742dd74d4eo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cw80839ny9jyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
       "region": "asia",
-      "published_at": "Fri, 27 Nov 2026 02:20:34 GMT"
+      "published_at": "Tue, 01 Dec 2026 04:11:36 GMT"
     },
     {
-      "title": "米トランプ政権、中国や日本など14カ国・地域に新関税",
+      "title": "スペイン、右派勢力が連立協議へ　サンチェス首相は与党党首と議員を辞職",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cqn0dz6e7yg7o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cmx28pjj940do?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
-      "category": "経済",
-      "region": "japan",
-      "published_at": "Thu, 26 Nov 2026 03:07:45 GMT"
+      "category": "外交",
+      "region": "europe",
+      "published_at": "Tue, 01 Dec 2026 03:16:06 GMT"
+    },
+    {
+      "title": "米政府、中国でのビジネスリスクについて警告",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cj20q17xw11po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "asia",
+      "published_at": "Tue, 01 Dec 2026 05:18:15 GMT"
+    },
+    {
+      "title": "【解説】スペインの選挙は欧州にとって何を意味するのか",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cv0l37ynp49eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "europe",
+      "published_at": "Tue, 01 Dec 2026 04:18:40 GMT"
+    },
+    {
+      "title": "ロシア代表選手の入国を制限するカナダ、国際大会が次々と別の国へ　「残念」と関係者",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cmpw4vg0g5xwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "north-america",
+      "published_at": "Tue, 01 Dec 2026 07:13:32 GMT"
+    },
+    {
+      "title": "ウクライナ、ロシアの攻撃に関する報道制限する大統領令を発布、権利団体が批判",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cmx204z1n022o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "europe",
+      "published_at": "Tue, 01 Dec 2026 06:22:50 GMT"
+    },
+    {
+      "title": "バーナム英首相、新たなAI安全対策が必要と警告　来年のG20サミットでの合意目指す",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cm930d400pz7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "外交",
+      "region": "global",
+      "published_at": "Tue, 01 Dec 2026 05:18:18 GMT"
+    },
+    {
+      "title": "米連邦地裁、米軍基地乱射犯の死刑執行を一時差し止め　処刑の配信が中止された死刑囚",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cm205ed3y41wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Tue, 01 Dec 2026 04:08:12 GMT"
     }
   ]
 }
