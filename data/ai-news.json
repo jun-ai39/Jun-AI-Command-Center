@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-01",
+  "verified_at": "2026-12-03",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -21,6 +21,72 @@
     }
   ],
   "items": [
+    {
+      "id": "google-0bc0a1b6674a",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-03",
+      "category": "business",
+      "title_ja": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+      "original_title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+      "summary_ja": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/"
+    },
+    {
+      "id": "openai-02aec8b53abe",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-02",
+      "category": "model",
+      "title_ja": "Bringing dots to more people in ChatGPT",
+      "original_title": "Bringing dots to more people in ChatGPT",
+      "summary_ja": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    },
+    {
+      "id": "openai-0578a492dd71",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-02",
+      "category": "business",
+      "title_ja": "OpenAI and AWS expand partnership at re:Invent",
+      "original_title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary_ja": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+      "id": "google-1be1db19a66d",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-02",
+      "category": "product",
+      "title_ja": "Ask Family Link makes managing parental controls easier",
+      "original_title": "Ask Family Link makes managing parental controls easier",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/"
+    },
+    {
+      "id": "google-055d22012f22",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-02",
+      "category": "model",
+      "title_ja": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "original_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    },
+    {
+      "id": "google-ac72115cece7",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-02",
+      "category": "product",
+      "title_ja": "4 artists debut works from our first Dataland residency",
+      "original_title": "4 artists debut works from our first Dataland residency",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/"
+    },
     {
       "id": "google-4fa80021a48c",
       "source": "google",
@@ -132,15 +198,15 @@
       "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
     },
     {
-      "id": "openai-7e14b56be674",
+      "id": "openai-89a905d5eae9",
       "source": "openai",
       "source_name": "OpenAI",
       "published_at": "2026-11-24",
       "category": "product",
-      "title_ja": "How Intentful uses dots to make more time for growth",
-      "original_title": "How Intentful uses dots to make more time for growth",
-      "summary_ja": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots"
+      "title_ja": "How iFood scales coding agents across 15,000 repositories",
+      "original_title": "How iFood scales coding agents across 15,000 repositories",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://openai.com/business/customer-stories/ifood"
     },
     {
       "id": "openai-a3c9028eefd6",
@@ -154,26 +220,15 @@
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
     },
     {
-      "id": "openai-89a905d5eae9",
+      "id": "openai-7e14b56be674",
       "source": "openai",
       "source_name": "OpenAI",
       "published_at": "2026-11-24",
       "category": "product",
-      "title_ja": "How iFood scales coding agents across 15,000 repositories",
-      "original_title": "How iFood scales coding agents across 15,000 repositories",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://openai.com/business/customer-stories/ifood"
-    },
-    {
-      "id": "openai-b0689cf87ab5",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-11-24",
-      "category": "safety",
-      "title_ja": "OpenAI and Cisco introduce Shirudo",
-      "original_title": "OpenAI and Cisco introduce Shirudo",
-      "summary_ja": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "url": "https://openai.com/index/introducing-shirudo"
+      "title_ja": "How Intentful uses dots to make more time for growth",
+      "original_title": "How Intentful uses dots to make more time for growth",
+      "summary_ja": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots"
     },
     {
       "id": "google-796415acf152",
@@ -185,61 +240,6 @@
       "original_title": "Independent filmmakers in India bring big-screen stories to life with Google Flow.",
       "summary_ja": "詳細は公式記事で確認してください。",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow/"
-    },
-    {
-      "id": "google-28cc1ec33c3b",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-11-24",
-      "category": "model",
-      "title_ja": "See what 6 builders are making with Gemini 4 Hydrogen",
-      "original_title": "See what 6 builders are making with Gemini 4 Hydrogen",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/"
-    },
-    {
-      "id": "google-848257d8d5b2",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-11-24",
-      "category": "model",
-      "title_ja": "Here are 4 things you didn’t know you could do with Gemini Canvas.",
-      "original_title": "Here are 4 things you didn’t know you could do with Gemini Canvas.",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/"
-    },
-    {
-      "id": "google-d6fdac3c20f4",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-11-24",
-      "category": "product",
-      "title_ja": "A more tailored Google Search that’s uniquely yours",
-      "original_title": "A more tailored Google Search that’s uniquely yours",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
-    },
-    {
-      "id": "google-33079c28b3e1",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-11-24",
-      "category": "model",
-      "title_ja": "Introducing file slicing controls in the Gemini API",
-      "original_title": "Introducing file slicing controls in the Gemini API",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/"
-    },
-    {
-      "id": "openai-10878202550b",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-11-23",
-      "category": "business",
-      "title_ja": "Connected intelligence for in-house legal",
-      "original_title": "Connected intelligence for in-house legal",
-      "summary_ja": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
     },
     {
       "id": "anthropic-claude-for-teachers-2026-07-14",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-01T09:54:10+00:00",
+  "updated_at": "2026-12-02T16:46:06+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",

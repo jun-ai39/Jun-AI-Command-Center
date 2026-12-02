@@ -1,42 +1,42 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T09:54:20+00:00",
+  "generated_at": "2026-12-02T16:46:16+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "ロシア代表選手の入国を制限するカナダ、国際大会が次々と別の国へ　「残念」と関係者",
+      "title": "中国人男性が日本人女性を線路に突き落とした疑い、殺人容疑で捜査",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Tue, 01 Dec 2026 07:13:32 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cmpw4vg0g5xwo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Wed, 02 Dec 2026 09:28:23 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cm4gn99p8kjqo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "金総書記、北京に到着　初の国賓訪問で習主席と会談へ",
-      "category": "外交",
+      "title": "ドゥテルテ前大統領の弁護団、暗殺部隊は「民間伝承」とICCで主張",
+      "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Tue, 01 Dec 2026 07:02:27 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c3j4r1rd7xzro?at_medium=RSS&at_campaign=rss"
+      "published_at": "Wed, 02 Dec 2026 08:22:48 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cmd91zy9y2w2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "ウクライナ、ロシアの攻撃に関する報道制限する大統領令を発布、権利団体が批判",
-      "category": "紛争",
+      "title": "英チャンネル4、元BBC著名キャスターのインタビューを放映中止　2年前に未成年のわいせつ画像入手で有罪",
+      "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Tue, 01 Dec 2026 06:22:50 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cmx204z1n022o?at_medium=RSS&at_campaign=rss"
+      "published_at": "Wed, 02 Dec 2026 07:49:51 GMT",
+      "url": "https://www.bbc.com/japanese/articles/ckvg2jqjlyw5o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
     {
       "label": "株式",
       "value": "上昇 5・下落 0・横ばい 0",
-      "detail": "最大変動：NASDAQ総合 +8.23%"
+      "detail": "最大変動：日経平均 +5.45%"
     },
     {
       "label": "暗号資産",
-      "value": "上昇 4・下落 0・横ばい 0",
-      "detail": "最大変動：Ethereum +3.41%"
+      "value": "上昇 0・下落 4・横ばい 0",
+      "detail": "最大変動：XRP -1.49%"
     },
     {
       "label": "市場心理",
@@ -45,20 +45,20 @@
     },
     {
       "label": "ドル円",
-      "value": "159.812 JPY",
-      "detail": "前日比 +0.35%"
+      "value": "160.960 JPY",
+      "detail": "前日比 +1.10%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "ロシア代表選手の入国を制限するカナダ、国際大会が次々と別の国へ　「残念」と関係者",
+      "detail": "中国人男性が日本人女性を線路に突き落とした疑い、殺人容疑で捜査",
       "meta": "世界情勢・BBC News 日本語",
       "level": "normal"
     },
     {
       "title": "株式市場の最大変動",
-      "detail": "NASDAQ総合が前日比+8.23%です。",
+      "detail": "日経平均が前日比+5.45%です。",
       "meta": "取得対象の中で絶対値が最大",
       "level": "alert"
     },
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-01T09:54:09+00:00",
-    "market": "2026-12-01T09:54:20+00:00"
+    "news": "2026-12-02T16:46:06+00:00",
+    "market": "2026-12-02T16:46:16+00:00"
   }
 }

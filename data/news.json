@@ -1,88 +1,88 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-01T09:54:09+00:00",
+  "updated_at": "2026-12-02T16:46:06+00:00",
   "source": "Official news RSS feeds",
   "items": [
     {
-      "title": "金総書記、北京に到着　初の国賓訪問で習主席と会談へ",
+      "title": "「世界で最も偉大な投資家」バフェット氏が死去　財産寄付を誓った米富豪",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c3j4r1rd7xzro?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/ckedqx2j34qjo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
-      "category": "外交",
+      "category": "世界情勢",
       "region": "global",
-      "published_at": "Tue, 01 Dec 2026 07:02:27 GMT"
+      "published_at": "Wed, 02 Dec 2026 02:44:56 GMT"
     },
     {
-      "title": "フィリピンのドゥテルテ前大統領、人道に対する罪で無罪主張　ICCで初公判",
+      "title": "イギリスの名優サー・マイケル・ケインが死去、93歳　100本以上の映画に出演",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cw80839ny9jyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "asia",
-      "published_at": "Tue, 01 Dec 2026 04:11:36 GMT"
-    },
-    {
-      "title": "スペイン、右派勢力が連立協議へ　サンチェス首相は与党党首と議員を辞職",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cmx28pjj940do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "外交",
-      "region": "europe",
-      "published_at": "Tue, 01 Dec 2026 03:16:06 GMT"
-    },
-    {
-      "title": "米政府、中国でのビジネスリスクについて警告",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cj20q17xw11po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "asia",
-      "published_at": "Tue, 01 Dec 2026 05:18:15 GMT"
-    },
-    {
-      "title": "【解説】スペインの選挙は欧州にとって何を意味するのか",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cv0l37ynp49eo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/crp3e9lwklq5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
       "region": "europe",
-      "published_at": "Tue, 01 Dec 2026 04:18:40 GMT"
+      "published_at": "Wed, 02 Dec 2026 05:11:01 GMT"
     },
     {
-      "title": "ロシア代表選手の入国を制限するカナダ、国際大会が次々と別の国へ　「残念」と関係者",
+      "title": "ドゥテルテ前大統領の弁護団、暗殺部隊は「民間伝承」とICCで主張",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cmpw4vg0g5xwo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cmd91zy9y2w2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
-      "region": "north-america",
-      "published_at": "Tue, 01 Dec 2026 07:13:32 GMT"
+      "region": "global",
+      "published_at": "Wed, 02 Dec 2026 08:22:48 GMT"
     },
     {
-      "title": "ウクライナ、ロシアの攻撃に関する報道制限する大統領令を発布、権利団体が批判",
+      "title": "金総書記の中国訪問、習国家主席は「揺るぎない支持」を表明",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cmx204z1n022o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cmewvjdp5n1wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "asia",
+      "published_at": "Wed, 02 Dec 2026 01:14:29 GMT"
+    },
+    {
+      "title": "ヨルダン川西岸の2教会に放火、イスラエル過激派か　米大使は「忌まわしい行為」と非難",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c6y0xpqnd27lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "middle-east",
+      "published_at": "Wed, 02 Dec 2026 05:54:41 GMT"
+    },
+    {
+      "title": "英チャンネル4、元BBC著名キャスターのインタビューを放映中止　2年前に未成年のわいせつ画像入手で有罪",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/ckvg2jqjlyw5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Wed, 02 Dec 2026 07:49:51 GMT"
+    },
+    {
+      "title": "中国人男性が日本人女性を線路に突き落とした疑い、殺人容疑で捜査",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cm4gn99p8kjqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "japan",
+      "published_at": "Wed, 02 Dec 2026 09:28:23 GMT"
+    },
+    {
+      "title": "「すすとがれきだらけ」　イスラエル人入植者が放火した疑いの教会内部、BBC記者が報告",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/watch/cmjeqzkyk3qlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "middle-east",
+      "published_at": "Wed, 02 Dec 2026 06:49:16 GMT"
+    },
+    {
+      "title": "国連、イスラエルとヒズボラが「戦争犯罪」の可能性と　レバノンでの戦闘で",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/credqx51024lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "紛争",
-      "region": "europe",
-      "published_at": "Tue, 01 Dec 2026 06:22:50 GMT"
-    },
-    {
-      "title": "バーナム英首相、新たなAI安全対策が必要と警告　来年のG20サミットでの合意目指す",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cm930d400pz7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "外交",
-      "region": "global",
-      "published_at": "Tue, 01 Dec 2026 05:18:18 GMT"
-    },
-    {
-      "title": "米連邦地裁、米軍基地乱射犯の死刑執行を一時差し止め　処刑の配信が中止された死刑囚",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cm205ed3y41wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Tue, 01 Dec 2026 04:08:12 GMT"
+      "region": "middle-east",
+      "published_at": "Wed, 02 Dec 2026 04:32:40 GMT"
     }
   ]
 }
