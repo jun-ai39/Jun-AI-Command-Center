@@ -1,70 +1,70 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T16:46:16+00:00",
+  "generated_at": "2026-12-03T20:58:52+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "中国人男性が日本人女性を線路に突き落とした疑い、殺人容疑で捜査",
+      "title": "米カリフォルニア州、俳優ジョン・ウェイン氏の名前を空港名から外すと　トランプ氏は反発",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Wed, 02 Dec 2026 09:28:23 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cm4gn99p8kjqo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Thu, 03 Dec 2026 08:34:34 GMT",
+      "url": "https://www.bbc.com/japanese/articles/c65y1x358vnyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "ドゥテルテ前大統領の弁護団、暗殺部隊は「民間伝承」とICCで主張",
+      "title": "英議会、敷地内のスマートグラス禁止へ　セキュリティー上の懸念から",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Wed, 02 Dec 2026 08:22:48 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cmd91zy9y2w2o?at_medium=RSS&at_campaign=rss"
+      "published_at": "Thu, 03 Dec 2026 08:20:44 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cm62prlg6x7ro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "英チャンネル4、元BBC著名キャスターのインタビューを放映中止　2年前に未成年のわいせつ画像入手で有罪",
+      "title": "ノーベル平和賞委員長、「異例」の再任なし　任期満了で年末退任",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Wed, 02 Dec 2026 07:49:51 GMT",
-      "url": "https://www.bbc.com/japanese/articles/ckvg2jqjlyw5o?at_medium=RSS&at_campaign=rss"
+      "published_at": "Thu, 03 Dec 2026 07:34:05 GMT",
+      "url": "https://www.bbc.com/japanese/articles/c6vg2px2580ro?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
     {
       "label": "株式",
       "value": "上昇 5・下落 0・横ばい 0",
-      "detail": "最大変動：日経平均 +5.45%"
+      "detail": "最大変動：NASDAQ総合 +5.03%"
     },
     {
       "label": "暗号資産",
       "value": "上昇 0・下落 4・横ばい 0",
-      "detail": "最大変動：XRP -1.49%"
+      "detail": "最大変動：Bitcoin -12.04%"
     },
     {
       "label": "市場心理",
-      "value": "12 / 100",
+      "value": "13 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "160.960 JPY",
-      "detail": "前日比 +1.10%"
+      "value": "160.849 JPY",
+      "detail": "前日比 +0.98%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "中国人男性が日本人女性を線路に突き落とした疑い、殺人容疑で捜査",
+      "detail": "米カリフォルニア州、俳優ジョン・ウェイン氏の名前を空港名から外すと　トランプ氏は反発",
       "meta": "世界情勢・BBC News 日本語",
       "level": "normal"
     },
     {
       "title": "株式市場の最大変動",
-      "detail": "日経平均が前日比+5.45%です。",
+      "detail": "NASDAQ総合が前日比+5.03%です。",
       "meta": "取得対象の中で絶対値が最大",
       "level": "alert"
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは12（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは13（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-02T16:46:06+00:00",
-    "market": "2026-12-02T16:46:16+00:00"
+    "news": "2026-12-03T20:58:42+00:00",
+    "market": "2026-12-03T20:58:52+00:00"
   }
 }
