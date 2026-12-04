@@ -1,58 +1,58 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T20:58:52+00:00",
+  "generated_at": "2026-12-04T10:38:32+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "米カリフォルニア州、俳優ジョン・ウェイン氏の名前を空港名から外すと　トランプ氏は反発",
+      "title": "テクノロジー大手、セキュリティー強化を緊急呼びかけ　AIが暗号技術を脅かす恐れめぐり",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Thu, 03 Dec 2026 08:34:34 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c65y1x358vnyo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Fri, 04 Dec 2026 06:58:53 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cm9w9xny0pzeo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "英議会、敷地内のスマートグラス禁止へ　セキュリティー上の懸念から",
-      "category": "世界情勢",
+      "title": "英閣僚、予備の銀行口座開設を国民に推奨　金融機関へのサイバー攻撃に備え",
+      "category": "紛争",
       "source": "BBC News 日本語",
-      "published_at": "Thu, 03 Dec 2026 08:20:44 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cm62prlg6x7ro?at_medium=RSS&at_campaign=rss"
+      "published_at": "Fri, 04 Dec 2026 05:32:18 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cmj4rlvgv72zo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "ノーベル平和賞委員長、「異例」の再任なし　任期満了で年末退任",
+      "title": "中国当局、人間と人型ロボットの「過剰な感情的交友」を規制へ",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Thu, 03 Dec 2026 07:34:05 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c6vg2px2580ro?at_medium=RSS&at_campaign=rss"
+      "published_at": "Fri, 04 Dec 2026 04:49:01 GMT",
+      "url": "https://www.bbc.com/japanese/articles/c6eq4z188jvpo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
     {
       "label": "株式",
-      "value": "上昇 5・下落 0・横ばい 0",
+      "value": "上昇 4・下落 1・横ばい 0",
       "detail": "最大変動：NASDAQ総合 +5.03%"
     },
     {
       "label": "暗号資産",
-      "value": "上昇 0・下落 4・横ばい 0",
-      "detail": "最大変動：Bitcoin -12.04%"
+      "value": "上昇 2・下落 2・横ばい 0",
+      "detail": "最大変動：XRP -6.93%"
     },
     {
       "label": "市場心理",
-      "value": "13 / 100",
+      "value": "6 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "160.849 JPY",
-      "detail": "前日比 +0.98%"
+      "value": "160.993 JPY",
+      "detail": "前日比 +0.90%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "米カリフォルニア州、俳優ジョン・ウェイン氏の名前を空港名から外すと　トランプ氏は反発",
+      "detail": "テクノロジー大手、セキュリティー強化を緊急呼びかけ　AIが暗号技術を脅かす恐れめぐり",
       "meta": "世界情勢・BBC News 日本語",
       "level": "normal"
     },
@@ -64,7 +64,7 @@
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは13（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは6（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-03T20:58:42+00:00",
-    "market": "2026-12-03T20:58:52+00:00"
+    "news": "2026-12-04T10:38:22+00:00",
+    "market": "2026-12-04T10:38:32+00:00"
   }
 }

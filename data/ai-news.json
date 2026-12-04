@@ -44,6 +44,17 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
     },
     {
+      "id": "google-d6b6a32a1b44",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-04",
+      "category": "product",
+      "title_ja": "The latest AI news we announced in November 2026",
+      "original_title": "The latest AI news we announced in November 2026",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    },
+    {
       "id": "google-386eb6589a3d",
       "source": "google",
       "source_name": "Google",
@@ -119,6 +130,17 @@
       "original_title": "3 Gemini holiday trends — and prompts to try",
       "summary_ja": "詳細は公式記事で確認してください。",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+    },
+    {
+      "id": "google-84348ed19200",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-03",
+      "category": "safety",
+      "title_ja": "Supporting the U.S. government's guidance on post-quantum cryptography",
+      "original_title": "Supporting the U.S. government's guidance on post-quantum cryptography",
+      "summary_ja": "We've long said that the sooner organizations switch to post-quantum cryptography, the safer they’ll be. We’ve been championing this transition since 2015 — and we accel…",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/"
     },
     {
       "id": "google-7f006054e4be",
@@ -220,28 +242,6 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
     },
     {
-      "id": "google-ac72115cece7",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-02",
-      "category": "product",
-      "title_ja": "4 artists debut works from our first Dataland residency",
-      "original_title": "4 artists debut works from our first Dataland residency",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/"
-    },
-    {
-      "id": "google-1be1db19a66d",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-02",
-      "category": "product",
-      "title_ja": "Ask Family Link makes managing parental controls easier",
-      "original_title": "Ask Family Link makes managing parental controls easier",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/"
-    },
-    {
       "id": "anthropic-claude-for-teachers-2026-07-14",
       "source": "anthropic",
       "source_name": "Anthropic",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-03T20:58:42+00:00",
+  "updated_at": "2026-12-04T10:38:22+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",

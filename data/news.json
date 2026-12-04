@@ -1,16 +1,61 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-03T20:58:42+00:00",
+  "updated_at": "2026-12-04T10:38:22+00:00",
   "source": "Official news RSS feeds",
   "items": [
     {
-      "title": "ロシアがウクライナ各地を攻撃、25人死亡と　ドイツ大使館も損傷",
+      "title": "エヌビディアのフアンCEO、AIチップが中国に密輸されたと証言　米上院公聴会",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cm98xjydrx1go?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cq3dgmnxgx0jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "asia",
+      "published_at": "Fri, 04 Dec 2026 03:28:15 GMT"
+    },
+    {
+      "title": "史上最強のエルニーニョ、12月～来年1月にピーク　世界の気温を過去最高に押し上げると国連予測",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c9e85rrzvjk2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Fri, 04 Dec 2026 04:15:21 GMT"
+    },
+    {
+      "title": "中国当局、人間と人型ロボットの「過剰な感情的交友」を規制へ",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c6eq4z188jvpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "asia",
+      "published_at": "Fri, 04 Dec 2026 04:49:01 GMT"
+    },
+    {
+      "title": "テクノロジー大手、セキュリティー強化を緊急呼びかけ　AIが暗号技術を脅かす恐れめぐり",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cm9w9xny0pzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Fri, 04 Dec 2026 06:58:53 GMT"
+    },
+    {
+      "title": "ネパール、行方不明だった約4000人の死亡を追加認定　8月の土石流",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/ckvg2pvgp0qdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Fri, 04 Dec 2026 02:42:08 GMT"
+    },
+    {
+      "title": "英閣僚、予備の銀行口座開設を国民に推奨　金融機関へのサイバー攻撃に備え",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cmj4rlvgv72zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "紛争",
-      "region": "europe",
-      "published_at": "Thu, 03 Dec 2026 05:40:16 GMT"
+      "region": "global",
+      "published_at": "Fri, 04 Dec 2026 05:32:18 GMT"
     },
     {
       "title": "ルビオ米国務長官、ウクライナの戦争が他国に波及する危険を警告",
@@ -31,24 +76,6 @@
       "published_at": "Thu, 03 Dec 2026 07:34:05 GMT"
     },
     {
-      "title": "パラグアイの前ファーストレディ、資金洗浄罪などで訴追",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cwkgmlgz60jdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Thu, 03 Dec 2026 03:05:51 GMT"
-    },
-    {
-      "title": "エヌビディアのフアンCEOは「わざと見ていない」印象だと共和党議員、ホワイトハウスとの密接な関係も明らかに",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cq39gpgw2kdpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Thu, 03 Dec 2026 05:15:12 GMT"
-    },
-    {
       "title": "英議会、敷地内のスマートグラス禁止へ　セキュリティー上の懸念から",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
       "url": "https://www.bbc.com/japanese/articles/cm62prlg6x7ro?at_medium=RSS&at_campaign=rss",
@@ -56,33 +83,6 @@
       "category": "世界情勢",
       "region": "global",
       "published_at": "Thu, 03 Dec 2026 08:20:44 GMT"
-    },
-    {
-      "title": "米カリフォルニア州、俳優ジョン・ウェイン氏の名前を空港名から外すと　トランプ氏は反発",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c65y1x358vnyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "north-america",
-      "published_at": "Thu, 03 Dec 2026 08:34:34 GMT"
-    },
-    {
-      "title": "米軍基地乱射犯の死刑、控訴裁の決定受け5日に執行へ　弁護団は停止求め上告の方針",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cq62p32jl2vvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Thu, 03 Dec 2026 04:43:19 GMT"
-    },
-    {
-      "title": "ハリー英王子とメガン妃、政府委員会が追加の警察警備を却下",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cm2kl9j707xjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Thu, 03 Dec 2026 06:59:22 GMT"
     }
   ]
 }
