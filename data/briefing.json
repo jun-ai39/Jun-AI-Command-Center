@@ -1,70 +1,70 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T10:38:32+00:00",
+  "generated_at": "2026-12-05T02:53:17+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
+    {
+      "title": "英仏首脳の偽の電話記録、日本語で浮上　ロシアはなぜ大ごとにしているのか",
+      "category": "外交",
+      "source": "BBC News 日本語",
+      "published_at": "Sat, 05 Dec 2026 02:47:35 GMT",
+      "url": "https://www.bbc.com/japanese/articles/c6qx5ylyv0g5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "米最高裁、米軍基地乱射の死刑囚の刑執行を差し止めない判断",
+      "category": "世界情勢",
+      "source": "BBC News 日本語",
+      "published_at": "Sat, 05 Dec 2026 01:51:21 GMT",
+      "url": "https://www.bbc.com/japanese/articles/crvg25we46e2o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "テクノロジー大手、セキュリティー強化を緊急呼びかけ　AIが暗号技術を脅かす恐れめぐり",
       "category": "世界情勢",
       "source": "BBC News 日本語",
       "published_at": "Fri, 04 Dec 2026 06:58:53 GMT",
       "url": "https://www.bbc.com/japanese/articles/cm9w9xny0pzeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "英閣僚、予備の銀行口座開設を国民に推奨　金融機関へのサイバー攻撃に備え",
-      "category": "紛争",
-      "source": "BBC News 日本語",
-      "published_at": "Fri, 04 Dec 2026 05:32:18 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cmj4rlvgv72zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "中国当局、人間と人型ロボットの「過剰な感情的交友」を規制へ",
-      "category": "世界情勢",
-      "source": "BBC News 日本語",
-      "published_at": "Fri, 04 Dec 2026 04:49:01 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c6eq4z188jvpo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
     {
       "label": "株式",
-      "value": "上昇 4・下落 1・横ばい 0",
-      "detail": "最大変動：NASDAQ総合 +5.03%"
+      "value": "上昇 2・下落 2・横ばい 1",
+      "detail": "最大変動：TOPIX連動ETF（参考値） +0.69%"
     },
     {
       "label": "暗号資産",
-      "value": "上昇 2・下落 2・横ばい 0",
-      "detail": "最大変動：XRP -6.93%"
+      "value": "上昇 0・下落 4・横ばい 0",
+      "detail": "最大変動：Solana -18.22%"
     },
     {
       "label": "市場心理",
-      "value": "6 / 100",
+      "value": "9 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "160.993 JPY",
-      "detail": "前日比 +0.90%"
+      "value": "160.706 JPY",
+      "detail": "前日比 +0.72%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "テクノロジー大手、セキュリティー強化を緊急呼びかけ　AIが暗号技術を脅かす恐れめぐり",
-      "meta": "世界情勢・BBC News 日本語",
+      "detail": "英仏首脳の偽の電話記録、日本語で浮上　ロシアはなぜ大ごとにしているのか",
+      "meta": "外交・BBC News 日本語",
       "level": "normal"
     },
     {
       "title": "株式市場の最大変動",
-      "detail": "NASDAQ総合が前日比+5.03%です。",
+      "detail": "TOPIX連動ETF（参考値）が前日比+0.69%です。",
       "meta": "取得対象の中で絶対値が最大",
-      "level": "alert"
+      "level": "normal"
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは6（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは9（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-04T10:38:22+00:00",
-    "market": "2026-12-04T10:38:32+00:00"
+    "news": "2026-12-05T02:53:06+00:00",
+    "market": "2026-12-05T02:53:17+00:00"
   }
 }

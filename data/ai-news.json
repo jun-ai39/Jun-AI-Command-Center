@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-04",
+  "verified_at": "2026-12-05",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -21,6 +21,28 @@
     }
   ],
   "items": [
+    {
+      "id": "openai-7dd96501f27b",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-05",
+      "category": "education",
+      "title_ja": "Expanding AI access for California’s public servants",
+      "original_title": "Expanding AI access for California’s public servants",
+      "summary_ja": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "id": "openai-d5586bff1aad",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-04",
+      "category": "product",
+      "title_ja": "Sierra completes 3 months of work in 2 days with Codex",
+      "original_title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary_ja": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    },
     {
       "id": "google-b6f5b4ce5edc",
       "source": "google",
@@ -209,28 +231,6 @@
       "url": "https://openai.com/business/customer-stories/godaddy"
     },
     {
-      "id": "openai-b0b0d8a03e09",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-02",
-      "category": "model",
-      "title_ja": "Momentic builds software tests that adapt as products change",
-      "original_title": "Momentic builds software tests that adapt as products change",
-      "summary_ja": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "url": "https://openai.com/business/customer-stories/momentic"
-    },
-    {
-      "id": "openai-02aec8b53abe",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-02",
-      "category": "model",
-      "title_ja": "Bringing dots to more people in ChatGPT",
-      "original_title": "Bringing dots to more people in ChatGPT",
-      "summary_ja": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-    },
-    {
       "id": "google-055d22012f22",
       "source": "google",
       "source_name": "Google",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-04T10:38:22+00:00",
+  "updated_at": "2026-12-05T02:53:06+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",

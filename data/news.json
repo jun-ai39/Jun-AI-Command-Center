@@ -1,8 +1,26 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-04T10:38:22+00:00",
+  "updated_at": "2026-12-05T02:53:06+00:00",
   "source": "Official news RSS feeds",
   "items": [
+    {
+      "title": "米最高裁、米軍基地乱射の死刑囚の刑執行を差し止めない判断",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/crvg25we46e2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Sat, 05 Dec 2026 01:51:21 GMT"
+    },
+    {
+      "title": "英仏首脳の偽の電話記録、日本語で浮上　ロシアはなぜ大ごとにしているのか",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c6qx5ylyv0g5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "外交",
+      "region": "japan",
+      "published_at": "Sat, 05 Dec 2026 02:47:35 GMT"
+    },
     {
       "title": "エヌビディアのフアンCEO、AIチップが中国に密輸されたと証言　米上院公聴会",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
@@ -65,24 +83,6 @@
       "category": "紛争",
       "region": "north-america",
       "published_at": "Thu, 03 Dec 2026 07:04:01 GMT"
-    },
-    {
-      "title": "ノーベル平和賞委員長、「異例」の再任なし　任期満了で年末退任",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c6vg2px2580ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Thu, 03 Dec 2026 07:34:05 GMT"
-    },
-    {
-      "title": "英議会、敷地内のスマートグラス禁止へ　セキュリティー上の懸念から",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cm62prlg6x7ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Thu, 03 Dec 2026 08:20:44 GMT"
     }
   ]
 }
