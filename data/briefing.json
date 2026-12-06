@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T02:53:17+00:00",
+  "generated_at": "2026-12-06T02:18:45+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "英仏首脳の偽の電話記録、日本語で浮上　ロシアはなぜ大ごとにしているのか",
+      "title": "米軍、基地襲撃の死刑囚に銃殺刑を執行",
+      "category": "世界情勢",
+      "source": "BBC News 日本語",
+      "published_at": "Sun, 06 Dec 2026 00:58:55 GMT",
+      "url": "https://www.bbc.com/japanese/articles/ck9d7nnxzgvyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "英仏、両国首脳の偽の電話記録めぐるロシアの主張を一蹴　「最低を更新」",
       "category": "外交",
       "source": "BBC News 日本語",
-      "published_at": "Sat, 05 Dec 2026 02:47:35 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c6qx5ylyv0g5o?at_medium=RSS&at_campaign=rss"
+      "published_at": "Sat, 05 Dec 2026 05:02:03 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cr1ew9lwe1ngo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "米最高裁、米軍基地乱射の死刑囚の刑執行を差し止めない判断",
+      "title": "ロシアの核開発施設で爆発、職員5人死亡　放射線量は正常と当局",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Sat, 05 Dec 2026 01:51:21 GMT",
-      "url": "https://www.bbc.com/japanese/articles/crvg25we46e2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "テクノロジー大手、セキュリティー強化を緊急呼びかけ　AIが暗号技術を脅かす恐れめぐり",
-      "category": "世界情勢",
-      "source": "BBC News 日本語",
-      "published_at": "Fri, 04 Dec 2026 06:58:53 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cm9w9xny0pzeo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Sat, 05 Dec 2026 04:16:07 GMT",
+      "url": "https://www.bbc.com/japanese/articles/c6vg2jr7e40no?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
@@ -35,12 +35,12 @@
     },
     {
       "label": "暗号資産",
-      "value": "上昇 0・下落 4・横ばい 0",
-      "detail": "最大変動：Solana -18.22%"
+      "value": "上昇 2・下落 2・横ばい 0",
+      "detail": "最大変動：Solana +4.40%"
     },
     {
       "label": "市場心理",
-      "value": "9 / 100",
+      "value": "8 / 100",
       "detail": "極度の恐怖"
     },
     {
@@ -52,8 +52,8 @@
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "英仏首脳の偽の電話記録、日本語で浮上　ロシアはなぜ大ごとにしているのか",
-      "meta": "外交・BBC News 日本語",
+      "detail": "米軍、基地襲撃の死刑囚に銃殺刑を執行",
+      "meta": "世界情勢・BBC News 日本語",
       "level": "normal"
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは9（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは8（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-05T02:53:06+00:00",
-    "market": "2026-12-05T02:53:17+00:00"
+    "news": "2026-12-06T02:18:34+00:00",
+    "market": "2026-12-06T02:18:45+00:00"
   }
 }

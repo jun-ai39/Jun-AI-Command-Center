@@ -1,8 +1,35 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-05T02:53:06+00:00",
+  "updated_at": "2026-12-06T02:18:34+00:00",
   "source": "Official news RSS feeds",
   "items": [
+    {
+      "title": "米軍、基地襲撃の死刑囚に銃殺刑を執行",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/ck9d7nnxzgvyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Sun, 06 Dec 2026 00:58:55 GMT"
+    },
+    {
+      "title": "米地裁、トランプ氏の元補佐官ボルトン氏に禁錮6カ月　機密を不法保持",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cv62pg4l865jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "north-america",
+      "published_at": "Sat, 05 Dec 2026 03:38:51 GMT"
+    },
+    {
+      "title": "ロシアの核開発施設で爆発、職員5人死亡　放射線量は正常と当局",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c6vg2jr7e40no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "europe",
+      "published_at": "Sat, 05 Dec 2026 04:16:07 GMT"
+    },
     {
       "title": "米最高裁、米軍基地乱射の死刑囚の刑執行を差し止めない判断",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
@@ -11,6 +38,15 @@
       "category": "世界情勢",
       "region": "global",
       "published_at": "Sat, 05 Dec 2026 01:51:21 GMT"
+    },
+    {
+      "title": "英仏、両国首脳の偽の電話記録めぐるロシアの主張を一蹴　「最低を更新」",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cr1ew9lwe1ngo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "外交",
+      "region": "europe",
+      "published_at": "Sat, 05 Dec 2026 05:02:03 GMT"
     },
     {
       "title": "英仏首脳の偽の電話記録、日本語で浮上　ロシアはなぜ大ごとにしているのか",
@@ -47,42 +83,6 @@
       "category": "世界情勢",
       "region": "asia",
       "published_at": "Fri, 04 Dec 2026 04:49:01 GMT"
-    },
-    {
-      "title": "テクノロジー大手、セキュリティー強化を緊急呼びかけ　AIが暗号技術を脅かす恐れめぐり",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cm9w9xny0pzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Fri, 04 Dec 2026 06:58:53 GMT"
-    },
-    {
-      "title": "ネパール、行方不明だった約4000人の死亡を追加認定　8月の土石流",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/ckvg2pvgp0qdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Fri, 04 Dec 2026 02:42:08 GMT"
-    },
-    {
-      "title": "英閣僚、予備の銀行口座開設を国民に推奨　金融機関へのサイバー攻撃に備え",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cmj4rlvgv72zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "global",
-      "published_at": "Fri, 04 Dec 2026 05:32:18 GMT"
-    },
-    {
-      "title": "ルビオ米国務長官、ウクライナの戦争が他国に波及する危険を警告",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/crn4k2982nypo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "north-america",
-      "published_at": "Thu, 03 Dec 2026 07:04:01 GMT"
     }
   ]
 }

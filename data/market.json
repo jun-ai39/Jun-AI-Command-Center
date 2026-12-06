@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-05T02:53:17+00:00",
+  "updated_at": "2026-12-06T02:18:45+00:00",
   "stocks": [
     {
       "symbol": "^N225",
@@ -49,33 +49,33 @@
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 7018792.149015391,
+      "price": 7001158.565846493,
       "currency": "JPY",
-      "change_percent": -15.8076,
+      "change_percent": -1.98652,
       "decimals": 0
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 220690.451842684,
+      "price": 218440.51959574272,
       "currency": "JPY",
-      "change_percent": -13.61256,
+      "change_percent": -2.52859,
       "decimals": 0
     },
     {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 115.11124647844893,
+      "price": 119.53883480573005,
       "currency": "JPY",
-      "change_percent": -15.78532,
+      "change_percent": 2.37589,
       "decimals": 2
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 8950.393904537152,
+      "price": 9456.624793827492,
       "currency": "JPY",
-      "change_percent": -18.22197,
+      "change_percent": 4.40405,
       "decimals": 0
     }
   ],
@@ -91,9 +91,9 @@
     {
       "symbol": "EUR/JPY",
       "name": "ユーロ円",
-      "price": 173.996,
+      "price": 173.25,
       "currency": "JPY",
-      "change_percent": -0.2613899525370812,
+      "change_percent": -0.6890147433104797,
       "decimals": 3
     }
   ],
@@ -101,17 +101,17 @@
     {
       "symbol": "GOLD",
       "name": "金先物",
-      "price": 3820.1,
+      "price": 3783.3,
       "currency": "USD",
-      "change_percent": 4.209176714496146,
+      "change_percent": 3.2053030716351136,
       "decimals": 2
     },
     {
       "symbol": "WTI",
       "name": "WTI原油先物",
-      "price": 83.07,
+      "price": 83.15,
       "currency": "USD",
-      "change_percent": 0.8131067961164896,
+      "change_percent": 0.9101941747572815,
       "decimals": 2
     }
   ],
@@ -123,10 +123,10 @@
   "sentiment": {
     "name": "Crypto Fear & Greed Index",
     "scope": "Bitcoin market sentiment",
-    "value": 9,
+    "value": 8,
     "classification": "Extreme Fear",
     "classification_ja": "極度の恐怖",
-    "observed_at": "2026-12-05T00:00:00+00:00",
+    "observed_at": "2026-12-06T00:00:00+00:00",
     "source": "Alternative.me"
   }
 }

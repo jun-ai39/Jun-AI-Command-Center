@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-05",
+  "verified_at": "2026-12-06",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -21,6 +21,17 @@
     }
   ],
   "items": [
+    {
+      "id": "openai-4f74d0be6288",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-05",
+      "category": "safety",
+      "title_ja": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "original_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary_ja": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
     {
       "id": "openai-7dd96501f27b",
       "source": "openai",
@@ -220,17 +231,6 @@
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
     },
     {
-      "id": "openai-29451cfad35c",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-02",
-      "category": "safety",
-      "title_ja": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "original_title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "summary_ja": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "url": "https://openai.com/business/customer-stories/godaddy"
-    },
-    {
       "id": "google-055d22012f22",
       "source": "google",
       "source_name": "Google",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-05T02:53:06+00:00",
+  "updated_at": "2026-12-06T02:18:35+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",
