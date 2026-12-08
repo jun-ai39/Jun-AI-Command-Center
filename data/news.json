@@ -1,88 +1,88 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-07T02:29:58+00:00",
+  "updated_at": "2026-12-08T07:05:03+00:00",
   "source": "Official news RSS feeds",
   "items": [
     {
-      "title": "米軍、基地襲撃の死刑囚に銃殺刑を執行",
+      "title": "バーナム氏、ウクライナへのミサイル追加供与を発表　ゼレンスキー氏は訪英し皇太子とも面会",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/ck9d7nnxzgvyo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/ckd61l9d82xyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "europe",
+      "published_at": "Tue, 08 Dec 2026 01:54:08 GMT"
+    },
+    {
+      "title": "NASA、新型宇宙望遠鏡が撮影した最初の画像を公開",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cke89lry1lr2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
       "region": "global",
-      "published_at": "Sun, 06 Dec 2026 00:58:55 GMT"
+      "published_at": "Tue, 08 Dec 2026 04:04:27 GMT"
     },
     {
-      "title": "米地裁、トランプ氏の元補佐官ボルトン氏に禁錮6カ月　機密を不法保持",
+      "title": "イギリスで16歳未満のSNS利用禁止へ、来年5月26日から",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cv62pg4l865jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "north-america",
-      "published_at": "Sat, 05 Dec 2026 03:38:51 GMT"
-    },
-    {
-      "title": "ロシアの核開発施設で爆発、職員5人死亡　放射線量は正常と当局",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c6vg2jr7e40no?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cm4gn51j128zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
       "region": "europe",
-      "published_at": "Sat, 05 Dec 2026 04:16:07 GMT"
+      "published_at": "Tue, 08 Dec 2026 05:34:31 GMT"
     },
     {
-      "title": "米最高裁、米軍基地乱射の死刑囚の刑執行を差し止めない判断",
+      "title": "バンクシーが英俳優サー・マイケル・ケインを追悼、ロンドンに壁画",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/crvg25we46e2o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cqvg23yvv4pjo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
       "region": "global",
-      "published_at": "Sat, 05 Dec 2026 01:51:21 GMT"
+      "published_at": "Tue, 08 Dec 2026 02:07:38 GMT"
     },
     {
-      "title": "英仏、両国首脳の偽の電話記録めぐるロシアの主張を一蹴　「最低を更新」",
+      "title": "服役中の殺人犯、娘と服を交換して刑務所から脱走　ベルギー",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cr1ew9lwe1ngo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cm4gn8g5p83eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
-      "category": "外交",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Tue, 08 Dec 2026 05:52:45 GMT"
+    },
+    {
+      "title": "ゼレンスキー大統領が訪英、イギリスへのロシアの脅威を「厳しく」警告",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/watch/ckpqrx0qvjnvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
       "region": "europe",
-      "published_at": "Sat, 05 Dec 2026 05:02:03 GMT"
+      "published_at": "Tue, 08 Dec 2026 04:04:59 GMT"
     },
     {
-      "title": "英仏首脳の偽の電話記録、日本語で浮上　ロシアはなぜ大ごとにしているのか",
+      "title": "アイゼンコット氏、イスラエル新政権樹立の準備整ったと大統領に報告",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c6qx5ylyv0g5o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cwyvd1edn247o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
-      "category": "外交",
-      "region": "japan",
-      "published_at": "Sat, 05 Dec 2026 02:47:35 GMT"
+      "category": "世界情勢",
+      "region": "middle-east",
+      "published_at": "Mon, 07 Dec 2026 03:08:24 GMT"
     },
     {
-      "title": "エヌビディアのフアンCEO、AIチップが中国に密輸されたと証言　米上院公聴会",
+      "title": "米NY地下鉄で中国系移民が暴行受け死亡、市民ら「正義」求め大規模行進",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cq3dgmnxgx0jo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/ckx27wgw689zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
       "region": "asia",
-      "published_at": "Fri, 04 Dec 2026 03:28:15 GMT"
+      "published_at": "Mon, 07 Dec 2026 05:47:25 GMT"
     },
     {
-      "title": "史上最強のエルニーニョ、12月～来年1月にピーク　世界の気温を過去最高に押し上げると国連予測",
+      "title": "イラン、女性のバイク免許取得を解禁　ただし「ヒジャブ着用」が条件",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c9e85rrzvjk2o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cqe9kmv2yv1zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
-      "region": "global",
-      "published_at": "Fri, 04 Dec 2026 04:15:21 GMT"
-    },
-    {
-      "title": "中国当局、人間と人型ロボットの「過剰な感情的交友」を規制へ",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c6eq4z188jvpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "asia",
-      "published_at": "Fri, 04 Dec 2026 04:49:01 GMT"
+      "region": "middle-east",
+      "published_at": "Mon, 07 Dec 2026 02:54:43 GMT"
     }
   ]
 }

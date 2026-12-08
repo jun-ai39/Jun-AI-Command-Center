@@ -1,70 +1,70 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T02:30:09+00:00",
+  "generated_at": "2026-12-08T07:05:14+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "米軍、基地襲撃の死刑囚に銃殺刑を執行",
+      "title": "服役中の殺人犯、娘と服を交換して刑務所から脱走　ベルギー",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Sun, 06 Dec 2026 00:58:55 GMT",
-      "url": "https://www.bbc.com/japanese/articles/ck9d7nnxzgvyo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Tue, 08 Dec 2026 05:52:45 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cm4gn8g5p83eo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "英仏、両国首脳の偽の電話記録めぐるロシアの主張を一蹴　「最低を更新」",
-      "category": "外交",
-      "source": "BBC News 日本語",
-      "published_at": "Sat, 05 Dec 2026 05:02:03 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cr1ew9lwe1ngo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "ロシアの核開発施設で爆発、職員5人死亡　放射線量は正常と当局",
+      "title": "イギリスで16歳未満のSNS利用禁止へ、来年5月26日から",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Sat, 05 Dec 2026 04:16:07 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c6vg2jr7e40no?at_medium=RSS&at_campaign=rss"
+      "published_at": "Tue, 08 Dec 2026 05:34:31 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cm4gn51j128zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "ゼレンスキー大統領が訪英、イギリスへのロシアの脅威を「厳しく」警告",
+      "category": "世界情勢",
+      "source": "BBC News 日本語",
+      "published_at": "Tue, 08 Dec 2026 04:04:59 GMT",
+      "url": "https://www.bbc.com/japanese/watch/ckpqrx0qvjnvo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
     {
       "label": "株式",
-      "value": "上昇 2・下落 2・横ばい 1",
-      "detail": "最大変動：日経平均 -0.73%"
+      "value": "上昇 0・下落 5・横ばい 0",
+      "detail": "最大変動：NASDAQ総合 -2.67%"
     },
     {
       "label": "暗号資産",
-      "value": "上昇 4・下落 0・横ばい 0",
-      "detail": "最大変動：Bitcoin +7.86%"
+      "value": "上昇 0・下落 4・横ばい 0",
+      "detail": "最大変動：Solana -3.55%"
     },
     {
       "label": "市場心理",
-      "value": "6 / 100",
+      "value": "7 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "160.890 JPY",
-      "detail": "前日比 +0.80%"
+      "value": "160.405 JPY",
+      "detail": "前日比 -0.19%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "米軍、基地襲撃の死刑囚に銃殺刑を執行",
+      "detail": "服役中の殺人犯、娘と服を交換して刑務所から脱走　ベルギー",
       "meta": "世界情勢・BBC News 日本語",
       "level": "normal"
     },
     {
       "title": "株式市場の最大変動",
-      "detail": "日経平均が前日比-0.73%です。",
+      "detail": "NASDAQ総合が前日比-2.67%です。",
       "meta": "取得対象の中で絶対値が最大",
-      "level": "normal"
+      "level": "alert"
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは6（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは7（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-07T02:29:58+00:00",
-    "market": "2026-12-07T02:30:09+00:00"
+    "news": "2026-12-08T07:05:03+00:00",
+    "market": "2026-12-08T07:05:14+00:00"
   }
 }

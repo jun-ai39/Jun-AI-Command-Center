@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-08",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -21,6 +21,28 @@
     }
   ],
   "items": [
+    {
+      "id": "google-e247d10d1448",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-08",
+      "category": "product",
+      "title_ja": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "original_title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    },
+    {
+      "id": "google-7c77d1e6424f",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-08",
+      "category": "product",
+      "title_ja": "Pomelli can now turn your photos and video clips into short promo videos.",
+      "original_title": "Pomelli can now turn your photos and video clips into short promo videos.",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/"
+    },
     {
       "id": "openai-4f74d0be6288",
       "source": "openai",
@@ -198,17 +220,6 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/"
     },
     {
-      "id": "google-0bc0a1b6674a",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-03",
-      "category": "business",
-      "title_ja": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
-      "original_title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
-      "summary_ja": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/"
-    },
-    {
       "id": "openai-1e64b36b869d",
       "source": "openai",
       "source_name": "OpenAI",
@@ -229,17 +240,6 @@
       "original_title": "Joint statement on transition to post-quantum cryptography",
       "summary_ja": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
-    },
-    {
-      "id": "google-055d22012f22",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-02",
-      "category": "model",
-      "title_ja": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "original_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
     },
     {
       "id": "anthropic-claude-for-teachers-2026-07-14",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-07T02:29:59+00:00",
+  "updated_at": "2026-12-08T07:05:04+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",
