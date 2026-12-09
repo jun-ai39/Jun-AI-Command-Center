@@ -1,70 +1,70 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T07:05:14+00:00",
+  "generated_at": "2026-12-09T05:39:42+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "服役中の殺人犯、娘と服を交換して刑務所から脱走　ベルギー",
+      "title": "米司法省、エヌビディア製チップを中国に密輸したと企業幹部を起訴、メガスピードと連携か",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Tue, 08 Dec 2026 05:52:45 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cm4gn8g5p83eo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Wed, 09 Dec 2026 04:48:19 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cmn0dpr9ww3xo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "イギリスで16歳未満のSNS利用禁止へ、来年5月26日から",
+      "title": "「ドイツのための選択肢（AfD）」が東部で州政府の実権握る　戦後ドイツで初",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Tue, 08 Dec 2026 05:34:31 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cm4gn51j128zo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Wed, 09 Dec 2026 04:06:49 GMT",
+      "url": "https://www.bbc.com/japanese/watch/cqp9dp7klgpgo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "ゼレンスキー大統領が訪英、イギリスへのロシアの脅威を「厳しく」警告",
+      "title": "ドイツ極右政党、州政権を握る　戦後初の「重大な転換点」と首相警告",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Tue, 08 Dec 2026 04:04:59 GMT",
-      "url": "https://www.bbc.com/japanese/watch/ckpqrx0qvjnvo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Wed, 09 Dec 2026 03:38:26 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cq39g2d77reno?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
     {
       "label": "株式",
       "value": "上昇 0・下落 5・横ばい 0",
-      "detail": "最大変動：NASDAQ総合 -2.67%"
+      "detail": "最大変動：日経平均 -3.79%"
     },
     {
       "label": "暗号資産",
-      "value": "上昇 0・下落 4・横ばい 0",
-      "detail": "最大変動：Solana -3.55%"
+      "value": "上昇 2・下落 2・横ばい 0",
+      "detail": "最大変動：Ethereum -1.18%"
     },
     {
       "label": "市場心理",
-      "value": "7 / 100",
+      "value": "5 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "160.405 JPY",
-      "detail": "前日比 -0.19%"
+      "value": "161.028 JPY",
+      "detail": "前日比 +0.28%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "服役中の殺人犯、娘と服を交換して刑務所から脱走　ベルギー",
+      "detail": "米司法省、エヌビディア製チップを中国に密輸したと企業幹部を起訴、メガスピードと連携か",
       "meta": "世界情勢・BBC News 日本語",
       "level": "normal"
     },
     {
       "title": "株式市場の最大変動",
-      "detail": "NASDAQ総合が前日比-2.67%です。",
+      "detail": "日経平均が前日比-3.79%です。",
       "meta": "取得対象の中で絶対値が最大",
       "level": "alert"
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは7（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは5（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-08T07:05:03+00:00",
-    "market": "2026-12-08T07:05:14+00:00"
+    "news": "2026-12-09T05:39:31+00:00",
+    "market": "2026-12-09T05:39:42+00:00"
   }
 }

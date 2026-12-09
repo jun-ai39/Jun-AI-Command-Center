@@ -1,16 +1,52 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-08T07:05:03+00:00",
+  "updated_at": "2026-12-09T05:39:31+00:00",
   "source": "Official news RSS feeds",
   "items": [
     {
-      "title": "バーナム氏、ウクライナへのミサイル追加供与を発表　ゼレンスキー氏は訪英し皇太子とも面会",
+      "title": "ドイツ極右政党、州政権を握る　戦後初の「重大な転換点」と首相警告",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/ckd61l9d82xyo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cq39g2d77reno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
-      "category": "紛争",
+      "category": "世界情勢",
       "region": "europe",
-      "published_at": "Tue, 08 Dec 2026 01:54:08 GMT"
+      "published_at": "Wed, 09 Dec 2026 03:38:26 GMT"
+    },
+    {
+      "title": "米司法省、エヌビディア製チップを中国に密輸したと企業幹部を起訴、メガスピードと連携か",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cmn0dpr9ww3xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "asia",
+      "published_at": "Wed, 09 Dec 2026 04:48:19 GMT"
+    },
+    {
+      "title": "「ドイツのための選択肢（AfD）」が東部で州政府の実権握る　戦後ドイツで初",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/watch/cqp9dp7klgpgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "europe",
+      "published_at": "Wed, 09 Dec 2026 04:06:49 GMT"
+    },
+    {
+      "title": "米国防長官、政府閉鎖なら欧州から部隊撤退と　トランプ氏はアジアからの移動も警告",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/crq5v9v877q4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "north-america",
+      "published_at": "Tue, 08 Dec 2026 07:18:53 GMT"
+    },
+    {
+      "title": "AIチャットボットが爆弾の製造・起爆方法を提示、安全策を回避　BBC調査報道で明らかに",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/ckn80d845l31o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Tue, 08 Dec 2026 08:52:30 GMT"
     },
     {
       "title": "NASA、新型宇宙望遠鏡が撮影した最初の画像を公開",
@@ -22,6 +58,15 @@
       "published_at": "Tue, 08 Dec 2026 04:04:27 GMT"
     },
     {
+      "title": "バーナム氏、ウクライナへのミサイル追加供与を発表　ゼレンスキー氏は訪英し皇太子とも面会",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/ckd61l9d82xyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "europe",
+      "published_at": "Tue, 08 Dec 2026 01:54:08 GMT"
+    },
+    {
       "title": "イギリスで16歳未満のSNS利用禁止へ、来年5月26日から",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
       "url": "https://www.bbc.com/japanese/articles/cm4gn51j128zo?at_medium=RSS&at_campaign=rss",
@@ -31,58 +76,13 @@
       "published_at": "Tue, 08 Dec 2026 05:34:31 GMT"
     },
     {
-      "title": "バンクシーが英俳優サー・マイケル・ケインを追悼、ロンドンに壁画",
+      "title": "北朝鮮、軍艦の建造資金調達を模索　国民にモバイルアプリを通じた寄付を呼びかけ",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cqvg23yvv4pjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Tue, 08 Dec 2026 02:07:38 GMT"
-    },
-    {
-      "title": "服役中の殺人犯、娘と服を交換して刑務所から脱走　ベルギー",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cm4gn8g5p83eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Tue, 08 Dec 2026 05:52:45 GMT"
-    },
-    {
-      "title": "ゼレンスキー大統領が訪英、イギリスへのロシアの脅威を「厳しく」警告",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/watch/ckpqrx0qvjnvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "europe",
-      "published_at": "Tue, 08 Dec 2026 04:04:59 GMT"
-    },
-    {
-      "title": "アイゼンコット氏、イスラエル新政権樹立の準備整ったと大統領に報告",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cwyvd1edn247o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "middle-east",
-      "published_at": "Mon, 07 Dec 2026 03:08:24 GMT"
-    },
-    {
-      "title": "米NY地下鉄で中国系移民が暴行受け死亡、市民ら「正義」求め大規模行進",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/ckx27wgw689zo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cwyvd2p0pp7eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
       "region": "asia",
-      "published_at": "Mon, 07 Dec 2026 05:47:25 GMT"
-    },
-    {
-      "title": "イラン、女性のバイク免許取得を解禁　ただし「ヒジャブ着用」が条件",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cqe9kmv2yv1zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "middle-east",
-      "published_at": "Mon, 07 Dec 2026 02:54:43 GMT"
+      "published_at": "Tue, 08 Dec 2026 09:04:53 GMT"
     }
   ]
 }
