@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-09",
+  "verified_at": "2026-12-10",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -22,6 +22,116 @@
   ],
   "items": [
     {
+      "id": "openai-9aaa3714ce73",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-10",
+      "category": "safety",
+      "title_ja": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "original_title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary_ja": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    },
+    {
+      "id": "openai-8e6b1c07d0ac",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-10",
+      "category": "product",
+      "title_ja": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "original_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary_ja": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "id": "google-6a237e47fa41",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-10",
+      "category": "product",
+      "title_ja": "These organizations are applying AI to climate and nature solutions",
+      "original_title": "These organizations are applying AI to climate and nature solutions",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/"
+    },
+    {
+      "id": "google-1a2a92bbf660",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-10",
+      "category": "model",
+      "title_ja": "Raising the bar on quality in Gemini Notebook",
+      "original_title": "Raising the bar on quality in Gemini Notebook",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"
+    },
+    {
+      "id": "google-24af17d4f6e9",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-10",
+      "category": "product",
+      "title_ja": "Try your Google AI Ultra plan in eligible coding agents",
+      "original_title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "id": "google-b388d47edf97",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-10",
+      "category": "product",
+      "title_ja": "Partnering with scientists and clinicians to advance cancer research",
+      "original_title": "Partnering with scientists and clinicians to advance cancer research",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/"
+    },
+    {
+      "id": "google-68198ff7b36f",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-10",
+      "category": "product",
+      "title_ja": "We’re co-designing an AI research assistant for policymakers.",
+      "original_title": "We’re co-designing an AI research assistant for policymakers.",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+    },
+    {
+      "id": "google-37f3dc2472ef",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-10",
+      "category": "product",
+      "title_ja": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+      "original_title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/"
+    },
+    {
+      "id": "google-7b63f9b3f5f1",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-10",
+      "category": "model",
+      "title_ja": "7 ways to take the stress out of wedding planning with Gemini",
+      "original_title": "7 ways to take the stress out of wedding planning with Gemini",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/"
+    },
+    {
+      "id": "openai-d07834eb3d56",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-09",
+      "category": "model",
+      "title_ja": "How much water and electricity does AI use?",
+      "original_title": "How much water and electricity does AI use?",
+      "summary_ja": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
       "id": "openai-ed1489c8631c",
       "source": "openai",
       "source_name": "OpenAI",
@@ -33,59 +143,37 @@
       "url": "https://openai.com/index/vulnerability-response-with-ai"
     },
     {
-      "id": "google-774e6012d0d1",
+      "id": "google-3e0755fc39de",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-09",
+      "category": "business",
+      "title_ja": "Bringing the Gemini agent to businesses everywhere",
+      "original_title": "Bringing the Gemini agent to businesses everywhere",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+    },
+    {
+      "id": "google-db9f3e34b6a2",
       "source": "google",
       "source_name": "Google",
       "published_at": "2026-12-09",
       "category": "product",
-      "title_ja": "Bringing Nano Banana 3 to Google Flow",
-      "original_title": "Bringing Nano Banana 3 to Google Flow",
+      "title_ja": "Bringing a Google quantum computer to MIT’s campus",
+      "original_title": "Bringing a Google quantum computer to MIT’s campus",
       "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
     },
     {
-      "id": "google-a0f20cadbcc4",
+      "id": "google-d425ca3e285b",
       "source": "google",
       "source_name": "Google",
       "published_at": "2026-12-09",
-      "category": "model",
-      "title_ja": "Create comics with Gemini Notebook.",
-      "original_title": "Create comics with Gemini Notebook.",
+      "category": "product",
+      "title_ja": "How people searched in new ways in 2026",
+      "original_title": "How people searched in new ways in 2026",
       "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/"
-    },
-    {
-      "id": "google-a14bb7ee5f19",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-09",
-      "category": "model",
-      "title_ja": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
-      "original_title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
-    },
-    {
-      "id": "google-27ce1697ffd8",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-09",
-      "category": "model",
-      "title_ja": "Nano Banana 3 brings precise creative control to your images",
-      "original_title": "Nano Banana 3 brings precise creative control to your images",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
-    },
-    {
-      "id": "google-7738a5e8c1fc",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-09",
-      "category": "safety",
-      "title_ja": "Scaling AI solutions in accessibility, food security, health, and wildfires",
-      "original_title": "Scaling AI solutions in accessibility, food security, health, and wildfires",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/ai-collaboratives-updates/"
+      "url": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/"
     },
     {
       "id": "openai-6e720a665ec5",
@@ -108,28 +196,6 @@
       "original_title": "Millennium expands access to OpenAI models and expertise",
       "summary_ja": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
       "url": "https://openai.com/index/millennium-expands-openai-access"
-    },
-    {
-      "id": "google-e247d10d1448",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-08",
-      "category": "product",
-      "title_ja": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "original_title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
-    },
-    {
-      "id": "google-7c77d1e6424f",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-08",
-      "category": "product",
-      "title_ja": "Pomelli can now turn your photos and video clips into short promo videos.",
-      "original_title": "Pomelli can now turn your photos and video clips into short promo videos.",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/"
     },
     {
       "id": "openai-4f74d0be6288",
@@ -165,39 +231,6 @@
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
     },
     {
-      "id": "google-b6f5b4ce5edc",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-04",
-      "category": "product",
-      "title_ja": "Try Pillowfort, an experimental game creation tool built with game creators",
-      "original_title": "Try Pillowfort, an experimental game creation tool built with game creators",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
-    },
-    {
-      "id": "google-75e5dd0c4a7c",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-04",
-      "category": "model",
-      "title_ja": "Introducing mid-conversation instructions in the Gemini API",
-      "original_title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
-    },
-    {
-      "id": "google-d6b6a32a1b44",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-04",
-      "category": "product",
-      "title_ja": "The latest AI news we announced in November 2026",
-      "original_title": "The latest AI news we announced in November 2026",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
-    },
-    {
       "id": "openai-945434b71ed2",
       "source": "openai",
       "source_name": "OpenAI",
@@ -207,39 +240,6 @@
       "original_title": "How we measure alignment",
       "summary_ja": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "url": "https://openai.com/index/how-we-measure-alignment"
-    },
-    {
-      "id": "openai-4cb875fa8c03",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-03",
-      "category": "business",
-      "title_ja": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "original_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary_ja": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "url": "https://openai.com/business/customer-stories/intuit"
-    },
-    {
-      "id": "openai-3e66faa090f5",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-03",
-      "category": "product",
-      "title_ja": "Pillsbury is rethinking access to its collective legal knowledge",
-      "original_title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "summary_ja": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "url": "https://openai.com/business/customer-stories/pillsbury"
-    },
-    {
-      "id": "openai-b29cd02dde08",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-03",
-      "category": "business",
-      "title_ja": "The demand for frontier intelligence",
-      "original_title": "The demand for frontier intelligence",
-      "summary_ja": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
     },
     {
       "id": "anthropic-claude-for-teachers-2026-07-14",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-09T05:39:31+00:00",
+  "updated_at": "2026-12-10T09:30:56+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",

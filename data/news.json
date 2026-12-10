@@ -1,8 +1,71 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-09T05:39:31+00:00",
+  "updated_at": "2026-12-10T09:30:55+00:00",
   "source": "Official news RSS feeds",
   "items": [
+    {
+      "title": "米FRB、金利を0.25%引き上げ　2027年に追加利上げの見込み",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cmj4rgx8p052o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "経済",
+      "region": "global",
+      "published_at": "Thu, 10 Dec 2026 02:42:08 GMT"
+    },
+    {
+      "title": "イスラエルのアイゼンコット氏、超正統派政党とも連立合意　信任投票を前に足場固める",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c3zxv2x24nlro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "外交",
+      "region": "middle-east",
+      "published_at": "Thu, 10 Dec 2026 02:24:54 GMT"
+    },
+    {
+      "title": "独メルツ首相に議会の批判集中　極右政党AfDの州政権掌握で",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c6evrly0x0djo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Thu, 10 Dec 2026 06:20:01 GMT"
+    },
+    {
+      "title": "エヌビディア、フアンCEOの基本給を1ドルに　米政府から多額制裁金を科される恐れあると",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/ck87920g4qjpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Thu, 10 Dec 2026 05:14:28 GMT"
+    },
+    {
+      "title": "ルビオ米国務長官、ゼレンスキー氏は「恩知らず」と　トランプ氏のウクライナ支援を疑問視したことを非難",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cr3wgypgqwqpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "north-america",
+      "published_at": "Thu, 10 Dec 2026 03:30:03 GMT"
+    },
+    {
+      "title": "豪当局がTikTokに罰金命令、未成年のSNS禁止令に基づく初の事例",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cw987213j28zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Thu, 10 Dec 2026 03:07:40 GMT"
+    },
+    {
+      "title": "日本の航空各社で一時システム障害、復旧後も全国の空港で混乱続く",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cmpw4p0lnve1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "japan",
+      "published_at": "Wed, 09 Dec 2026 11:29:45 GMT"
+    },
     {
       "title": "ドイツ極右政党、州政権を握る　戦後初の「重大な転換点」と首相警告",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
@@ -13,76 +76,13 @@
       "published_at": "Wed, 09 Dec 2026 03:38:26 GMT"
     },
     {
-      "title": "米司法省、エヌビディア製チップを中国に密輸したと企業幹部を起訴、メガスピードと連携か",
+      "title": "AIの安全性めぐり世界には「時間が残されていない」……米MSトップが警告",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cmn0dpr9ww3xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "asia",
-      "published_at": "Wed, 09 Dec 2026 04:48:19 GMT"
-    },
-    {
-      "title": "「ドイツのための選択肢（AfD）」が東部で州政府の実権握る　戦後ドイツで初",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/watch/cqp9dp7klgpgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "europe",
-      "published_at": "Wed, 09 Dec 2026 04:06:49 GMT"
-    },
-    {
-      "title": "米国防長官、政府閉鎖なら欧州から部隊撤退と　トランプ氏はアジアからの移動も警告",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/crq5v9v877q4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "north-america",
-      "published_at": "Tue, 08 Dec 2026 07:18:53 GMT"
-    },
-    {
-      "title": "AIチャットボットが爆弾の製造・起爆方法を提示、安全策を回避　BBC調査報道で明らかに",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/ckn80d845l31o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/c65y1e9lyxlpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
       "region": "global",
-      "published_at": "Tue, 08 Dec 2026 08:52:30 GMT"
-    },
-    {
-      "title": "NASA、新型宇宙望遠鏡が撮影した最初の画像を公開",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cke89lry1lr2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Tue, 08 Dec 2026 04:04:27 GMT"
-    },
-    {
-      "title": "バーナム氏、ウクライナへのミサイル追加供与を発表　ゼレンスキー氏は訪英し皇太子とも面会",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/ckd61l9d82xyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "europe",
-      "published_at": "Tue, 08 Dec 2026 01:54:08 GMT"
-    },
-    {
-      "title": "イギリスで16歳未満のSNS利用禁止へ、来年5月26日から",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cm4gn51j128zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "europe",
-      "published_at": "Tue, 08 Dec 2026 05:34:31 GMT"
-    },
-    {
-      "title": "北朝鮮、軍艦の建造資金調達を模索　国民にモバイルアプリを通じた寄付を呼びかけ",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cwyvd2p0pp7eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "asia",
-      "published_at": "Tue, 08 Dec 2026 09:04:53 GMT"
+      "published_at": "Wed, 09 Dec 2026 06:32:16 GMT"
     }
   ]
 }
