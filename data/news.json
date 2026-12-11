@@ -1,34 +1,70 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-10T09:30:55+00:00",
+  "updated_at": "2026-12-11T10:53:35+00:00",
   "source": "Official news RSS feeds",
   "items": [
     {
-      "title": "米FRB、金利を0.25%引き上げ　2027年に追加利上げの見込み",
+      "title": "イスラエル新首相にアイゼンコット氏　ネタニヤフ氏が退陣",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cmj4rgx8p052o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "経済",
-      "region": "global",
-      "published_at": "Thu, 10 Dec 2026 02:42:08 GMT"
-    },
-    {
-      "title": "イスラエルのアイゼンコット氏、超正統派政党とも連立合意　信任投票を前に足場固める",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c3zxv2x24nlro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "外交",
-      "region": "middle-east",
-      "published_at": "Thu, 10 Dec 2026 02:24:54 GMT"
-    },
-    {
-      "title": "独メルツ首相に議会の批判集中　極右政党AfDの州政権掌握で",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c6evrly0x0djo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/c8dx1d46dkg5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
-      "region": "global",
-      "published_at": "Thu, 10 Dec 2026 06:20:01 GMT"
+      "region": "middle-east",
+      "published_at": "Fri, 11 Dec 2026 01:18:52 GMT"
+    },
+    {
+      "title": "プーチン氏、ウクライナ東部の制圧は「必然」　恒例の年末記者会見で主張",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c68x029284qxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "europe",
+      "published_at": "Fri, 11 Dec 2026 05:39:08 GMT"
+    },
+    {
+      "title": "ウクライナがロシア都市を攻撃、14人死亡　南部タガンログ",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cme87kpr71kwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "europe",
+      "published_at": "Fri, 11 Dec 2026 07:59:13 GMT"
+    },
+    {
+      "title": "【解説】 アイゼンコット新政権が発足、イスラエルはどう変わるのか",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cm4gny0wnx31o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "middle-east",
+      "published_at": "Fri, 11 Dec 2026 05:45:42 GMT"
+    },
+    {
+      "title": "【解説】ドイツ極右AfD、東部の州政府で得た実権を何に使えるのか",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cmde1j7d60k7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "europe",
+      "published_at": "Fri, 11 Dec 2026 02:33:16 GMT"
+    },
+    {
+      "title": "プーチン氏の年末恒例会見、国民は聞きたかったことが聞けたのか　BBCロシア編集長が報告",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/watch/c9zr5xez5vm1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "europe",
+      "published_at": "Fri, 11 Dec 2026 04:56:45 GMT"
+    },
+    {
+      "title": "パテルFBI長官、予告なしにロシア訪問　米政府が認める",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c933gyy1jnlno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "europe",
+      "published_at": "Fri, 11 Dec 2026 07:40:31 GMT"
     },
     {
       "title": "エヌビディア、フアンCEOの基本給を1ドルに　米政府から多額制裁金を科される恐れあると",
@@ -47,42 +83,6 @@
       "category": "世界情勢",
       "region": "north-america",
       "published_at": "Thu, 10 Dec 2026 03:30:03 GMT"
-    },
-    {
-      "title": "豪当局がTikTokに罰金命令、未成年のSNS禁止令に基づく初の事例",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cw987213j28zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Thu, 10 Dec 2026 03:07:40 GMT"
-    },
-    {
-      "title": "日本の航空各社で一時システム障害、復旧後も全国の空港で混乱続く",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cmpw4p0lnve1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "japan",
-      "published_at": "Wed, 09 Dec 2026 11:29:45 GMT"
-    },
-    {
-      "title": "ドイツ極右政党、州政権を握る　戦後初の「重大な転換点」と首相警告",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cq39g2d77reno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "europe",
-      "published_at": "Wed, 09 Dec 2026 03:38:26 GMT"
-    },
-    {
-      "title": "AIの安全性めぐり世界には「時間が残されていない」……米MSトップが警告",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c65y1e9lyxlpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Wed, 09 Dec 2026 06:32:16 GMT"
     }
   ]
 }

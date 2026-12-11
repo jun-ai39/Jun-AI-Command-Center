@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-10",
+  "verified_at": "2026-12-11",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -22,6 +22,160 @@
   ],
   "items": [
     {
+      "id": "openai-41662e5aecd5",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-11",
+      "category": "product",
+      "title_ja": "Investing in San Francisco",
+      "original_title": "Investing in San Francisco",
+      "summary_ja": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing"
+    },
+    {
+      "id": "google-7a66fed6405e",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-11",
+      "category": "product",
+      "title_ja": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
+      "original_title": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/"
+    },
+    {
+      "id": "google-4d5c747c0884",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-11",
+      "category": "product",
+      "title_ja": "Get more done in Chrome with 3 updates to skills",
+      "original_title": "Get more done in Chrome with 3 updates to skills",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+    },
+    {
+      "id": "google-cb97825bf01e",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-11",
+      "category": "model",
+      "title_ja": "Accurate, robust transcription for real-world audio",
+      "original_title": "Accurate, robust transcription for real-world audio",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "id": "google-7ece8811cec0",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-11",
+      "category": "product",
+      "title_ja": "New updates to SynthID Detector",
+      "original_title": "New updates to SynthID Detector",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    },
+    {
+      "id": "google-b2c90614b5e4",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-11",
+      "category": "product",
+      "title_ja": "Playground is expanding to more countries and languages around the world.",
+      "original_title": "Playground is expanding to more countries and languages around the world.",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+    },
+    {
+      "id": "google-4ade107c4fc2",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-11",
+      "category": "product",
+      "title_ja": "The American Medical Association brings our AI training to healthcare professionals.",
+      "original_title": "The American Medical Association brings our AI training to healthcare professionals.",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/"
+    },
+    {
+      "id": "google-da98d010a0f8",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-11",
+      "category": "product",
+      "title_ja": "Search Live adds new visual responses for your voice conversations.",
+      "original_title": "Search Live adds new visual responses for your voice conversations.",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+    },
+    {
+      "id": "google-ebabe5b2d0a7",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-11",
+      "category": "model",
+      "title_ja": "Hand off more to-dos with new connected apps in Gemini.",
+      "original_title": "Hand off more to-dos with new connected apps in Gemini.",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+    },
+    {
+      "id": "google-2ffb2d4390ec",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-11",
+      "category": "product",
+      "title_ja": "Our work with the Farm Bureau to support U.S. farmers",
+      "original_title": "Our work with the Farm Bureau to support U.S. farmers",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+    },
+    {
+      "id": "google-5200de1d592d",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-11",
+      "category": "safety",
+      "title_ja": "Our latest fraud and scams advisory",
+      "original_title": "Our latest fraud and scams advisory",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/"
+    },
+    {
+      "id": "openai-cf030aa2cfc2",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-10",
+      "category": "education",
+      "title_ja": "Honoring human rights defenders",
+      "original_title": "Honoring human rights defenders",
+      "summary_ja": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "url": "https://openai.com/index/honoring-human-rights-defenders"
+    },
+    {
+      "id": "openai-262bf506e3e1",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-10",
+      "category": "education",
+      "title_ja": "Additional privacy information for Australian users",
+      "original_title": "Additional privacy information for Australian users",
+      "summary_ja": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "url": "https://openai.com/policies/au-privacy-information"
+    },
+    {
+      "id": "openai-4009cd96dd72",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-10",
+      "category": "model",
+      "title_ja": "Reconstructing molecular structures with AI",
+      "original_title": "Reconstructing molecular structures with AI",
+      "summary_ja": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    },
+    {
       "id": "openai-9aaa3714ce73",
       "source": "openai",
       "source_name": "OpenAI",
@@ -42,83 +196,6 @@
       "original_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "summary_ja": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
-    },
-    {
-      "id": "google-6a237e47fa41",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-10",
-      "category": "product",
-      "title_ja": "These organizations are applying AI to climate and nature solutions",
-      "original_title": "These organizations are applying AI to climate and nature solutions",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/"
-    },
-    {
-      "id": "google-1a2a92bbf660",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-10",
-      "category": "model",
-      "title_ja": "Raising the bar on quality in Gemini Notebook",
-      "original_title": "Raising the bar on quality in Gemini Notebook",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"
-    },
-    {
-      "id": "google-24af17d4f6e9",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-10",
-      "category": "product",
-      "title_ja": "Try your Google AI Ultra plan in eligible coding agents",
-      "original_title": "Try your Google AI Ultra plan in eligible coding agents",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
-    },
-    {
-      "id": "google-b388d47edf97",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-10",
-      "category": "product",
-      "title_ja": "Partnering with scientists and clinicians to advance cancer research",
-      "original_title": "Partnering with scientists and clinicians to advance cancer research",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/"
-    },
-    {
-      "id": "google-68198ff7b36f",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-10",
-      "category": "product",
-      "title_ja": "We’re co-designing an AI research assistant for policymakers.",
-      "original_title": "We’re co-designing an AI research assistant for policymakers.",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
-    },
-    {
-      "id": "google-37f3dc2472ef",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-10",
-      "category": "product",
-      "title_ja": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
-      "original_title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/"
-    },
-    {
-      "id": "google-7b63f9b3f5f1",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-10",
-      "category": "model",
-      "title_ja": "7 ways to take the stress out of wedding planning with Gemini",
-      "original_title": "7 ways to take the stress out of wedding planning with Gemini",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/"
     },
     {
       "id": "openai-d07834eb3d56",
@@ -143,39 +220,6 @@
       "url": "https://openai.com/index/vulnerability-response-with-ai"
     },
     {
-      "id": "google-3e0755fc39de",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-09",
-      "category": "business",
-      "title_ja": "Bringing the Gemini agent to businesses everywhere",
-      "original_title": "Bringing the Gemini agent to businesses everywhere",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
-    },
-    {
-      "id": "google-db9f3e34b6a2",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-09",
-      "category": "product",
-      "title_ja": "Bringing a Google quantum computer to MIT’s campus",
-      "original_title": "Bringing a Google quantum computer to MIT’s campus",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
-    },
-    {
-      "id": "google-d425ca3e285b",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-09",
-      "category": "product",
-      "title_ja": "How people searched in new ways in 2026",
-      "original_title": "How people searched in new ways in 2026",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/"
-    },
-    {
       "id": "openai-6e720a665ec5",
       "source": "openai",
       "source_name": "OpenAI",
@@ -196,50 +240,6 @@
       "original_title": "Millennium expands access to OpenAI models and expertise",
       "summary_ja": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
       "url": "https://openai.com/index/millennium-expands-openai-access"
-    },
-    {
-      "id": "openai-4f74d0be6288",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-05",
-      "category": "safety",
-      "title_ja": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "original_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary_ja": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-    },
-    {
-      "id": "openai-7dd96501f27b",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-05",
-      "category": "education",
-      "title_ja": "Expanding AI access for California’s public servants",
-      "original_title": "Expanding AI access for California’s public servants",
-      "summary_ja": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government"
-    },
-    {
-      "id": "openai-d5586bff1aad",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-04",
-      "category": "product",
-      "title_ja": "Sierra completes 3 months of work in 2 days with Codex",
-      "original_title": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary_ja": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-    },
-    {
-      "id": "openai-945434b71ed2",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-03",
-      "category": "safety",
-      "title_ja": "How we measure alignment",
-      "original_title": "How we measure alignment",
-      "summary_ja": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "url": "https://openai.com/index/how-we-measure-alignment"
     },
     {
       "id": "anthropic-claude-for-teachers-2026-07-14",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-10T09:30:56+00:00",
+  "updated_at": "2026-12-11T10:53:35+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",

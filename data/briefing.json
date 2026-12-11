@@ -1,42 +1,42 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T09:31:06+00:00",
+  "generated_at": "2026-12-11T10:53:45+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "独メルツ首相に議会の批判集中　極右政党AfDの州政権掌握で",
-      "category": "世界情勢",
+      "title": "ウクライナがロシア都市を攻撃、14人死亡　南部タガンログ",
+      "category": "紛争",
       "source": "BBC News 日本語",
-      "published_at": "Thu, 10 Dec 2026 06:20:01 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c6evrly0x0djo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Fri, 11 Dec 2026 07:59:13 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cme87kpr71kwo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "エヌビディア、フアンCEOの基本給を1ドルに　米政府から多額制裁金を科される恐れあると",
+      "title": "パテルFBI長官、予告なしにロシア訪問　米政府が認める",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Thu, 10 Dec 2026 05:14:28 GMT",
-      "url": "https://www.bbc.com/japanese/articles/ck87920g4qjpo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Fri, 11 Dec 2026 07:40:31 GMT",
+      "url": "https://www.bbc.com/japanese/articles/c933gyy1jnlno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "ルビオ米国務長官、ゼレンスキー氏は「恩知らず」と　トランプ氏のウクライナ支援を疑問視したことを非難",
+      "title": "【解説】 アイゼンコット新政権が発足、イスラエルはどう変わるのか",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Thu, 10 Dec 2026 03:30:03 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cr3wgypgqwqpo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Fri, 11 Dec 2026 05:45:42 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cm4gny0wnx31o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
     {
       "label": "株式",
       "value": "上昇 0・下落 5・横ばい 0",
-      "detail": "最大変動：NASDAQ総合 -2.53%"
+      "detail": "最大変動：NASDAQ総合 -5.81%"
     },
     {
       "label": "暗号資産",
-      "value": "上昇 2・下落 2・横ばい 0",
-      "detail": "最大変動：Bitcoin -1.29%"
+      "value": "上昇 0・下落 4・横ばい 0",
+      "detail": "最大変動：Solana -3.75%"
     },
     {
       "label": "市場心理",
@@ -45,20 +45,20 @@
     },
     {
       "label": "ドル円",
-      "value": "161.103 JPY",
-      "detail": "前日比 +0.10%"
+      "value": "161.226 JPY",
+      "detail": "前日比 +0.30%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "独メルツ首相に議会の批判集中　極右政党AfDの州政権掌握で",
-      "meta": "世界情勢・BBC News 日本語",
+      "detail": "ウクライナがロシア都市を攻撃、14人死亡　南部タガンログ",
+      "meta": "紛争・BBC News 日本語",
       "level": "normal"
     },
     {
       "title": "株式市場の最大変動",
-      "detail": "NASDAQ総合が前日比-2.53%です。",
+      "detail": "NASDAQ総合が前日比-5.81%です。",
       "meta": "取得対象の中で絶対値が最大",
       "level": "alert"
     },
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-10T09:30:55+00:00",
-    "market": "2026-12-10T09:31:06+00:00"
+    "news": "2026-12-11T10:53:35+00:00",
+    "market": "2026-12-11T10:53:45+00:00"
   }
 }
