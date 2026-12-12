@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-11",
+  "verified_at": "2026-12-12",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -21,6 +21,50 @@
     }
   ],
   "items": [
+    {
+      "id": "openai-c530ccf18939",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-12",
+      "category": "model",
+      "title_ja": "Introducing GPT‑6.3 Astra",
+      "original_title": "Introducing GPT‑6.3 Astra",
+      "summary_ja": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "id": "google-4a7981af3919",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-12",
+      "category": "model",
+      "title_ja": "14 of the top Nano Banana trends of 2026",
+      "original_title": "14 of the top Nano Banana trends of 2026",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/"
+    },
+    {
+      "id": "google-7b6035ac2101",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-12",
+      "category": "product",
+      "title_ja": "10 years of showing our work in health and AI",
+      "original_title": "10 years of showing our work in health and AI",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/"
+    },
+    {
+      "id": "openai-e81222d19300",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-11",
+      "category": "model",
+      "title_ja": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "original_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary_ja": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    },
     {
       "id": "openai-41662e5aecd5",
       "source": "openai",
@@ -55,6 +99,17 @@
       "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
     },
     {
+      "id": "google-ebabe5b2d0a7",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-11",
+      "category": "model",
+      "title_ja": "Hand off more to-dos with new connected apps in Gemini.",
+      "original_title": "Hand off more to-dos with new connected apps in Gemini.",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+    },
+    {
       "id": "google-cb97825bf01e",
       "source": "google",
       "source_name": "Google",
@@ -64,6 +119,17 @@
       "original_title": "Accurate, robust transcription for real-world audio",
       "summary_ja": "詳細は公式記事で確認してください。",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "id": "google-da98d010a0f8",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-11",
+      "category": "product",
+      "title_ja": "Search Live adds new visual responses for your voice conversations.",
+      "original_title": "Search Live adds new visual responses for your voice conversations.",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
     },
     {
       "id": "google-7ece8811cec0",
@@ -97,50 +163,6 @@
       "original_title": "The American Medical Association brings our AI training to healthcare professionals.",
       "summary_ja": "詳細は公式記事で確認してください。",
       "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/"
-    },
-    {
-      "id": "google-da98d010a0f8",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-11",
-      "category": "product",
-      "title_ja": "Search Live adds new visual responses for your voice conversations.",
-      "original_title": "Search Live adds new visual responses for your voice conversations.",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
-    },
-    {
-      "id": "google-ebabe5b2d0a7",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-11",
-      "category": "model",
-      "title_ja": "Hand off more to-dos with new connected apps in Gemini.",
-      "original_title": "Hand off more to-dos with new connected apps in Gemini.",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
-    },
-    {
-      "id": "google-2ffb2d4390ec",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-11",
-      "category": "product",
-      "title_ja": "Our work with the Farm Bureau to support U.S. farmers",
-      "original_title": "Our work with the Farm Bureau to support U.S. farmers",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
-    },
-    {
-      "id": "google-5200de1d592d",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-11",
-      "category": "safety",
-      "title_ja": "Our latest fraud and scams advisory",
-      "original_title": "Our latest fraud and scams advisory",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/"
     },
     {
       "id": "openai-cf030aa2cfc2",
@@ -220,28 +242,6 @@
       "url": "https://openai.com/index/vulnerability-response-with-ai"
     },
     {
-      "id": "openai-6e720a665ec5",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-08",
-      "category": "model",
-      "title_ja": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "original_title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "summary_ja": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
-    },
-    {
-      "id": "openai-9d9823e93f22",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-08",
-      "category": "business",
-      "title_ja": "Millennium expands access to OpenAI models and expertise",
-      "original_title": "Millennium expands access to OpenAI models and expertise",
-      "summary_ja": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "url": "https://openai.com/index/millennium-expands-openai-access"
-    },
-    {
       "id": "anthropic-claude-for-teachers-2026-07-14",
       "source": "anthropic",
       "source_name": "Anthropic",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-11T10:53:35+00:00",
+  "updated_at": "2026-12-12T11:01:11+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",

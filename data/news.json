@@ -1,8 +1,53 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T10:53:35+00:00",
+  "updated_at": "2026-12-12T11:01:11+00:00",
   "source": "Official news RSS feeds",
   "items": [
+    {
+      "title": "ウクライナでバス2台などに攻撃、計29人死亡　ゼレンスキー氏は「狂気」と非難",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cqrmgr7wjmpxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "europe",
+      "published_at": "Sat, 12 Dec 2026 02:29:18 GMT"
+    },
+    {
+      "title": "ハリー英王子夫妻や元英首相らのパスポート情報が流出か……各国の入管システムの欠陥を米研究者が指摘",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cxm2mgl08mldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Sat, 12 Dec 2026 01:06:31 GMT"
+    },
+    {
+      "title": "ウクライナとロシア、一時停戦を支持　クリスマスと新年に合わせトランプ氏が働きかけ",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c5wy4mxjrmnzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "north-america",
+      "published_at": "Sat, 12 Dec 2026 00:19:34 GMT"
+    },
+    {
+      "title": "英ダイアナ元妃の「リベンジドレス」に9億円超、チリの博物館が落札",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cm4gnyj45ye4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "latin-america",
+      "published_at": "Sat, 12 Dec 2026 01:51:34 GMT"
+    },
+    {
+      "title": "ナポレオンの剣、5.5億円で落札　フランス国外への持ち出しは禁止",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cqrmgr7jlz9do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "europe",
+      "published_at": "Sat, 12 Dec 2026 02:28:14 GMT"
+    },
     {
       "title": "イスラエル新首相にアイゼンコット氏　ネタニヤフ氏が退陣",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
@@ -31,15 +76,6 @@
       "published_at": "Fri, 11 Dec 2026 07:59:13 GMT"
     },
     {
-      "title": "【解説】 アイゼンコット新政権が発足、イスラエルはどう変わるのか",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cm4gny0wnx31o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "middle-east",
-      "published_at": "Fri, 11 Dec 2026 05:45:42 GMT"
-    },
-    {
       "title": "【解説】ドイツ極右AfD、東部の州政府で得た実権を何に使えるのか",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
       "url": "https://www.bbc.com/japanese/articles/cmde1j7d60k7o?at_medium=RSS&at_campaign=rss",
@@ -47,42 +83,6 @@
       "category": "世界情勢",
       "region": "europe",
       "published_at": "Fri, 11 Dec 2026 02:33:16 GMT"
-    },
-    {
-      "title": "プーチン氏の年末恒例会見、国民は聞きたかったことが聞けたのか　BBCロシア編集長が報告",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/watch/c9zr5xez5vm1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "europe",
-      "published_at": "Fri, 11 Dec 2026 04:56:45 GMT"
-    },
-    {
-      "title": "パテルFBI長官、予告なしにロシア訪問　米政府が認める",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c933gyy1jnlno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "europe",
-      "published_at": "Fri, 11 Dec 2026 07:40:31 GMT"
-    },
-    {
-      "title": "エヌビディア、フアンCEOの基本給を1ドルに　米政府から多額制裁金を科される恐れあると",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/ck87920g4qjpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Thu, 10 Dec 2026 05:14:28 GMT"
-    },
-    {
-      "title": "ルビオ米国務長官、ゼレンスキー氏は「恩知らず」と　トランプ氏のウクライナ支援を疑問視したことを非難",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cr3wgypgqwqpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "north-america",
-      "published_at": "Thu, 10 Dec 2026 03:30:03 GMT"
     }
   ]
 }
