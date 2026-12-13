@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-12T11:01:22+00:00",
+  "updated_at": "2026-12-13T09:05:24+00:00",
   "stocks": [
     {
       "symbol": "^N225",
@@ -49,33 +49,33 @@
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 7697006.412600444,
+      "price": 7779349.663944861,
       "currency": "JPY",
-      "change_percent": 2.02782,
+      "change_percent": 1.31833,
       "decimals": 0
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 236078.61721822896,
+      "price": 239411.56810170267,
       "currency": "JPY",
-      "change_percent": 0.29865,
+      "change_percent": 1.32794,
       "decimals": 0
     },
     {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 126.0582980928515,
+      "price": 127.23698308852606,
       "currency": "JPY",
-      "change_percent": 0.2991,
+      "change_percent": 1.18327,
       "decimals": 2
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 9357.711073980108,
+      "price": 9335.152944309573,
       "currency": "JPY",
-      "change_percent": 1.27553,
+      "change_percent": 0.09173,
       "decimals": 0
     }
   ],
@@ -103,7 +103,7 @@
       "name": "金先物",
       "price": 3743.7,
       "currency": "USD",
-      "change_percent": -1.085922637920111,
+      "change_percent": -1.406336414632222,
       "decimals": 2
     },
     {
@@ -111,7 +111,7 @@
       "name": "WTI原油先物",
       "price": 77.2,
       "currency": "USD",
-      "change_percent": -5.380561343301875,
+      "change_percent": -6.185441730465431,
       "decimals": 2
     }
   ],
@@ -126,7 +126,7 @@
     "value": 7,
     "classification": "Extreme Fear",
     "classification_ja": "極度の恐怖",
-    "observed_at": "2026-12-12T00:00:00+00:00",
+    "observed_at": "2026-12-13T00:00:00+00:00",
     "source": "Alternative.me"
   }
 }
