@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T09:05:25+00:00",
+  "generated_at": "2026-12-14T09:28:45+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "ウクライナでバス2台などに攻撃、計29人死亡　ゼレンスキー氏は「狂気」と非難",
-      "category": "紛争",
-      "source": "BBC News 日本語",
-      "published_at": "Sat, 12 Dec 2026 02:29:18 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cqrmgr7wjmpxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "ナポレオンの剣、5.5億円で落札　フランス国外への持ち出しは禁止",
+      "title": "AIモデルの学習の仕組み「我々には分からない」　米アントロピックCEO",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Sat, 12 Dec 2026 02:28:14 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cqrmgr7jlz9do?at_medium=RSS&at_campaign=rss"
+      "published_at": "Mon, 14 Dec 2026 08:33:00 GMT",
+      "url": "https://www.bbc.com/japanese/articles/c61wrx904q3lo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "英ダイアナ元妃の「リベンジドレス」に9億円超、チリの博物館が落札",
+      "title": "いたるところに破壊の跡……セルビアの爆薬工場の爆発、甚大な被害を受けた町をBBCが取材",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Sat, 12 Dec 2026 01:51:34 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cm4gnyj45ye4o?at_medium=RSS&at_campaign=rss"
+      "published_at": "Mon, 14 Dec 2026 08:20:17 GMT",
+      "url": "https://www.bbc.com/japanese/watch/cqkgmvzvl775o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "カナダのマーティン元首相が死去、88歳　財政黒字や同性婚の実現に貢献",
+      "category": "世界情勢",
+      "source": "BBC News 日本語",
+      "published_at": "Mon, 14 Dec 2026 07:41:21 GMT",
+      "url": "https://www.bbc.com/japanese/articles/c5742e0wr1rxo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
@@ -35,25 +35,25 @@
     },
     {
       "label": "暗号資産",
-      "value": "上昇 4・下落 0・横ばい 0",
-      "detail": "最大変動：Ethereum +1.33%"
+      "value": "上昇 0・下落 4・横ばい 0",
+      "detail": "最大変動：Bitcoin -2.45%"
     },
     {
       "label": "市場心理",
-      "value": "7 / 100",
+      "value": "6 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "161.370 JPY",
-      "detail": "前日比 +0.39%"
+      "value": "161.865 JPY",
+      "detail": "前日比 +0.96%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "ウクライナでバス2台などに攻撃、計29人死亡　ゼレンスキー氏は「狂気」と非難",
-      "meta": "紛争・BBC News 日本語",
+      "detail": "AIモデルの学習の仕組み「我々には分からない」　米アントロピックCEO",
+      "meta": "世界情勢・BBC News 日本語",
       "level": "normal"
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは7（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは6（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-13T09:05:13+00:00",
-    "market": "2026-12-13T09:05:24+00:00"
+    "news": "2026-12-14T09:28:34+00:00",
+    "market": "2026-12-14T09:28:45+00:00"
   }
 }
