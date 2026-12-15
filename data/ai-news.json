@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-14",
+  "verified_at": "2026-12-16",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -21,6 +21,138 @@
     }
   ],
   "items": [
+    {
+      "id": "google-3681d10be001",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-16",
+      "category": "product",
+      "title_ja": "How scientists really use AI, according to new data",
+      "original_title": "How scientists really use AI, according to new data",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+    },
+    {
+      "id": "openai-297804c941d4",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-15",
+      "category": "business",
+      "title_ja": "AI use is accelerating. So is the gap between companies.",
+      "original_title": "AI use is accelerating. So is the gap between companies.",
+      "summary_ja": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027"
+    },
+    {
+      "id": "openai-974ad9b2839a",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-15",
+      "category": "product",
+      "title_ja": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "original_title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary_ja": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026"
+    },
+    {
+      "id": "openai-db0dc8bb8f48",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-15",
+      "category": "model",
+      "title_ja": "Meet Skydive",
+      "original_title": "Meet Skydive",
+      "summary_ja": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "url": "https://openai.com/index/meet-skydive"
+    },
+    {
+      "id": "openai-07658956d3a4",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-15",
+      "category": "safety",
+      "title_ja": "Is insurance the answer?",
+      "original_title": "Is insurance the answer?",
+      "summary_ja": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "url": "https://openai.com/index/is-insurance-the-answer"
+    },
+    {
+      "id": "google-c5aed2515ead",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-15",
+      "category": "education",
+      "title_ja": "3 things we learned from 60 million AI interactions",
+      "original_title": "3 things we learned from 60 million AI interactions",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+    },
+    {
+      "id": "google-5326e922b692",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-15",
+      "category": "model",
+      "title_ja": "Meet the new Gemini agent, built to stay steps ahead",
+      "original_title": "Meet the new Gemini agent, built to stay steps ahead",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    },
+    {
+      "id": "google-f8f889064aa8",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-15",
+      "category": "model",
+      "title_ja": "The biggest upgrade to Gemini Live yet",
+      "original_title": "The biggest upgrade to Gemini Live yet",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+    },
+    {
+      "id": "openai-062ab09e0119",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-14",
+      "category": "business",
+      "title_ja": "Preserving human understanding in the age of superintelligence",
+      "original_title": "Preserving human understanding in the age of superintelligence",
+      "summary_ja": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "url": "https://openai.com/index/preserving-human-understanding"
+    },
+    {
+      "id": "openai-be7dd943d581",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-14",
+      "category": "product",
+      "title_ja": "How teams across MIXI build software with Codex",
+      "original_title": "How teams across MIXI build software with Codex",
+      "summary_ja": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "url": "https://openai.com/business/customer-stories/mixi-codex"
+    },
+    {
+      "id": "openai-5410625b4f9d",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-14",
+      "category": "product",
+      "title_ja": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "original_title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary_ja": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+    },
+    {
+      "id": "openai-cf43bdf13289",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-14",
+      "category": "product",
+      "title_ja": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "original_title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary_ja": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+    },
     {
       "id": "openai-c530ccf18939",
       "source": "openai",
@@ -66,17 +198,6 @@
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
     },
     {
-      "id": "openai-41662e5aecd5",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-11",
-      "category": "product",
-      "title_ja": "Investing in San Francisco",
-      "original_title": "Investing in San Francisco",
-      "summary_ja": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing"
-    },
-    {
       "id": "google-7a66fed6405e",
       "source": "google",
       "source_name": "Google",
@@ -99,17 +220,6 @@
       "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
     },
     {
-      "id": "google-ebabe5b2d0a7",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-11",
-      "category": "model",
-      "title_ja": "Hand off more to-dos with new connected apps in Gemini.",
-      "original_title": "Hand off more to-dos with new connected apps in Gemini.",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
-    },
-    {
       "id": "google-cb97825bf01e",
       "source": "google",
       "source_name": "Google",
@@ -130,116 +240,6 @@
       "original_title": "Search Live adds new visual responses for your voice conversations.",
       "summary_ja": "詳細は公式記事で確認してください。",
       "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
-    },
-    {
-      "id": "google-7ece8811cec0",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-11",
-      "category": "product",
-      "title_ja": "New updates to SynthID Detector",
-      "original_title": "New updates to SynthID Detector",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-    },
-    {
-      "id": "google-b2c90614b5e4",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-11",
-      "category": "product",
-      "title_ja": "Playground is expanding to more countries and languages around the world.",
-      "original_title": "Playground is expanding to more countries and languages around the world.",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
-    },
-    {
-      "id": "google-4ade107c4fc2",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-11",
-      "category": "product",
-      "title_ja": "The American Medical Association brings our AI training to healthcare professionals.",
-      "original_title": "The American Medical Association brings our AI training to healthcare professionals.",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/"
-    },
-    {
-      "id": "openai-cf030aa2cfc2",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-10",
-      "category": "education",
-      "title_ja": "Honoring human rights defenders",
-      "original_title": "Honoring human rights defenders",
-      "summary_ja": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "url": "https://openai.com/index/honoring-human-rights-defenders"
-    },
-    {
-      "id": "openai-262bf506e3e1",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-10",
-      "category": "education",
-      "title_ja": "Additional privacy information for Australian users",
-      "original_title": "Additional privacy information for Australian users",
-      "summary_ja": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "url": "https://openai.com/policies/au-privacy-information"
-    },
-    {
-      "id": "openai-4009cd96dd72",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-10",
-      "category": "model",
-      "title_ja": "Reconstructing molecular structures with AI",
-      "original_title": "Reconstructing molecular structures with AI",
-      "summary_ja": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
-    },
-    {
-      "id": "openai-9aaa3714ce73",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-10",
-      "category": "safety",
-      "title_ja": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "original_title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary_ja": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
-    },
-    {
-      "id": "openai-8e6b1c07d0ac",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-10",
-      "category": "product",
-      "title_ja": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "original_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary_ja": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
-    },
-    {
-      "id": "openai-d07834eb3d56",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-09",
-      "category": "model",
-      "title_ja": "How much water and electricity does AI use?",
-      "original_title": "How much water and electricity does AI use?",
-      "summary_ja": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-    },
-    {
-      "id": "openai-ed1489c8631c",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-09",
-      "category": "safety",
-      "title_ja": "Scaling a coordinated response to critical vulnerabilities",
-      "original_title": "Scaling a coordinated response to critical vulnerabilities",
-      "summary_ja": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "url": "https://openai.com/index/vulnerability-response-with-ai"
     },
     {
       "id": "anthropic-claude-for-teachers-2026-07-14",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-14T09:28:35+00:00",
+  "updated_at": "2026-12-15T15:22:46+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",

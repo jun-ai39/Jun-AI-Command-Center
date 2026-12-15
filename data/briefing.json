@@ -1,70 +1,70 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T09:28:45+00:00",
+  "generated_at": "2026-12-15T15:22:57+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "AIモデルの学習の仕組み「我々には分からない」　米アントロピックCEO",
-      "category": "世界情勢",
+      "title": "グテーレス国連事務総長が最後の演説、深刻化する紛争と分裂嘆く",
+      "category": "紛争",
       "source": "BBC News 日本語",
-      "published_at": "Mon, 14 Dec 2026 08:33:00 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c61wrx904q3lo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Tue, 15 Dec 2026 11:56:26 GMT",
+      "url": "https://www.bbc.com/japanese/articles/c6x2wvnywy24o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "いたるところに破壊の跡……セルビアの爆薬工場の爆発、甚大な被害を受けた町をBBCが取材",
+      "title": "米投資家バフェット氏、長年の従業員らに数百万ドルの遺産",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Mon, 14 Dec 2026 08:20:17 GMT",
-      "url": "https://www.bbc.com/japanese/watch/cqkgmvzvl775o?at_medium=RSS&at_campaign=rss"
+      "published_at": "Tue, 15 Dec 2026 11:24:23 GMT",
+      "url": "https://www.bbc.com/japanese/articles/ckdd18412gj5o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "カナダのマーティン元首相が死去、88歳　財政黒字や同性婚の実現に貢献",
-      "category": "世界情勢",
+      "title": "トランプ氏、G20サミットでのプーチン氏批判に反論　戦争終結には「2人必要」だと",
+      "category": "紛争",
       "source": "BBC News 日本語",
-      "published_at": "Mon, 14 Dec 2026 07:41:21 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c5742e0wr1rxo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Tue, 15 Dec 2026 08:28:19 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cxnv40denjyro?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
     {
       "label": "株式",
       "value": "上昇 0・下落 5・横ばい 0",
-      "detail": "最大変動：NYダウ -3.48%"
+      "detail": "最大変動：NYダウ -4.97%"
     },
     {
       "label": "暗号資産",
       "value": "上昇 0・下落 4・横ばい 0",
-      "detail": "最大変動：Bitcoin -2.45%"
+      "detail": "最大変動：Ethereum -5.90%"
     },
     {
       "label": "市場心理",
-      "value": "6 / 100",
+      "value": "5 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "161.865 JPY",
-      "detail": "前日比 +0.96%"
+      "value": "161.981 JPY",
+      "detail": "前日比 +0.78%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "AIモデルの学習の仕組み「我々には分からない」　米アントロピックCEO",
-      "meta": "世界情勢・BBC News 日本語",
+      "detail": "グテーレス国連事務総長が最後の演説、深刻化する紛争と分裂嘆く",
+      "meta": "紛争・BBC News 日本語",
       "level": "normal"
     },
     {
       "title": "株式市場の最大変動",
-      "detail": "NYダウが前日比-3.48%です。",
+      "detail": "NYダウが前日比-4.97%です。",
       "meta": "取得対象の中で絶対値が最大",
       "level": "alert"
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは6（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは5（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-14T09:28:34+00:00",
-    "market": "2026-12-14T09:28:45+00:00"
+    "news": "2026-12-15T15:22:46+00:00",
+    "market": "2026-12-15T15:22:57+00:00"
   }
 }

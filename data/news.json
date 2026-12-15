@@ -1,88 +1,88 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-14T09:28:34+00:00",
+  "updated_at": "2026-12-15T15:22:46+00:00",
   "source": "Official news RSS feeds",
   "items": [
     {
-      "title": "バーナム英首相、G20サミットでプーチン氏を非難すると　リモートで参加なら",
+      "title": "プーチン氏、ウクライナでの戦争は侵攻ではないとG20サミットで主張　バーナム氏は「殺りくをやめる」よう要求",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cwn704d8012yo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cwn83m3r27jdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Mon, 14 Dec 2026 04:12:49 GMT"
+      "category": "紛争",
+      "region": "europe",
+      "published_at": "Tue, 15 Dec 2026 02:49:51 GMT"
     },
     {
-      "title": "セルビアの工場で大規模爆発、14人死亡　住民6000人超が避難生活",
+      "title": "トランプ氏、G20サミットでのプーチン氏批判に反論　戦争終結には「2人必要」だと",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/ckn80e6j2ld0o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cxnv40denjyro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Mon, 14 Dec 2026 04:25:32 GMT"
+      "category": "紛争",
+      "region": "north-america",
+      "published_at": "Tue, 15 Dec 2026 08:28:19 GMT"
     },
     {
-      "title": "イスラエル新外相、ガザ住民の苦しみは「人道的な悲劇」と　前政権から大きな転換",
+      "title": "中国系移民の地下鉄での暴行死、17歳被告が無罪主張　米ニューヨーク",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cqr7gd4x2ln2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "middle-east",
-      "published_at": "Mon, 14 Dec 2026 07:12:32 GMT"
-    },
-    {
-      "title": "いたるところに破壊の跡……セルビアの爆薬工場の爆発、甚大な被害を受けた町をBBCが取材",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/watch/cqkgmvzvl775o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Mon, 14 Dec 2026 08:20:17 GMT"
-    },
-    {
-      "title": "AIモデルの学習の仕組み「我々には分からない」　米アントロピックCEO",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c61wrx904q3lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Mon, 14 Dec 2026 08:33:00 GMT"
-    },
-    {
-      "title": "「大惨事だ」　セルビアの爆薬工場爆発の瞬間映像",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/watch/cqrmg9x432d0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Mon, 14 Dec 2026 07:12:22 GMT"
-    },
-    {
-      "title": "中国北西部でM5.8の地震、少なくとも61人死亡＝国営メディア",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cm0ev39gglzvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "災害",
-      "region": "asia",
-      "published_at": "Mon, 14 Dec 2026 07:20:51 GMT"
-    },
-    {
-      "title": "カナダのマーティン元首相が死去、88歳　財政黒字や同性婚の実現に貢献",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c5742e0wr1rxo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cxg5rj8g713go?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
       "region": "north-america",
-      "published_at": "Mon, 14 Dec 2026 07:41:21 GMT"
+      "published_at": "Tue, 15 Dec 2026 04:52:18 GMT"
     },
     {
-      "title": "ハリー英王子夫妻や元英首相らのパスポート情報が流出か……各国の入管システムの欠陥を米研究者が指摘",
+      "title": "6月のサイバー攻撃、「ほぼ確実」にロシアが関与と英首相　エネルギー部門が標的に",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cxm2mgl08mldo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/c52e897k3jpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "europe",
+      "published_at": "Tue, 15 Dec 2026 07:12:23 GMT"
+    },
+    {
+      "title": "米投資家バフェット氏、長年の従業員らに数百万ドルの遺産",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/ckdd18412gj5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
       "region": "global",
-      "published_at": "Sat, 12 Dec 2026 01:06:31 GMT"
+      "published_at": "Tue, 15 Dec 2026 11:24:23 GMT"
+    },
+    {
+      "title": "グテーレス国連事務総長が最後の演説、深刻化する紛争と分裂嘆く",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c6x2wvnywy24o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "global",
+      "published_at": "Tue, 15 Dec 2026 11:56:26 GMT"
+    },
+    {
+      "title": "ロシア、クリスマスと新年の停戦への同意を発表　ウクライナはすでに表明",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cv5y1jyx2j79o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "europe",
+      "published_at": "Tue, 15 Dec 2026 06:25:13 GMT"
+    },
+    {
+      "title": "モロッコ、初の駐イスラエル大使を任命　アイゼンコット首相のルーツ歓迎",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cq78238ye283o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "middle-east",
+      "published_at": "Tue, 15 Dec 2026 05:37:58 GMT"
+    },
+    {
+      "title": "G20サミットで外交とトランプ・ブランドが衝突",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/watch/cwlym7ykvxe7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "外交",
+      "region": "north-america",
+      "published_at": "Tue, 15 Dec 2026 04:29:56 GMT"
     }
   ]
 }
