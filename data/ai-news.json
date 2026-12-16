@@ -22,6 +22,105 @@
   ],
   "items": [
     {
+      "id": "openai-4e15380ee7ce",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-16",
+      "category": "product",
+      "title_ja": "The judgement bubble",
+      "original_title": "The judgement bubble",
+      "summary_ja": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "url": "https://openai.com/index/the-judgement-bubble"
+    },
+    {
+      "id": "openai-e86aae62215a",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-16",
+      "category": "model",
+      "title_ja": "Dynamic Weird Machine Programming",
+      "original_title": "Dynamic Weird Machine Programming",
+      "summary_ja": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
+      "id": "google-9c626afa46de",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-16",
+      "category": "model",
+      "title_ja": "Gemini Decision 2: A frontier decision model",
+      "original_title": "Gemini Decision 2: A frontier decision model",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+      "id": "google-472a13cd5b8a",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-16",
+      "category": "product",
+      "title_ja": "A more helpful creative agent in Google Flow",
+      "original_title": "A more helpful creative agent in Google Flow",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+    },
+    {
+      "id": "google-b56d6877563c",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-16",
+      "category": "product",
+      "title_ja": "Lyria 4: Evolving music generation into co-production",
+      "original_title": "Lyria 4: Evolving music generation into co-production",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
+    {
+      "id": "google-6aa745407325",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-16",
+      "category": "product",
+      "title_ja": "Introducing Lyria 4 in Google Flow Music",
+      "original_title": "Introducing Lyria 4 in Google Flow Music",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+    },
+    {
+      "id": "google-0ae6a8cc1875",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-16",
+      "category": "product",
+      "title_ja": "Announcing the first research projects selected for REPLIQA",
+      "original_title": "Announcing the first research projects selected for REPLIQA",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/"
+    },
+    {
+      "id": "google-d479c9a88cf5",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-16",
+      "category": "model",
+      "title_ja": "How Gemini 4 is helping scientists accelerate their research",
+      "original_title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    },
+    {
+      "id": "google-f8e83d85f199",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-16",
+      "category": "product",
+      "title_ja": "Helping AI understand people in their own languages and cultures",
+      "original_title": "Helping AI understand people in their own languages and cultures",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/"
+    },
+    {
       "id": "google-3681d10be001",
       "source": "google",
       "source_name": "Google",
@@ -42,6 +141,17 @@
       "original_title": "AI use is accelerating. So is the gap between companies.",
       "summary_ja": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "url": "https://openai.com/index/enterprise-ai-in-2027"
+    },
+    {
+      "id": "openai-4e8d7ac29fe6",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-15",
+      "category": "safety",
+      "title_ja": "How Meesho lets AI clear low-risk pull requests",
+      "original_title": "How Meesho lets AI clear low-risk pull requests",
+      "summary_ja": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
     },
     {
       "id": "openai-974ad9b2839a",
@@ -99,17 +209,6 @@
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
     },
     {
-      "id": "google-f8f889064aa8",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-15",
-      "category": "model",
-      "title_ja": "The biggest upgrade to Gemini Live yet",
-      "original_title": "The biggest upgrade to Gemini Live yet",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
-    },
-    {
       "id": "openai-062ab09e0119",
       "source": "openai",
       "source_name": "OpenAI",
@@ -119,28 +218,6 @@
       "original_title": "Preserving human understanding in the age of superintelligence",
       "summary_ja": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "url": "https://openai.com/index/preserving-human-understanding"
-    },
-    {
-      "id": "openai-be7dd943d581",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-14",
-      "category": "product",
-      "title_ja": "How teams across MIXI build software with Codex",
-      "original_title": "How teams across MIXI build software with Codex",
-      "summary_ja": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "url": "https://openai.com/business/customer-stories/mixi-codex"
-    },
-    {
-      "id": "openai-5410625b4f9d",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-14",
-      "category": "product",
-      "title_ja": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "original_title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "summary_ja": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
     },
     {
       "id": "openai-cf43bdf13289",
@@ -154,92 +231,15 @@
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
     },
     {
-      "id": "openai-c530ccf18939",
+      "id": "openai-5410625b4f9d",
       "source": "openai",
       "source_name": "OpenAI",
-      "published_at": "2026-12-12",
-      "category": "model",
-      "title_ja": "Introducing GPT‑6.3 Astra",
-      "original_title": "Introducing GPT‑6.3 Astra",
-      "summary_ja": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-    },
-    {
-      "id": "google-4a7981af3919",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-12",
-      "category": "model",
-      "title_ja": "14 of the top Nano Banana trends of 2026",
-      "original_title": "14 of the top Nano Banana trends of 2026",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/"
-    },
-    {
-      "id": "google-7b6035ac2101",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-12",
+      "published_at": "2026-12-14",
       "category": "product",
-      "title_ja": "10 years of showing our work in health and AI",
-      "original_title": "10 years of showing our work in health and AI",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/"
-    },
-    {
-      "id": "openai-e81222d19300",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-11",
-      "category": "model",
-      "title_ja": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "original_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "summary_ja": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-    },
-    {
-      "id": "google-7a66fed6405e",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-11",
-      "category": "product",
-      "title_ja": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
-      "original_title": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/"
-    },
-    {
-      "id": "google-4d5c747c0884",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-11",
-      "category": "product",
-      "title_ja": "Get more done in Chrome with 3 updates to skills",
-      "original_title": "Get more done in Chrome with 3 updates to skills",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
-    },
-    {
-      "id": "google-cb97825bf01e",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-11",
-      "category": "model",
-      "title_ja": "Accurate, robust transcription for real-world audio",
-      "original_title": "Accurate, robust transcription for real-world audio",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
-    },
-    {
-      "id": "google-da98d010a0f8",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-11",
-      "category": "product",
-      "title_ja": "Search Live adds new visual responses for your voice conversations.",
-      "original_title": "Search Live adds new visual responses for your voice conversations.",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+      "title_ja": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "original_title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary_ja": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
     },
     {
       "id": "anthropic-claude-for-teachers-2026-07-14",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-15T15:22:46+00:00",
+  "updated_at": "2026-12-16T09:29:24+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",

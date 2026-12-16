@@ -1,88 +1,88 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-15T15:22:46+00:00",
+  "updated_at": "2026-12-16T09:29:23+00:00",
   "source": "Official news RSS feeds",
   "items": [
     {
-      "title": "プーチン氏、ウクライナでの戦争は侵攻ではないとG20サミットで主張　バーナム氏は「殺りくをやめる」よう要求",
+      "title": "トランプ氏、和平求めているのはプーチン氏でゼレンスキー氏ではないと主張　G20閉幕",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cwn83m3r27jdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "europe",
-      "published_at": "Tue, 15 Dec 2026 02:49:51 GMT"
-    },
-    {
-      "title": "トランプ氏、G20サミットでのプーチン氏批判に反論　戦争終結には「2人必要」だと",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cxnv40denjyro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "north-america",
-      "published_at": "Tue, 15 Dec 2026 08:28:19 GMT"
-    },
-    {
-      "title": "中国系移民の地下鉄での暴行死、17歳被告が無罪主張　米ニューヨーク",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cxg5rj8g713go?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/c9zr5d4j3jj8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
       "region": "north-america",
-      "published_at": "Tue, 15 Dec 2026 04:52:18 GMT"
+      "published_at": "Wed, 16 Dec 2026 05:18:27 GMT"
     },
     {
-      "title": "6月のサイバー攻撃、「ほぼ確実」にロシアが関与と英首相　エネルギー部門が標的に",
+      "title": "ロシアめぐるトランプ氏とアメリカの同盟国との亀裂あらわに　G20首脳会議",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c52e897k3jpno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "europe",
-      "published_at": "Tue, 15 Dec 2026 07:12:23 GMT"
-    },
-    {
-      "title": "米投資家バフェット氏、長年の従業員らに数百万ドルの遺産",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/ckdd18412gj5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Tue, 15 Dec 2026 11:24:23 GMT"
-    },
-    {
-      "title": "グテーレス国連事務総長が最後の演説、深刻化する紛争と分裂嘆く",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c6x2wvnywy24o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "global",
-      "published_at": "Tue, 15 Dec 2026 11:56:26 GMT"
-    },
-    {
-      "title": "ロシア、クリスマスと新年の停戦への同意を発表　ウクライナはすでに表明",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cv5y1jyx2j79o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "europe",
-      "published_at": "Tue, 15 Dec 2026 06:25:13 GMT"
-    },
-    {
-      "title": "モロッコ、初の駐イスラエル大使を任命　アイゼンコット首相のルーツ歓迎",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cq78238ye283o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "middle-east",
-      "published_at": "Tue, 15 Dec 2026 05:37:58 GMT"
-    },
-    {
-      "title": "G20サミットで外交とトランプ・ブランドが衝突",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/watch/cwlym7ykvxe7o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/watch/cx30ge9zlzp5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "外交",
       "region": "north-america",
-      "published_at": "Tue, 15 Dec 2026 04:29:56 GMT"
+      "published_at": "Wed, 16 Dec 2026 07:01:12 GMT"
+    },
+    {
+      "title": "バーナム英首相、ウクライナめぐる英の対ロ政策は不変と主張　「戦略的敗北」発言が国内で物議",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cvde18gde97xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "japan",
+      "published_at": "Wed, 16 Dec 2026 02:28:55 GMT"
+    },
+    {
+      "title": "AIが人間を超える「シンギュラリティー」は到来している　米アンソロピック共同創業者が発言",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cqvg2rdnl2ldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Wed, 16 Dec 2026 05:51:03 GMT"
+    },
+    {
+      "title": "米ロ首脳の「友情」が戦争終結の妨げと……駐米英大使の文書流出、首相官邸が調査",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c60qjk5q9w33o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "global",
+      "published_at": "Wed, 16 Dec 2026 05:05:28 GMT"
+    },
+    {
+      "title": "独極右AfD、ザクセン・アンハルト州で「再移住」事務所の開設を計画",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c68x0zyyjegyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Wed, 16 Dec 2026 06:46:57 GMT"
+    },
+    {
+      "title": "米ミネソタ州、プレティさん射殺事件で国境警備捜査官を起訴",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c6vg20kvk7zko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Wed, 16 Dec 2026 02:06:56 GMT"
+    },
+    {
+      "title": "トランプ氏、宣誓下での証言録取に同意　BBCに対する名誉毀損訴訟",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cmge3l5vz4wgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "north-america",
+      "published_at": "Wed, 16 Dec 2026 01:43:00 GMT"
+    },
+    {
+      "title": "コーミー元FBI長官への訴追無効と米連邦地裁　機密情報漏洩めぐり",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cqm2ld1jlgyjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Wed, 16 Dec 2026 03:33:25 GMT"
     }
   ]
 }
