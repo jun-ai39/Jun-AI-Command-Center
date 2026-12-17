@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-16",
+  "verified_at": "2026-12-17",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -22,15 +22,103 @@
   ],
   "items": [
     {
-      "id": "openai-4e15380ee7ce",
+      "id": "google-82c960500bae",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-17",
+      "category": "model",
+      "title_ja": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "original_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "id": "google-3f047fbfba87",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-17",
+      "category": "product",
+      "title_ja": "Balance lead volume and lead quality in your Google Ads campaigns.",
+      "original_title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/"
+    },
+    {
+      "id": "google-7d0c9a2a72bb",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-17",
+      "category": "product",
+      "title_ja": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "original_title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/"
+    },
+    {
+      "id": "google-42bffd18f024",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-17",
+      "category": "product",
+      "title_ja": "Generate more AI videos in Google Vids through January 31",
+      "original_title": "Generate more AI videos in Google Vids through January 31",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/"
+    },
+    {
+      "id": "google-01e966d6e6c0",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-17",
+      "category": "education",
+      "title_ja": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+      "original_title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/"
+    },
+    {
+      "id": "google-ca276324674d",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-17",
+      "category": "education",
+      "title_ja": "Providing schools and parents controls for AI products",
+      "original_title": "Providing schools and parents controls for AI products",
+      "summary_ja": "We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students.",
+      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+    },
+    {
+      "id": "google-ebba7d7b1d91",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-17",
+      "category": "model",
+      "title_ja": "Advancing frontier cyber defense with Gemini Titanium",
+      "original_title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "id": "openai-b9e09e746230",
       "source": "openai",
       "source_name": "OpenAI",
       "published_at": "2026-12-16",
-      "category": "product",
-      "title_ja": "The judgement bubble",
-      "original_title": "The judgement bubble",
-      "summary_ja": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "url": "https://openai.com/index/the-judgement-bubble"
+      "category": "model",
+      "title_ja": "How Deutsche Telekom turns conversation into connection",
+      "original_title": "How Deutsche Telekom turns conversation into connection",
+      "summary_ja": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+    },
+    {
+      "id": "openai-620dd4cd8a62",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-16",
+      "category": "safety",
+      "title_ja": "How Brex is testing Daybreak to speed up security reviews",
+      "original_title": "How Brex is testing Daybreak to speed up security reviews",
+      "summary_ja": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
     },
     {
       "id": "openai-e86aae62215a",
@@ -44,6 +132,17 @@
       "url": "https://openai.com/index/dynamic-weird-machine-programming"
     },
     {
+      "id": "openai-4e15380ee7ce",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-16",
+      "category": "product",
+      "title_ja": "The judgement bubble",
+      "original_title": "The judgement bubble",
+      "summary_ja": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "url": "https://openai.com/index/the-judgement-bubble"
+    },
+    {
       "id": "google-9c626afa46de",
       "source": "google",
       "source_name": "Google",
@@ -53,28 +152,6 @@
       "original_title": "Gemini Decision 2: A frontier decision model",
       "summary_ja": "詳細は公式記事で確認してください。",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
-    },
-    {
-      "id": "google-472a13cd5b8a",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-16",
-      "category": "product",
-      "title_ja": "A more helpful creative agent in Google Flow",
-      "original_title": "A more helpful creative agent in Google Flow",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
-    },
-    {
-      "id": "google-b56d6877563c",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-16",
-      "category": "product",
-      "title_ja": "Lyria 4: Evolving music generation into co-production",
-      "original_title": "Lyria 4: Evolving music generation into co-production",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
     },
     {
       "id": "google-6aa745407325",
@@ -88,48 +165,15 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
     },
     {
-      "id": "google-0ae6a8cc1875",
+      "id": "google-472a13cd5b8a",
       "source": "google",
       "source_name": "Google",
       "published_at": "2026-12-16",
       "category": "product",
-      "title_ja": "Announcing the first research projects selected for REPLIQA",
-      "original_title": "Announcing the first research projects selected for REPLIQA",
+      "title_ja": "A more helpful creative agent in Google Flow",
+      "original_title": "A more helpful creative agent in Google Flow",
       "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/"
-    },
-    {
-      "id": "google-d479c9a88cf5",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-16",
-      "category": "model",
-      "title_ja": "How Gemini 4 is helping scientists accelerate their research",
-      "original_title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-    },
-    {
-      "id": "google-f8e83d85f199",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-16",
-      "category": "product",
-      "title_ja": "Helping AI understand people in their own languages and cultures",
-      "original_title": "Helping AI understand people in their own languages and cultures",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/"
-    },
-    {
-      "id": "google-3681d10be001",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-16",
-      "category": "product",
-      "title_ja": "How scientists really use AI, according to new data",
-      "original_title": "How scientists really use AI, according to new data",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
     },
     {
       "id": "openai-297804c941d4",
@@ -187,28 +231,6 @@
       "url": "https://openai.com/index/is-insurance-the-answer"
     },
     {
-      "id": "google-c5aed2515ead",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-15",
-      "category": "education",
-      "title_ja": "3 things we learned from 60 million AI interactions",
-      "original_title": "3 things we learned from 60 million AI interactions",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
-    },
-    {
-      "id": "google-5326e922b692",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-15",
-      "category": "model",
-      "title_ja": "Meet the new Gemini agent, built to stay steps ahead",
-      "original_title": "Meet the new Gemini agent, built to stay steps ahead",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
-    },
-    {
       "id": "openai-062ab09e0119",
       "source": "openai",
       "source_name": "OpenAI",
@@ -218,28 +240,6 @@
       "original_title": "Preserving human understanding in the age of superintelligence",
       "summary_ja": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "url": "https://openai.com/index/preserving-human-understanding"
-    },
-    {
-      "id": "openai-cf43bdf13289",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-14",
-      "category": "product",
-      "title_ja": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "original_title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary_ja": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
-    },
-    {
-      "id": "openai-5410625b4f9d",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-14",
-      "category": "product",
-      "title_ja": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "original_title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "summary_ja": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
     },
     {
       "id": "anthropic-claude-for-teachers-2026-07-14",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-16T09:29:24+00:00",
+  "updated_at": "2026-12-17T01:45:57+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",

@@ -1,10 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T09:29:34+00:00",
+  "generated_at": "2026-12-17T01:46:07+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
+    {
+      "title": "イスラエル砲撃、ゴラン高原の国連平和維持部隊施設に着弾　4人死亡",
+      "category": "世界情勢",
+      "source": "BBC News 日本語",
+      "published_at": "Thu, 17 Dec 2026 01:34:11 GMT",
+      "url": "https://www.bbc.com/japanese/articles/c6kgrrv0ym3zo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "title": "ロシアめぐるトランプ氏とアメリカの同盟国との亀裂あらわに　G20首脳会議",
       "category": "外交",
@@ -18,53 +25,46 @@
       "source": "BBC News 日本語",
       "published_at": "Wed, 16 Dec 2026 06:46:57 GMT",
       "url": "https://www.bbc.com/japanese/articles/c68x0zyyjegyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "AIが人間を超える「シンギュラリティー」は到来している　米アンソロピック共同創業者が発言",
-      "category": "世界情勢",
-      "source": "BBC News 日本語",
-      "published_at": "Wed, 16 Dec 2026 05:51:03 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cqvg2rdnl2ldo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
     {
       "label": "株式",
-      "value": "上昇 0・下落 5・横ばい 0",
-      "detail": "最大変動：NYダウ -5.96%"
+      "value": "上昇 2・下落 3・横ばい 0",
+      "detail": "最大変動：NYダウ -5.56%"
     },
     {
       "label": "暗号資産",
-      "value": "上昇 0・下落 4・横ばい 0",
-      "detail": "最大変動：Bitcoin -1.91%"
+      "value": "上昇 4・下落 0・横ばい 0",
+      "detail": "最大変動：Bitcoin +1.94%"
     },
     {
       "label": "市場心理",
-      "value": "6 / 100",
+      "value": "8 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "162.077 JPY",
-      "detail": "前日比 +0.61%"
+      "value": "162.065 JPY",
+      "detail": "前日比 +0.31%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "ロシアめぐるトランプ氏とアメリカの同盟国との亀裂あらわに　G20首脳会議",
-      "meta": "外交・BBC News 日本語",
+      "detail": "イスラエル砲撃、ゴラン高原の国連平和維持部隊施設に着弾　4人死亡",
+      "meta": "世界情勢・BBC News 日本語",
       "level": "normal"
     },
     {
       "title": "株式市場の最大変動",
-      "detail": "NYダウが前日比-5.96%です。",
+      "detail": "NYダウが前日比-5.56%です。",
       "meta": "取得対象の中で絶対値が最大",
       "level": "alert"
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは6（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは8（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-16T09:29:23+00:00",
-    "market": "2026-12-16T09:29:34+00:00"
+    "news": "2026-12-17T01:45:57+00:00",
+    "market": "2026-12-17T01:46:07+00:00"
   }
 }
