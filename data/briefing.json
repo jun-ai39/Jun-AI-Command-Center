@@ -1,42 +1,42 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T01:46:07+00:00",
+  "generated_at": "2026-12-18T00:29:38+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "イスラエル砲撃、ゴラン高原の国連平和維持部隊施設に着弾　4人死亡",
+      "title": "トランプ氏、「エプスティーン資料」追加公開法案に拒否権　成立直前に",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Thu, 17 Dec 2026 01:34:11 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c6kgrrv0ym3zo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Thu, 17 Dec 2026 09:50:48 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cwlyllq0j004o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "ロシアめぐるトランプ氏とアメリカの同盟国との亀裂あらわに　G20首脳会議",
-      "category": "外交",
-      "source": "BBC News 日本語",
-      "published_at": "Wed, 16 Dec 2026 07:01:12 GMT",
-      "url": "https://www.bbc.com/japanese/watch/cx30ge9zlzp5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "独極右AfD、ザクセン・アンハルト州で「再移住」事務所の開設を計画",
+      "title": "イギリス全世帯がBBC受信料を払う政府計画、国民の反応は？",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Wed, 16 Dec 2026 06:46:57 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c68x0zyyjegyo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Thu, 17 Dec 2026 08:44:12 GMT",
+      "url": "https://www.bbc.com/japanese/watch/c6j4rr58zd4jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "【解説】 イギリス全世帯からBBC受信料150ポンド……新計画には抵抗が予想される",
+      "category": "世界情勢",
+      "source": "BBC News 日本語",
+      "published_at": "Thu, 17 Dec 2026 07:27:20 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cr3egg49198do?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
     {
       "label": "株式",
-      "value": "上昇 2・下落 3・横ばい 0",
-      "detail": "最大変動：NYダウ -5.56%"
+      "value": "上昇 4・下落 1・横ばい 0",
+      "detail": "最大変動：NASDAQ総合 +4.65%"
     },
     {
       "label": "暗号資産",
       "value": "上昇 4・下落 0・横ばい 0",
-      "detail": "最大変動：Bitcoin +1.94%"
+      "detail": "最大変動：Ethereum +6.02%"
     },
     {
       "label": "市場心理",
@@ -45,20 +45,20 @@
     },
     {
       "label": "ドル円",
-      "value": "162.065 JPY",
-      "detail": "前日比 +0.31%"
+      "value": "161.627 JPY",
+      "detail": "前日比 +0.13%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "イスラエル砲撃、ゴラン高原の国連平和維持部隊施設に着弾　4人死亡",
+      "detail": "トランプ氏、「エプスティーン資料」追加公開法案に拒否権　成立直前に",
       "meta": "世界情勢・BBC News 日本語",
       "level": "normal"
     },
     {
       "title": "株式市場の最大変動",
-      "detail": "NYダウが前日比-5.56%です。",
+      "detail": "NASDAQ総合が前日比+4.65%です。",
       "meta": "取得対象の中で絶対値が最大",
       "level": "alert"
     },
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-17T01:45:57+00:00",
-    "market": "2026-12-17T01:46:07+00:00"
+    "news": "2026-12-18T00:29:27+00:00",
+    "market": "2026-12-18T00:29:38+00:00"
   }
 }

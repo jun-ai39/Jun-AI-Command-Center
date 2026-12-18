@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-17",
+  "verified_at": "2026-12-18",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -21,6 +21,83 @@
     }
   ],
   "items": [
+    {
+      "id": "openai-87588e29dd02",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-18",
+      "category": "model",
+      "title_ja": "Global post-election report",
+      "original_title": "Global post-election report",
+      "summary_ja": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "url": "https://openai.com/index/global-post-election-report"
+    },
+    {
+      "id": "google-1c87461fab3f",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-18",
+      "category": "product",
+      "title_ja": "Here’s how we help cities time traffic lights to cut emissions.",
+      "original_title": "Here’s how we help cities time traffic lights to cut emissions.",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/"
+    },
+    {
+      "id": "google-7ac795cbc19b",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-18",
+      "category": "product",
+      "title_ja": "Inside our project to curb stop-and-go traffic",
+      "original_title": "Inside our project to curb stop-and-go traffic",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/"
+    },
+    {
+      "id": "google-573b9c4505cf",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-18",
+      "category": "product",
+      "title_ja": "A new fund to help scientists validate AI-generated ideas",
+      "original_title": "A new fund to help scientists validate AI-generated ideas",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
+    },
+    {
+      "id": "google-c55ac896ce09",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-18",
+      "category": "model",
+      "title_ja": "Introducing EmbeddingGemma for Biomedicine",
+      "original_title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+    },
+    {
+      "id": "openai-a9e79e8ade0e",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-17",
+      "category": "model",
+      "title_ja": "PerfectTed is making AI everyone’s advantage",
+      "original_title": "PerfectTed is making AI everyone’s advantage",
+      "summary_ja": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "url": "https://openai.com/business/customer-stories/perfectted"
+    },
+    {
+      "id": "google-5780ebee5f59",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-17",
+      "category": "product",
+      "title_ja": "What artists taught us about creative tools in 2026",
+      "original_title": "What artists taught us about creative tools in 2026",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+    },
     {
       "id": "google-82c960500bae",
       "source": "google",
@@ -77,28 +154,6 @@
       "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/"
     },
     {
-      "id": "google-ca276324674d",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-17",
-      "category": "education",
-      "title_ja": "Providing schools and parents controls for AI products",
-      "original_title": "Providing schools and parents controls for AI products",
-      "summary_ja": "We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students.",
-      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
-    },
-    {
-      "id": "google-ebba7d7b1d91",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-17",
-      "category": "model",
-      "title_ja": "Advancing frontier cyber defense with Gemini Titanium",
-      "original_title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-    },
-    {
       "id": "openai-b9e09e746230",
       "source": "openai",
       "source_name": "OpenAI",
@@ -141,39 +196,6 @@
       "original_title": "The judgement bubble",
       "summary_ja": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "url": "https://openai.com/index/the-judgement-bubble"
-    },
-    {
-      "id": "google-9c626afa46de",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-16",
-      "category": "model",
-      "title_ja": "Gemini Decision 2: A frontier decision model",
-      "original_title": "Gemini Decision 2: A frontier decision model",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
-    },
-    {
-      "id": "google-6aa745407325",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-16",
-      "category": "product",
-      "title_ja": "Introducing Lyria 4 in Google Flow Music",
-      "original_title": "Introducing Lyria 4 in Google Flow Music",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
-    },
-    {
-      "id": "google-472a13cd5b8a",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-16",
-      "category": "product",
-      "title_ja": "A more helpful creative agent in Google Flow",
-      "original_title": "A more helpful creative agent in Google Flow",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
     },
     {
       "id": "openai-297804c941d4",
@@ -220,28 +242,6 @@
       "url": "https://openai.com/index/meet-skydive"
     },
     {
-      "id": "openai-07658956d3a4",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-15",
-      "category": "safety",
-      "title_ja": "Is insurance the answer?",
-      "original_title": "Is insurance the answer?",
-      "summary_ja": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "url": "https://openai.com/index/is-insurance-the-answer"
-    },
-    {
-      "id": "openai-062ab09e0119",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-14",
-      "category": "business",
-      "title_ja": "Preserving human understanding in the age of superintelligence",
-      "original_title": "Preserving human understanding in the age of superintelligence",
-      "summary_ja": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "url": "https://openai.com/index/preserving-human-understanding"
-    },
-    {
       "id": "anthropic-claude-for-teachers-2026-07-14",
       "source": "anthropic",
       "source_name": "Anthropic",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-17T01:45:57+00:00",
+  "updated_at": "2026-12-18T00:29:27+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",

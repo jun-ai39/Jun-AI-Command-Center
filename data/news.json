@@ -1,8 +1,17 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T01:45:57+00:00",
+  "updated_at": "2026-12-18T00:29:27+00:00",
   "source": "Official news RSS feeds",
   "items": [
+    {
+      "title": "トランプ氏、「エプスティーン資料」追加公開法案に拒否権　成立直前に",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cwlyllq0j004o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "north-america",
+      "published_at": "Thu, 17 Dec 2026 09:50:48 GMT"
+    },
     {
       "title": "イスラエル砲撃、ゴラン高原の国連平和維持部隊施設に着弾　4人死亡",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
@@ -13,76 +22,67 @@
       "published_at": "Thu, 17 Dec 2026 01:34:11 GMT"
     },
     {
-      "title": "トランプ氏、和平求めているのはプーチン氏でゼレンスキー氏ではないと主張　G20閉幕",
+      "title": "ウクライナとロシア、最大規模の捕虜交換　米特使が立ち会う",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c9zr5d4j3jj8o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/c6z744wqz4y2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
-      "region": "north-america",
-      "published_at": "Wed, 16 Dec 2026 05:18:27 GMT"
+      "region": "europe",
+      "published_at": "Thu, 17 Dec 2026 05:00:37 GMT"
     },
     {
-      "title": "ロシアめぐるトランプ氏とアメリカの同盟国との亀裂あらわに　G20首脳会議",
+      "title": "イギリス政府、国内全世帯がBBC受信料を払う新計画発表",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/watch/cx30ge9zlzp5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "外交",
-      "region": "north-america",
-      "published_at": "Wed, 16 Dec 2026 07:01:12 GMT"
-    },
-    {
-      "title": "バーナム英首相、ウクライナめぐる英の対ロ政策は不変と主張　「戦略的敗北」発言が国内で物議",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cvde18gde97xo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cwx2eey573kgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
       "region": "japan",
-      "published_at": "Wed, 16 Dec 2026 02:28:55 GMT"
+      "published_at": "Thu, 17 Dec 2026 02:48:56 GMT"
     },
     {
-      "title": "AIが人間を超える「シンギュラリティー」は到来している　米アンソロピック共同創業者が発言",
+      "title": "米4州が米中テック8社を提訴　「極めて危険」なAIの開発阻止する構え",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cqvg2rdnl2ldo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/c6n900xeezpvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
       "region": "global",
-      "published_at": "Wed, 16 Dec 2026 05:51:03 GMT"
+      "published_at": "Thu, 17 Dec 2026 03:07:03 GMT"
     },
     {
-      "title": "米ロ首脳の「友情」が戦争終結の妨げと……駐米英大使の文書流出、首相官邸が調査",
+      "title": "【解説】 イギリス全世帯からBBC受信料150ポンド……新計画には抵抗が予想される",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c60qjk5q9w33o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cr3egg49198do?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "global",
-      "published_at": "Wed, 16 Dec 2026 05:05:28 GMT"
+      "category": "世界情勢",
+      "region": "europe",
+      "published_at": "Thu, 17 Dec 2026 07:27:20 GMT"
     },
     {
-      "title": "独極右AfD、ザクセン・アンハルト州で「再移住」事務所の開設を計画",
+      "title": "イギリス全世帯がBBC受信料を払う政府計画、国民の反応は？",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c68x0zyyjegyo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/watch/c6j4rr58zd4jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "europe",
+      "published_at": "Thu, 17 Dec 2026 08:44:12 GMT"
+    },
+    {
+      "title": "アウシュヴィッツ生還者の追悼式典、仏極右・国民連合が出席予定　遺族ら批判",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cm1744e55ew9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
       "region": "global",
-      "published_at": "Wed, 16 Dec 2026 06:46:57 GMT"
+      "published_at": "Thu, 17 Dec 2026 07:02:13 GMT"
     },
     {
-      "title": "米ミネソタ州、プレティさん射殺事件で国境警備捜査官を起訴",
+      "title": "米最高裁、トランプ氏に対するコラムニストへの賠償命令を再審理へ",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c6vg20kvk7zko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Wed, 16 Dec 2026 02:06:56 GMT"
-    },
-    {
-      "title": "トランプ氏、宣誓下での証言録取に同意　BBCに対する名誉毀損訴訟",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cmge3l5vz4wgo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cj5y11w01yv7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "世界情勢",
       "region": "north-america",
-      "published_at": "Wed, 16 Dec 2026 01:43:00 GMT"
+      "published_at": "Thu, 17 Dec 2026 04:43:04 GMT"
     }
   ]
 }
