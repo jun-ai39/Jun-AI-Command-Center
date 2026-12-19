@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-18",
+  "verified_at": "2026-12-19",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -21,6 +21,94 @@
     }
   ],
   "items": [
+    {
+      "id": "google-5deaeedc4f14",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-19",
+      "category": "product",
+      "title_ja": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "original_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    },
+    {
+      "id": "google-d5f66f509930",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-19",
+      "category": "model",
+      "title_ja": "Introducing Gemini Helium",
+      "original_title": "Introducing Gemini Helium",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "id": "openai-88f5bfc0a828",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-18",
+      "category": "product",
+      "title_ja": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "original_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary_ja": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "id": "openai-88243b2551bd",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-18",
+      "category": "education",
+      "title_ja": "How we built Intelligent UI in ChatGPT",
+      "original_title": "How we built Intelligent UI in ChatGPT",
+      "summary_ja": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "id": "openai-59a3bc9939b0",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-18",
+      "category": "model",
+      "title_ja": "Introducing GPT-Live-1.2 with full-duplex video",
+      "original_title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary_ja": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "id": "openai-30bc467cf00a",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-18",
+      "category": "model",
+      "title_ja": "From better models to faster inference with Etched",
+      "original_title": "From better models to faster inference with Etched",
+      "summary_ja": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "url": "https://openai.com/index/faster-inference-with-etched"
+    },
+    {
+      "id": "openai-d83a856607b5",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-18",
+      "category": "model",
+      "title_ja": "Market beyond your means",
+      "original_title": "Market beyond your means",
+      "summary_ja": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "url": "https://openai.com/index/market-beyond-your-means"
+    },
+    {
+      "id": "openai-cafa28babd98",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-18",
+      "category": "model",
+      "title_ja": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "original_title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary_ja": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "url": "https://openai.com/business/customer-stories/qodo"
+    },
     {
       "id": "openai-87588e29dd02",
       "source": "openai",
@@ -132,28 +220,6 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/"
     },
     {
-      "id": "google-42bffd18f024",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-17",
-      "category": "product",
-      "title_ja": "Generate more AI videos in Google Vids through January 31",
-      "original_title": "Generate more AI videos in Google Vids through January 31",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/"
-    },
-    {
-      "id": "google-01e966d6e6c0",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-17",
-      "category": "education",
-      "title_ja": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
-      "original_title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/"
-    },
-    {
       "id": "openai-b9e09e746230",
       "source": "openai",
       "source_name": "OpenAI",
@@ -174,72 +240,6 @@
       "original_title": "How Brex is testing Daybreak to speed up security reviews",
       "summary_ja": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
-    },
-    {
-      "id": "openai-e86aae62215a",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-16",
-      "category": "model",
-      "title_ja": "Dynamic Weird Machine Programming",
-      "original_title": "Dynamic Weird Machine Programming",
-      "summary_ja": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming"
-    },
-    {
-      "id": "openai-4e15380ee7ce",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-16",
-      "category": "product",
-      "title_ja": "The judgement bubble",
-      "original_title": "The judgement bubble",
-      "summary_ja": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "url": "https://openai.com/index/the-judgement-bubble"
-    },
-    {
-      "id": "openai-297804c941d4",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-15",
-      "category": "business",
-      "title_ja": "AI use is accelerating. So is the gap between companies.",
-      "original_title": "AI use is accelerating. So is the gap between companies.",
-      "summary_ja": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027"
-    },
-    {
-      "id": "openai-4e8d7ac29fe6",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-15",
-      "category": "safety",
-      "title_ja": "How Meesho lets AI clear low-risk pull requests",
-      "original_title": "How Meesho lets AI clear low-risk pull requests",
-      "summary_ja": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
-    },
-    {
-      "id": "openai-974ad9b2839a",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-15",
-      "category": "product",
-      "title_ja": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "original_title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary_ja": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "url": "https://openai.com/index/norad-tracks-santa-2026"
-    },
-    {
-      "id": "openai-db0dc8bb8f48",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-15",
-      "category": "model",
-      "title_ja": "Meet Skydive",
-      "original_title": "Meet Skydive",
-      "summary_ja": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "url": "https://openai.com/index/meet-skydive"
     },
     {
       "id": "anthropic-claude-for-teachers-2026-07-14",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-18T00:29:27+00:00",
+  "updated_at": "2026-12-19T00:26:15+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",

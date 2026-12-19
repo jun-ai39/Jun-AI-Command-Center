@@ -1,70 +1,70 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T00:29:38+00:00",
+  "generated_at": "2026-12-19T00:26:25+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "トランプ氏、「エプスティーン資料」追加公開法案に拒否権　成立直前に",
+      "title": "フィリピンのドゥテルテ副大統領、罷免され公職追放　2028年大統領選に出られず",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Thu, 17 Dec 2026 09:50:48 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cwlyllq0j004o?at_medium=RSS&at_campaign=rss"
+      "published_at": "Fri, 18 Dec 2026 13:50:50 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cmg4669qnw6xo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "イギリス全世帯がBBC受信料を払う政府計画、国民の反応は？",
+      "title": "【解説】 バーナム氏、10カ年計画を発表　どんな内容なのか",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Thu, 17 Dec 2026 08:44:12 GMT",
-      "url": "https://www.bbc.com/japanese/watch/c6j4rr58zd4jo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Fri, 18 Dec 2026 06:49:05 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cqm2550n2555o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "【解説】 イギリス全世帯からBBC受信料150ポンド……新計画には抵抗が予想される",
+      "title": "中国系移民のNY地下鉄での暴行死、15歳被告の釈放を裁判所が命じる",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Thu, 17 Dec 2026 07:27:20 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cr3egg49198do?at_medium=RSS&at_campaign=rss"
+      "published_at": "Fri, 18 Dec 2026 06:38:36 GMT",
+      "url": "https://www.bbc.com/japanese/articles/ck0jxx38y5g6o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
     {
       "label": "株式",
-      "value": "上昇 4・下落 1・横ばい 0",
-      "detail": "最大変動：NASDAQ総合 +4.65%"
+      "value": "上昇 5・下落 0・横ばい 0",
+      "detail": "最大変動：NASDAQ総合 +5.51%"
     },
     {
       "label": "暗号資産",
       "value": "上昇 4・下落 0・横ばい 0",
-      "detail": "最大変動：Ethereum +6.02%"
+      "detail": "最大変動：Ethereum +5.05%"
     },
     {
       "label": "市場心理",
-      "value": "8 / 100",
+      "value": "12 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "161.627 JPY",
-      "detail": "前日比 +0.13%"
+      "value": "161.779 JPY",
+      "detail": "前日比 +0.23%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "トランプ氏、「エプスティーン資料」追加公開法案に拒否権　成立直前に",
+      "detail": "フィリピンのドゥテルテ副大統領、罷免され公職追放　2028年大統領選に出られず",
       "meta": "世界情勢・BBC News 日本語",
       "level": "normal"
     },
     {
       "title": "株式市場の最大変動",
-      "detail": "NASDAQ総合が前日比+4.65%です。",
+      "detail": "NASDAQ総合が前日比+5.51%です。",
       "meta": "取得対象の中で絶対値が最大",
       "level": "alert"
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは8（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは12（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-18T00:29:27+00:00",
-    "market": "2026-12-18T00:29:38+00:00"
+    "news": "2026-12-19T00:26:14+00:00",
+    "market": "2026-12-19T00:26:25+00:00"
   }
 }
