@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T00:26:25+00:00",
+  "updated_at": "2026-12-19T23:51:12+00:00",
   "stocks": [
     {
       "symbol": "^N225",
@@ -49,33 +49,33 @@
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 7392996.111010118,
+      "price": 7610771.400033437,
       "currency": "JPY",
-      "change_percent": 1.33511,
+      "change_percent": 2.80658,
       "decimals": 0
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 245694.54923599013,
+      "price": 253070.78250010684,
       "currency": "JPY",
-      "change_percent": 5.0494,
+      "change_percent": 3.24321,
       "decimals": 0
     },
     {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 124.91630176645994,
+      "price": 128.4075337602958,
       "currency": "JPY",
-      "change_percent": 0.43898,
+      "change_percent": 3.06071,
       "decimals": 2
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 9387.75797133485,
+      "price": 9758.598804827549,
       "currency": "JPY",
-      "change_percent": 3.02279,
+      "change_percent": 4.50137,
       "decimals": 0
     }
   ],
@@ -91,9 +91,9 @@
     {
       "symbol": "EUR/JPY",
       "name": "ユーロ円",
-      "price": 172.574,
+      "price": 172.305,
       "currency": "JPY",
-      "change_percent": -0.858854821938413,
+      "change_percent": -1.0133912414042603,
       "decimals": 3
     }
   ],
@@ -101,17 +101,17 @@
     {
       "symbol": "GOLD",
       "name": "金先物",
-      "price": 3675.1,
+      "price": 3677.9,
       "currency": "USD",
-      "change_percent": -0.3929965307892454,
+      "change_percent": -0.3171075455333862,
       "decimals": 2
     },
     {
       "symbol": "WTI",
       "name": "WTI原油先物",
-      "price": 81.05,
+      "price": 80.69,
       "currency": "USD",
-      "change_percent": 4.553663570691436,
+      "change_percent": 4.089267285861715,
       "decimals": 2
     }
   ],

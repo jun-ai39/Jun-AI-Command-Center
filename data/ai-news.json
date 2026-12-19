@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-19",
+  "verified_at": "2026-12-20",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -77,15 +77,26 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2"
     },
     {
-      "id": "openai-30bc467cf00a",
+      "id": "openai-5bd559d36208",
       "source": "openai",
       "source_name": "OpenAI",
       "published_at": "2026-12-18",
       "category": "model",
-      "title_ja": "From better models to faster inference with Etched",
-      "original_title": "From better models to faster inference with Etched",
-      "summary_ja": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "url": "https://openai.com/index/faster-inference-with-etched"
+      "title_ja": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "original_title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary_ja": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    },
+    {
+      "id": "openai-cafa28babd98",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-18",
+      "category": "model",
+      "title_ja": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "original_title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary_ja": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "url": "https://openai.com/business/customer-stories/qodo"
     },
     {
       "id": "openai-d83a856607b5",
@@ -99,15 +110,15 @@
       "url": "https://openai.com/index/market-beyond-your-means"
     },
     {
-      "id": "openai-cafa28babd98",
+      "id": "openai-30bc467cf00a",
       "source": "openai",
       "source_name": "OpenAI",
       "published_at": "2026-12-18",
       "category": "model",
-      "title_ja": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "original_title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "summary_ja": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "url": "https://openai.com/business/customer-stories/qodo"
+      "title_ja": "From better models to faster inference with Etched",
+      "original_title": "From better models to faster inference with Etched",
+      "summary_ja": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "url": "https://openai.com/index/faster-inference-with-etched"
     },
     {
       "id": "openai-87588e29dd02",
@@ -231,17 +242,6 @@
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
     },
     {
-      "id": "openai-620dd4cd8a62",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-16",
-      "category": "safety",
-      "title_ja": "How Brex is testing Daybreak to speed up security reviews",
-      "original_title": "How Brex is testing Daybreak to speed up security reviews",
-      "summary_ja": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
-    },
-    {
       "id": "anthropic-claude-for-teachers-2026-07-14",
       "source": "anthropic",
       "source_name": "Anthropic",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-19T00:26:15+00:00",
+  "updated_at": "2026-12-19T23:51:02+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",

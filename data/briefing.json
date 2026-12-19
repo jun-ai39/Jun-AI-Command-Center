@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T00:26:25+00:00",
+  "generated_at": "2026-12-19T23:51:12+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "フィリピンのドゥテルテ副大統領、罷免され公職追放　2028年大統領選に出られず",
+      "title": "日本が防衛費を大幅増額　「強い危機感の下」で決定と高市首相",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Fri, 18 Dec 2026 13:50:50 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cmg4669qnw6xo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Sat, 19 Dec 2026 05:24:15 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cm9303yzn59lo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "【解説】 バーナム氏、10カ年計画を発表　どんな内容なのか",
+      "title": "バーナム英首相、イギリスは「博物館国家」であってはならないと　貴族院廃止の意図説明",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Fri, 18 Dec 2026 06:49:05 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cqm2550n2555o?at_medium=RSS&at_campaign=rss"
+      "published_at": "Sat, 19 Dec 2026 03:46:22 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cqwy4ynnde1zo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "中国系移民のNY地下鉄での暴行死、15歳被告の釈放を裁判所が命じる",
+      "title": "マドゥロ氏失脚に賭けて巨利得た米兵、電信詐欺で有罪　拘束作戦に関与",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Fri, 18 Dec 2026 06:38:36 GMT",
-      "url": "https://www.bbc.com/japanese/articles/ck0jxx38y5g6o?at_medium=RSS&at_campaign=rss"
+      "published_at": "Sat, 19 Dec 2026 03:11:14 GMT",
+      "url": "https://www.bbc.com/japanese/articles/c6jrer7v937qo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
@@ -36,7 +36,7 @@
     {
       "label": "暗号資産",
       "value": "上昇 4・下落 0・横ばい 0",
-      "detail": "最大変動：Ethereum +5.05%"
+      "detail": "最大変動：Solana +4.50%"
     },
     {
       "label": "市場心理",
@@ -52,7 +52,7 @@
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "フィリピンのドゥテルテ副大統領、罷免され公職追放　2028年大統領選に出られず",
+      "detail": "日本が防衛費を大幅増額　「強い危機感の下」で決定と高市首相",
       "meta": "世界情勢・BBC News 日本語",
       "level": "normal"
     },
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-19T00:26:14+00:00",
-    "market": "2026-12-19T00:26:25+00:00"
+    "news": "2026-12-19T23:51:01+00:00",
+    "market": "2026-12-19T23:51:12+00:00"
   }
 }
