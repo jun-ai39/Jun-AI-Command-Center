@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T23:51:12+00:00",
+  "generated_at": "2026-12-21T00:22:39+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
@@ -35,18 +35,18 @@
     },
     {
       "label": "暗号資産",
-      "value": "上昇 4・下落 0・横ばい 0",
-      "detail": "最大変動：Solana +4.50%"
+      "value": "上昇 0・下落 4・横ばい 0",
+      "detail": "最大変動：XRP -1.93%"
     },
     {
       "label": "市場心理",
-      "value": "12 / 100",
+      "value": "14 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "161.779 JPY",
-      "detail": "前日比 +0.23%"
+      "value": "161.662 JPY",
+      "detail": "前日比 -0.06%"
     }
   ],
   "watch_points": [
@@ -64,7 +64,7 @@
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは12（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは14（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-19T23:51:01+00:00",
-    "market": "2026-12-19T23:51:12+00:00"
+    "news": "2026-12-21T00:22:29+00:00",
+    "market": "2026-12-21T00:22:39+00:00"
   }
 }

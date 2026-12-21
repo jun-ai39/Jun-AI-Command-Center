@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T23:51:01+00:00",
+  "updated_at": "2026-12-21T00:22:29+00:00",
   "source": "Official news RSS feeds",
   "items": [
     {
@@ -13,15 +13,6 @@
       "published_at": "Sat, 19 Dec 2026 05:24:15 GMT"
     },
     {
-      "title": "ウクライナがクリミア半島とロシアをつなぐ橋を攻撃、ロシア当局が発表",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cm7828jg7443o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "europe",
-      "published_at": "Sat, 19 Dec 2026 02:54:03 GMT"
-    },
-    {
       "title": "バーナム英首相、イギリスは「博物館国家」であってはならないと　貴族院廃止の意図説明",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
       "url": "https://www.bbc.com/japanese/articles/cqwy4ynnde1zo?at_medium=RSS&at_campaign=rss",
@@ -29,6 +20,15 @@
       "category": "世界情勢",
       "region": "europe",
       "published_at": "Sat, 19 Dec 2026 03:46:22 GMT"
+    },
+    {
+      "title": "ウクライナがクリミア半島とロシアをつなぐ橋を攻撃、ロシア当局が発表",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cm7828jg7443o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "europe",
+      "published_at": "Sat, 19 Dec 2026 02:54:03 GMT"
     },
     {
       "title": "マンジョーネ被告に拘禁35年以上の量刑　米保険会社CEO殺害",
@@ -58,6 +58,15 @@
       "published_at": "Fri, 18 Dec 2026 05:51:46 GMT"
     },
     {
+      "title": "バーナム氏、貴族院の廃止を10カ年計画で発表　王室は詳細について確約求める",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cm2l55w4l1kjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Fri, 18 Dec 2026 06:32:56 GMT"
+    },
+    {
       "title": "【解説】 バーナム氏、10カ年計画を発表　どんな内容なのか",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
       "url": "https://www.bbc.com/japanese/articles/cqm2550n2555o?at_medium=RSS&at_campaign=rss",
@@ -65,15 +74,6 @@
       "category": "世界情勢",
       "region": "global",
       "published_at": "Fri, 18 Dec 2026 06:49:05 GMT"
-    },
-    {
-      "title": "フィリピンのドゥテルテ副大統領、罷免され公職追放　2028年大統領選に出られず",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cmg4669qnw6xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "asia",
-      "published_at": "Fri, 18 Dec 2026 13:50:50 GMT"
     },
     {
       "title": "ゼレンスキー氏、トランプ氏の主張は「ばかげている」　「ウクライナは和平求めていない」発言に反発",
