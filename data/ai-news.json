@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-22",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -21,6 +21,72 @@
     }
   ],
   "items": [
+    {
+      "id": "google-71e961dcc15b",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-22",
+      "category": "product",
+      "title_ja": "70 of our most helpful tips and prompts of 2026",
+      "original_title": "70 of our most helpful tips and prompts of 2026",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    },
+    {
+      "id": "openai-9935b53850ac",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-21",
+      "category": "product",
+      "title_ja": "Introducing OpenAI Voyager",
+      "original_title": "Introducing OpenAI Voyager",
+      "summary_ja": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "url": "https://openai.com/index/voyager"
+    },
+    {
+      "id": "openai-446ffdd3202a",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-21",
+      "category": "model",
+      "title_ja": "GPT-Ada helps physicists make progress on decades-old problems",
+      "original_title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary_ja": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "url": "https://openai.com/index/gpt-ada-physics"
+    },
+    {
+      "id": "openai-7686e777aa82",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-21",
+      "category": "model",
+      "title_ja": "The next generation of game development",
+      "original_title": "The next generation of game development",
+      "summary_ja": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "url": "https://openai.com/index/next-generation-game-development"
+    },
+    {
+      "id": "openai-8d12fe1fc953",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-21",
+      "category": "model",
+      "title_ja": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "original_title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary_ja": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    },
+    {
+      "id": "openai-7bcfd617ed67",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-21",
+      "category": "safety",
+      "title_ja": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "original_title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary_ja": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
     {
       "id": "google-5deaeedc4f14",
       "source": "google",
@@ -77,39 +143,6 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2"
     },
     {
-      "id": "openai-5bd559d36208",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-18",
-      "category": "model",
-      "title_ja": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "original_title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summary_ja": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
-    },
-    {
-      "id": "openai-cafa28babd98",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-18",
-      "category": "model",
-      "title_ja": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "original_title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "summary_ja": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "url": "https://openai.com/business/customer-stories/qodo"
-    },
-    {
-      "id": "openai-d83a856607b5",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-18",
-      "category": "model",
-      "title_ja": "Market beyond your means",
-      "original_title": "Market beyond your means",
-      "summary_ja": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "url": "https://openai.com/index/market-beyond-your-means"
-    },
-    {
       "id": "openai-30bc467cf00a",
       "source": "openai",
       "source_name": "OpenAI",
@@ -121,15 +154,15 @@
       "url": "https://openai.com/index/faster-inference-with-etched"
     },
     {
-      "id": "openai-87588e29dd02",
+      "id": "openai-cafa28babd98",
       "source": "openai",
       "source_name": "OpenAI",
       "published_at": "2026-12-18",
       "category": "model",
-      "title_ja": "Global post-election report",
-      "original_title": "Global post-election report",
-      "summary_ja": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "url": "https://openai.com/index/global-post-election-report"
+      "title_ja": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "original_title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary_ja": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "url": "https://openai.com/business/customer-stories/qodo"
     },
     {
       "id": "google-1c87461fab3f",
@@ -176,17 +209,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     },
     {
-      "id": "openai-a9e79e8ade0e",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-17",
-      "category": "model",
-      "title_ja": "PerfectTed is making AI everyone’s advantage",
-      "original_title": "PerfectTed is making AI everyone’s advantage",
-      "summary_ja": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "url": "https://openai.com/business/customer-stories/perfectted"
-    },
-    {
       "id": "google-5780ebee5f59",
       "source": "google",
       "source_name": "Google",
@@ -218,28 +240,6 @@
       "original_title": "Balance lead volume and lead quality in your Google Ads campaigns.",
       "summary_ja": "詳細は公式記事で確認してください。",
       "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/"
-    },
-    {
-      "id": "google-7d0c9a2a72bb",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-17",
-      "category": "product",
-      "title_ja": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
-      "original_title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/"
-    },
-    {
-      "id": "openai-b9e09e746230",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-16",
-      "category": "model",
-      "title_ja": "How Deutsche Telekom turns conversation into connection",
-      "original_title": "How Deutsche Telekom turns conversation into connection",
-      "summary_ja": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
     },
     {
       "id": "anthropic-claude-for-teachers-2026-07-14",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-21T00:22:29+00:00",
+  "updated_at": "2026-12-22T02:39:27+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",
