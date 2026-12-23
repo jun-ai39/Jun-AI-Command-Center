@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T02:39:38+00:00",
+  "updated_at": "2026-12-23T01:19:56+00:00",
   "stocks": [
     {
       "symbol": "^N225",
       "name": "日経平均",
-      "price": 61502.75,
+      "price": 60662.53,
       "currency": "JPY",
-      "change_percent": 5.9787249037661425,
+      "change_percent": 1.500134859374801,
       "decimals": 2
     },
     {
       "symbol": "1308",
       "name": "TOPIX連動ETF（参考値）",
-      "price": 4085.0,
+      "price": 4059.0,
       "currency": "JPY",
-      "change_percent": 4.985864816242612,
+      "change_percent": 2.4482584553255933,
       "decimals": 1,
       "instrument_type": "proxy_etf",
       "proxy_for": "TOPIX"
@@ -23,25 +23,25 @@
     {
       "symbol": "^DJI",
       "name": "NYダウ",
-      "price": 49799.83,
+      "price": 49781.23,
       "currency": "USD",
-      "change_percent": 2.6810145661145284,
+      "change_percent": 4.333615363866547,
       "decimals": 2
     },
     {
       "symbol": "^IXIC",
       "name": "NASDAQ総合",
-      "price": 25017.283,
+      "price": 24745.98,
       "currency": "USD",
-      "change_percent": 7.330006971630823,
+      "change_percent": 7.095643939803765,
       "decimals": 2
     },
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7349.16,
+      "price": 7318.07,
       "currency": "USD",
-      "change_percent": 5.219784153091524,
+      "change_percent": 6.159606351527385,
       "decimals": 2
     }
   ],
@@ -49,33 +49,33 @@
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 7343727.5113515565,
+      "price": 7655314.298805044,
       "currency": "JPY",
-      "change_percent": -0.96737,
+      "change_percent": 5.35691,
       "decimals": 0
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 242693.2444507749,
+      "price": 246174.97979656974,
       "currency": "JPY",
-      "change_percent": -0.43451,
+      "change_percent": 2.73022,
       "decimals": 0
     },
     {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 122.08709994569875,
+      "price": 124.44936624092074,
       "currency": "JPY",
-      "change_percent": -1.66682,
+      "change_percent": 2.52279,
       "decimals": 2
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 9370.43877196151,
+      "price": 9557.119126563655,
       "currency": "JPY",
-      "change_percent": -1.61745,
+      "change_percent": 2.51336,
       "decimals": 0
     }
   ],
@@ -83,17 +83,17 @@
     {
       "symbol": "USD/JPY",
       "name": "ドル円",
-      "price": 161.732,
+      "price": 161.657,
       "currency": "JPY",
-      "change_percent": -0.037702496399724984,
+      "change_percent": -0.3003503059009244,
       "decimals": 3
     },
     {
       "symbol": "EUR/JPY",
       "name": "ユーロ円",
-      "price": 172.888,
+      "price": 172.885,
       "currency": "JPY",
-      "change_percent": -0.6853131588168633,
+      "change_percent": -0.08437794383666222,
       "decimals": 3
     }
   ],
@@ -101,17 +101,17 @@
     {
       "symbol": "GOLD",
       "name": "金先物",
-      "price": 3633.9,
+      "price": 3618.3,
       "currency": "USD",
-      "change_percent": -0.13465977794877682,
+      "change_percent": -3.114121994323347,
       "decimals": 2
     },
     {
       "symbol": "WTI",
       "name": "WTI原油先物",
-      "price": 81.6,
+      "price": 84.23,
       "currency": "USD",
-      "change_percent": 4.161347970385487,
+      "change_percent": 3.337013863329651,
       "decimals": 2
     }
   ],
@@ -123,10 +123,10 @@
   "sentiment": {
     "name": "Crypto Fear & Greed Index",
     "scope": "Bitcoin market sentiment",
-    "value": 12,
+    "value": 10,
     "classification": "Extreme Fear",
     "classification_ja": "極度の恐怖",
-    "observed_at": "2026-12-22T00:00:00+00:00",
+    "observed_at": "2026-12-23T00:00:00+00:00",
     "source": "Alternative.me"
   }
 }

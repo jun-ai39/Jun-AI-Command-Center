@@ -1,70 +1,70 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T02:39:38+00:00",
+  "generated_at": "2026-12-23T01:19:56+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "【解説】相次ぐ企業のハッキング被害と個人情報流出、対策はあるのか",
+      "title": "流氷で流れ着いた？　ホッキョクグマ2頭を住民の安全のため射殺、アイスランド",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Mon, 21 Dec 2026 08:58:17 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cmdeey6wzw25o?at_medium=RSS&at_campaign=rss"
+      "published_at": "Tue, 22 Dec 2026 07:36:29 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cq5yy5v1j71ro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "セルビア工場の大爆発、欧州当局が原因究明支援へ　米紙はロシア関与の見方報じる",
+      "title": "アルツハイマー病治療薬、初期臨床試験で好結果　原因物質とされるタンパク質が減少",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Mon, 21 Dec 2026 08:22:17 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cmy00n5zy64po?at_medium=RSS&at_campaign=rss"
+      "published_at": "Tue, 22 Dec 2026 07:06:10 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cqg778r38n8zo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "タイ南部の小島で外国人240人を発見、人身売買の疑いで捜査開始と警察",
+      "title": "グリーンランド首相、アメリカによる拘束を想定していたと　対応策も準備",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Mon, 21 Dec 2026 08:08:52 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cqdjjwm3y2gko?at_medium=RSS&at_campaign=rss"
+      "published_at": "Tue, 22 Dec 2026 06:47:41 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cwx2200g75dlo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
     {
       "label": "株式",
       "value": "上昇 5・下落 0・横ばい 0",
-      "detail": "最大変動：NASDAQ総合 +7.33%"
+      "detail": "最大変動：NASDAQ総合 +7.10%"
     },
     {
       "label": "暗号資産",
-      "value": "上昇 0・下落 4・横ばい 0",
-      "detail": "最大変動：XRP -1.67%"
+      "value": "上昇 4・下落 0・横ばい 0",
+      "detail": "最大変動：Bitcoin +5.36%"
     },
     {
       "label": "市場心理",
-      "value": "12 / 100",
+      "value": "10 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "161.732 JPY",
-      "detail": "前日比 -0.04%"
+      "value": "161.657 JPY",
+      "detail": "前日比 -0.30%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "【解説】相次ぐ企業のハッキング被害と個人情報流出、対策はあるのか",
+      "detail": "流氷で流れ着いた？　ホッキョクグマ2頭を住民の安全のため射殺、アイスランド",
       "meta": "世界情勢・BBC News 日本語",
       "level": "normal"
     },
     {
       "title": "株式市場の最大変動",
-      "detail": "NASDAQ総合が前日比+7.33%です。",
+      "detail": "NASDAQ総合が前日比+7.10%です。",
       "meta": "取得対象の中で絶対値が最大",
       "level": "alert"
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは12（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは10（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-22T02:39:26+00:00",
-    "market": "2026-12-22T02:39:38+00:00"
+    "news": "2026-12-23T01:19:45+00:00",
+    "market": "2026-12-23T01:19:56+00:00"
   }
 }

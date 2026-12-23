@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-22",
+  "verified_at": "2026-12-23",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -21,6 +21,72 @@
     }
   ],
   "items": [
+    {
+      "id": "openai-485b3725f878",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-23",
+      "category": "business",
+      "title_ja": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "original_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary_ja": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "id": "google-3dfee51dbd73",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-23",
+      "category": "model",
+      "title_ja": "How we got Gemini back to the frontier",
+      "original_title": "How we got Gemini back to the frontier",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+    },
+    {
+      "id": "google-1defb686200b",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-23",
+      "category": "model",
+      "title_ja": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+      "original_title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/"
+    },
+    {
+      "id": "openai-bcb138e27759",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-22",
+      "category": "safety",
+      "title_ja": "An update on OpenAI’s approach to safety cases",
+      "original_title": "An update on OpenAI’s approach to safety cases",
+      "summary_ja": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "id": "openai-f0d10c283149",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-22",
+      "category": "business",
+      "title_ja": "Opening an OpenAI Office in Canada",
+      "original_title": "Opening an OpenAI Office in Canada",
+      "summary_ja": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+    },
+    {
+      "id": "google-31933db189ff",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-22",
+      "category": "safety",
+      "title_ja": "Bringing real-time security oversight to AI agents",
+      "original_title": "Bringing real-time security oversight to AI agents",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"
+    },
     {
       "id": "google-71e961dcc15b",
       "source": "google",
@@ -132,39 +198,6 @@
       "url": "https://openai.com/index/how-we-built-intelligent-ui"
     },
     {
-      "id": "openai-59a3bc9939b0",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-18",
-      "category": "model",
-      "title_ja": "Introducing GPT-Live-1.2 with full-duplex video",
-      "original_title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary_ja": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2"
-    },
-    {
-      "id": "openai-30bc467cf00a",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-18",
-      "category": "model",
-      "title_ja": "From better models to faster inference with Etched",
-      "original_title": "From better models to faster inference with Etched",
-      "summary_ja": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "url": "https://openai.com/index/faster-inference-with-etched"
-    },
-    {
-      "id": "openai-cafa28babd98",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-18",
-      "category": "model",
-      "title_ja": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "original_title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "summary_ja": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "url": "https://openai.com/business/customer-stories/qodo"
-    },
-    {
       "id": "google-1c87461fab3f",
       "source": "google",
       "source_name": "Google",
@@ -209,39 +242,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     },
     {
-      "id": "google-5780ebee5f59",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-17",
-      "category": "product",
-      "title_ja": "What artists taught us about creative tools in 2026",
-      "original_title": "What artists taught us about creative tools in 2026",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
-    },
-    {
-      "id": "google-82c960500bae",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-17",
-      "category": "model",
-      "title_ja": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "original_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-    },
-    {
-      "id": "google-3f047fbfba87",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-17",
-      "category": "product",
-      "title_ja": "Balance lead volume and lead quality in your Google Ads campaigns.",
-      "original_title": "Balance lead volume and lead quality in your Google Ads campaigns.",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/"
-    },
-    {
       "id": "anthropic-claude-for-teachers-2026-07-14",
       "source": "anthropic",
       "source_name": "Anthropic",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-22T02:39:27+00:00",
+  "updated_at": "2026-12-23T01:19:46+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",

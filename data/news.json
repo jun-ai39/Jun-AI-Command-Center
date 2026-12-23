@@ -1,8 +1,71 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T02:39:26+00:00",
+  "updated_at": "2026-12-23T01:19:45+00:00",
   "source": "Official news RSS feeds",
   "items": [
+    {
+      "title": "オンタリオ湖の「アメリカ湖」への改称、米自治体が提訴　トランプ氏に権限ないと",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cr933pqppkd4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "north-america",
+      "published_at": "Tue, 22 Dec 2026 05:09:28 GMT"
+    },
+    {
+      "title": "米議会、AI半導体の輸出規制強化法案を可決　エヌビディアのスキャンダル受け",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cjy55ylvyqv5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Tue, 22 Dec 2026 05:34:18 GMT"
+    },
+    {
+      "title": "AIモデルが指示のない「結婚式」のための仮想世界を作成　米オープンAIが実験を停止",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cr899w9nvny7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Tue, 22 Dec 2026 03:06:29 GMT"
+    },
+    {
+      "title": "意識ない妻を他人にレイプさせ撮影、インターネットで公開……元夫に終身刑　イギリス",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cm0llw8xwwxxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "europe",
+      "published_at": "Tue, 22 Dec 2026 04:06:19 GMT"
+    },
+    {
+      "title": "流氷で流れ着いた？　ホッキョクグマ2頭を住民の安全のため射殺、アイスランド",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cq5yy5v1j71ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Tue, 22 Dec 2026 07:36:29 GMT"
+    },
+    {
+      "title": "グリーンランド首相、アメリカによる拘束を想定していたと　対応策も準備",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cwx2200g75dlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "north-america",
+      "published_at": "Tue, 22 Dec 2026 06:47:41 GMT"
+    },
+    {
+      "title": "アルツハイマー病治療薬、初期臨床試験で好結果　原因物質とされるタンパク質が減少",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cqg778r38n8zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Tue, 22 Dec 2026 07:06:10 GMT"
+    },
     {
       "title": "ウクライナがクリミア橋をさらに攻撃、鉄道輸送が停止と",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
@@ -13,15 +76,6 @@
       "published_at": "Mon, 21 Dec 2026 03:14:56 GMT"
     },
     {
-      "title": "レバノン首都で大規模な反政府デモ　ヒズボラ支持者ら武装解除などに抗議",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cr3ww6nwd1j0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "middle-east",
-      "published_at": "Mon, 21 Dec 2026 02:48:37 GMT"
-    },
-    {
       "title": "イスラエル、新政権への抗議デモ相次ぐ　暴力に「屈しない」とアイゼンコット首相",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
       "url": "https://www.bbc.com/japanese/articles/c61kk30mwlnko?at_medium=RSS&at_campaign=rss",
@@ -29,60 +83,6 @@
       "category": "世界情勢",
       "region": "middle-east",
       "published_at": "Mon, 21 Dec 2026 05:14:29 GMT"
-    },
-    {
-      "title": "【解説】相次ぐ企業のハッキング被害と個人情報流出、対策はあるのか",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cmdeey6wzw25o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Mon, 21 Dec 2026 08:58:17 GMT"
-    },
-    {
-      "title": "セルビア工場の大爆発、欧州当局が原因究明支援へ　米紙はロシア関与の見方報じる",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cmy00n5zy64po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "europe",
-      "published_at": "Mon, 21 Dec 2026 08:22:17 GMT"
-    },
-    {
-      "title": "オーストラリア内務省にサイバー攻撃、公共機関や企業への影響相次ぐ",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cqvgg3kr9x9mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "oceania",
-      "published_at": "Mon, 21 Dec 2026 04:27:22 GMT"
-    },
-    {
-      "title": "外交官は法律を順守せよ……イギリスがサウジアラビアに警告、2人が国外逃亡との報道受け",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cxzddpg505r2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "外交",
-      "region": "middle-east",
-      "published_at": "Mon, 21 Dec 2026 05:57:15 GMT"
-    },
-    {
-      "title": "タイ南部の小島で外国人240人を発見、人身売買の疑いで捜査開始と警察",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cqdjjwm3y2gko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "asia",
-      "published_at": "Mon, 21 Dec 2026 08:08:52 GMT"
-    },
-    {
-      "title": "ヒズボラ支持者の大規模デモ、レバノン政府に抗議　ベイルート中心部からBBC報告",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/watch/cke88d005ze9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "middle-east",
-      "published_at": "Mon, 21 Dec 2026 04:47:12 GMT"
     }
   ]
 }
