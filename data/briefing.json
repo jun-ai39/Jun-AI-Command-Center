@@ -1,70 +1,70 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T01:19:56+00:00",
+  "generated_at": "2026-12-24T01:24:35+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "流氷で流れ着いた？　ホッキョクグマ2頭を住民の安全のため射殺、アイスランド",
+      "title": "ニジェールがアラブ系住民を追放、隣国ナイジェリアは流入受け国境検問所を一部閉鎖",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Tue, 22 Dec 2026 07:36:29 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cq5yy5v1j71ro?at_medium=RSS&at_campaign=rss"
+      "published_at": "Wed, 23 Dec 2026 08:27:24 GMT",
+      "url": "https://www.bbc.com/japanese/articles/c3vggwz8pj88o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "アルツハイマー病治療薬、初期臨床試験で好結果　原因物質とされるタンパク質が減少",
+      "title": "クリント・イーストウッドさん死去、96歳　米映画界の巨匠",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Tue, 22 Dec 2026 07:06:10 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cqg778r38n8zo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Wed, 23 Dec 2026 08:02:42 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cmn44ypny1wwo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "グリーンランド首相、アメリカによる拘束を想定していたと　対応策も準備",
-      "category": "世界情勢",
+      "title": "ロシアとウクライナが攻撃を激化、クリスマス停戦を目前に",
+      "category": "紛争",
       "source": "BBC News 日本語",
-      "published_at": "Tue, 22 Dec 2026 06:47:41 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cwx2200g75dlo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Wed, 23 Dec 2026 05:23:37 GMT",
+      "url": "https://www.bbc.com/japanese/articles/c62kkd87n445o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
     {
       "label": "株式",
       "value": "上昇 5・下落 0・横ばい 0",
-      "detail": "最大変動：NASDAQ総合 +7.10%"
+      "detail": "最大変動：NASDAQ総合 +6.74%"
     },
     {
       "label": "暗号資産",
-      "value": "上昇 4・下落 0・横ばい 0",
-      "detail": "最大変動：Bitcoin +5.36%"
+      "value": "上昇 2・下落 2・横ばい 0",
+      "detail": "最大変動：Bitcoin -0.61%"
     },
     {
       "label": "市場心理",
-      "value": "10 / 100",
+      "value": "13 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "161.657 JPY",
-      "detail": "前日比 -0.30%"
+      "value": "161.852 JPY",
+      "detail": "前日比 +0.22%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "流氷で流れ着いた？　ホッキョクグマ2頭を住民の安全のため射殺、アイスランド",
+      "detail": "ニジェールがアラブ系住民を追放、隣国ナイジェリアは流入受け国境検問所を一部閉鎖",
       "meta": "世界情勢・BBC News 日本語",
       "level": "normal"
     },
     {
       "title": "株式市場の最大変動",
-      "detail": "NASDAQ総合が前日比+7.10%です。",
+      "detail": "NASDAQ総合が前日比+6.74%です。",
       "meta": "取得対象の中で絶対値が最大",
       "level": "alert"
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは10（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは13（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-23T01:19:45+00:00",
-    "market": "2026-12-23T01:19:56+00:00"
+    "news": "2026-12-24T01:24:25+00:00",
+    "market": "2026-12-24T01:24:35+00:00"
   }
 }

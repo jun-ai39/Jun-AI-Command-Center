@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-23",
+  "verified_at": "2026-12-24",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -22,6 +22,17 @@
   ],
   "items": [
     {
+      "id": "openai-7c825765ca73",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-23",
+      "category": "product",
+      "title_ja": "Animating worlds",
+      "original_title": "Animating worlds",
+      "summary_ja": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds"
+    },
+    {
       "id": "openai-485b3725f878",
       "source": "openai",
       "source_name": "OpenAI",
@@ -31,6 +42,17 @@
       "original_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary_ja": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "id": "google-2c6e2407c617",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-23",
+      "category": "product",
+      "title_ja": "How we’re partnering with Japan’s creative community to build AI responsibly",
+      "original_title": "How we’re partnering with Japan’s creative community to build AI responsibly",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/"
     },
     {
       "id": "google-3dfee51dbd73",
@@ -132,17 +154,6 @@
       "url": "https://openai.com/index/next-generation-game-development"
     },
     {
-      "id": "openai-8d12fe1fc953",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-21",
-      "category": "model",
-      "title_ja": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "original_title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary_ja": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-    },
-    {
       "id": "openai-7bcfd617ed67",
       "source": "openai",
       "source_name": "OpenAI",
@@ -152,6 +163,17 @@
       "original_title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "summary_ja": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    {
+      "id": "openai-8d12fe1fc953",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-21",
+      "category": "model",
+      "title_ja": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "original_title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary_ja": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
     },
     {
       "id": "google-5deaeedc4f14",
@@ -187,17 +209,6 @@
       "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
-      "id": "openai-88243b2551bd",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-18",
-      "category": "education",
-      "title_ja": "How we built Intelligent UI in ChatGPT",
-      "original_title": "How we built Intelligent UI in ChatGPT",
-      "summary_ja": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui"
-    },
-    {
       "id": "google-1c87461fab3f",
       "source": "google",
       "source_name": "Google",
@@ -229,17 +240,6 @@
       "original_title": "A new fund to help scientists validate AI-generated ideas",
       "summary_ja": "詳細は公式記事で確認してください。",
       "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
-    },
-    {
-      "id": "google-c55ac896ce09",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-18",
-      "category": "model",
-      "title_ja": "Introducing EmbeddingGemma for Biomedicine",
-      "original_title": "Introducing EmbeddingGemma for Biomedicine",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     },
     {
       "id": "anthropic-claude-for-teachers-2026-07-14",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-23T01:19:46+00:00",
+  "updated_at": "2026-12-24T01:24:25+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",
