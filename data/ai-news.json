@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-24",
+  "verified_at": "2026-12-25",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -31,6 +31,17 @@
       "original_title": "Animating worlds",
       "summary_ja": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "url": "https://openai.com/index/animating-worlds"
+    },
+    {
+      "id": "openai-4fab33da7871",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-23",
+      "category": "safety",
+      "title_ja": "A Sonnet for Another Machine",
+      "original_title": "A Sonnet for Another Machine",
+      "summary_ja": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
     },
     {
       "id": "openai-485b3725f878",
@@ -154,17 +165,6 @@
       "url": "https://openai.com/index/next-generation-game-development"
     },
     {
-      "id": "openai-7bcfd617ed67",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-21",
-      "category": "safety",
-      "title_ja": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "original_title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary_ja": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
-    },
-    {
       "id": "openai-8d12fe1fc953",
       "source": "openai",
       "source_name": "OpenAI",
@@ -174,6 +174,17 @@
       "original_title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "summary_ja": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    },
+    {
+      "id": "openai-7bcfd617ed67",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-21",
+      "category": "safety",
+      "title_ja": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "original_title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary_ja": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
     },
     {
       "id": "google-5deaeedc4f14",
@@ -196,17 +207,6 @@
       "original_title": "Introducing Gemini Helium",
       "summary_ja": "詳細は公式記事で確認してください。",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-    },
-    {
-      "id": "openai-88f5bfc0a828",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "published_at": "2026-12-18",
-      "category": "product",
-      "title_ja": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "original_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary_ja": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
       "id": "google-1c87461fab3f",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-24T01:24:25+00:00",
+  "updated_at": "2026-12-25T01:16:57+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",

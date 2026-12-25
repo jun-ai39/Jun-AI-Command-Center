@@ -1,70 +1,70 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T01:24:35+00:00",
+  "generated_at": "2026-12-25T01:17:07+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "ニジェールがアラブ系住民を追放、隣国ナイジェリアは流入受け国境検問所を一部閉鎖",
+      "title": "シリアの元憲兵隊トップに死刑判決、悪名高いサイドナヤ刑務所での拷問めぐり",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Wed, 23 Dec 2026 08:27:24 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c3vggwz8pj88o?at_medium=RSS&at_campaign=rss"
+      "published_at": "Thu, 24 Dec 2026 07:54:17 GMT",
+      "url": "https://www.bbc.com/japanese/articles/crlyyg84ywweo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "クリント・イーストウッドさん死去、96歳　米映画界の巨匠",
+      "title": "虐待被害を手の合図でひそかに発信、気づいた客が通報　加害者が逮捕され有罪に",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Wed, 23 Dec 2026 08:02:42 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cmn44ypny1wwo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Thu, 24 Dec 2026 07:51:21 GMT",
+      "url": "https://www.bbc.com/japanese/articles/c8622lkzw110o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "ロシアとウクライナが攻撃を激化、クリスマス停戦を目前に",
-      "category": "紛争",
+      "title": "アメリカと中国、貿易「休戦」の6カ月延長で合意",
+      "category": "経済",
       "source": "BBC News 日本語",
-      "published_at": "Wed, 23 Dec 2026 05:23:37 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c62kkd87n445o?at_medium=RSS&at_campaign=rss"
+      "published_at": "Thu, 24 Dec 2026 07:29:48 GMT",
+      "url": "https://www.bbc.com/japanese/articles/c60mmzr1lyrgo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
     {
       "label": "株式",
-      "value": "上昇 5・下落 0・横ばい 0",
-      "detail": "最大変動：NASDAQ総合 +6.74%"
+      "value": "上昇 4・下落 1・横ばい 0",
+      "detail": "最大変動：S&P 500 +3.26%"
     },
     {
       "label": "暗号資産",
-      "value": "上昇 2・下落 2・横ばい 0",
-      "detail": "最大変動：Bitcoin -0.61%"
+      "value": "上昇 4・下落 0・横ばい 0",
+      "detail": "最大変動：XRP +5.05%"
     },
     {
       "label": "市場心理",
-      "value": "13 / 100",
+      "value": "15 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "161.852 JPY",
-      "detail": "前日比 +0.22%"
+      "value": "161.921 JPY",
+      "detail": "前日比 +0.14%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "ニジェールがアラブ系住民を追放、隣国ナイジェリアは流入受け国境検問所を一部閉鎖",
+      "detail": "シリアの元憲兵隊トップに死刑判決、悪名高いサイドナヤ刑務所での拷問めぐり",
       "meta": "世界情勢・BBC News 日本語",
       "level": "normal"
     },
     {
       "title": "株式市場の最大変動",
-      "detail": "NASDAQ総合が前日比+6.74%です。",
+      "detail": "S&P 500が前日比+3.26%です。",
       "meta": "取得対象の中で絶対値が最大",
       "level": "alert"
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは13（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは15（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-24T01:24:25+00:00",
-    "market": "2026-12-24T01:24:35+00:00"
+    "news": "2026-12-25T01:16:56+00:00",
+    "market": "2026-12-25T01:17:07+00:00"
   }
 }
