@@ -1,16 +1,61 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T01:16:56+00:00",
+  "updated_at": "2026-12-26T01:06:55+00:00",
   "source": "Official news RSS feeds",
   "items": [
     {
-      "title": "クリスマス停戦開始、ウクライナでは直前にロシアの攻撃で16人死亡",
+      "title": "【解説】 アメリカがキューバへの軍事行動を計画？　なぜ臆測が広がっているのか",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cx5yypvjne84o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/watch/c83vvl4l2w1zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "latin-america",
+      "published_at": "Fri, 25 Dec 2026 04:28:31 GMT"
+    },
+    {
+      "title": "メタのスマートグラス、オランダで販売禁止　プライバシー対策が不十分と地裁",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c3vgg5qjwd84o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Fri, 25 Dec 2026 02:46:28 GMT"
+    },
+    {
+      "title": "ローマ教皇、「クリスマスの平和」の拡大を祈る　ウクライナとロシアの停戦続く中",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cv6224kg3w0wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "紛争",
       "region": "europe",
-      "published_at": "Thu, 24 Dec 2026 03:06:02 GMT"
+      "published_at": "Fri, 25 Dec 2026 06:29:34 GMT"
+    },
+    {
+      "title": "「クリスマス・ツリー」星団の画像　NASAがイブに公開",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cw1llg1r1v0no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Fri, 25 Dec 2026 04:01:35 GMT"
+    },
+    {
+      "title": "ロシアとウクライナのクリスマス停戦、おおむね維持と両大統領　ウクライナと支援各国は延長求める",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cxlyyv7mly36o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "europe",
+      "published_at": "Fri, 25 Dec 2026 02:07:30 GMT"
+    },
+    {
+      "title": "葬儀で自爆、少なくとも19人死亡　パキスタン",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c6kggr90yd0zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "asia",
+      "published_at": "Fri, 25 Dec 2026 03:55:53 GMT"
     },
     {
       "title": "アメリカと中国、貿易「休戦」の6カ月延長で合意",
@@ -31,15 +76,6 @@
       "published_at": "Thu, 24 Dec 2026 03:20:33 GMT"
     },
     {
-      "title": "シリアの元憲兵隊トップに死刑判決、悪名高いサイドナヤ刑務所での拷問めぐり",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/crlyyg84ywweo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "middle-east",
-      "published_at": "Thu, 24 Dec 2026 07:54:17 GMT"
-    },
-    {
       "title": "紛争、AIの脅威、そして希望が持てるニュースも……激動の2026年を振り返る",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
       "url": "https://www.bbc.com/japanese/watch/c6reezwlgn3po?at_medium=RSS&at_campaign=rss",
@@ -47,42 +83,6 @@
       "category": "紛争",
       "region": "global",
       "published_at": "Thu, 24 Dec 2026 05:09:52 GMT"
-    },
-    {
-      "title": "フィンランド、無人飛行物体を撃墜　ロシアとの国境越え侵入",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cw8rrle3vkpno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "europe",
-      "published_at": "Thu, 24 Dec 2026 07:21:33 GMT"
-    },
-    {
-      "title": "虐待被害を手の合図でひそかに発信、気づいた客が通報　加害者が逮捕され有罪に",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c8622lkzw110o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Thu, 24 Dec 2026 07:51:21 GMT"
-    },
-    {
-      "title": "クリスマス停戦を目前にロシアが攻撃、キーウでは住宅や幼稚園にも被害",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/watch/cq0llp1n0y9po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "europe",
-      "published_at": "Thu, 24 Dec 2026 03:52:26 GMT"
-    },
-    {
-      "title": "クリント・イーストウッドさん死去、96歳　米映画界の巨匠",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cmn44ypny1wwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Wed, 23 Dec 2026 08:02:42 GMT"
     }
   ]
 }

@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T01:17:07+00:00",
+  "updated_at": "2026-12-26T01:07:05+00:00",
   "stocks": [
     {
       "symbol": "^N225",
       "name": "日経平均",
-      "price": 60555.82,
+      "price": 60245.04,
       "currency": "JPY",
-      "change_percent": -1.437105827005627,
+      "change_percent": -1.9429428588728048,
       "decimals": 2
     },
     {
       "symbol": "1308",
       "name": "TOPIX連動ETF（参考値）",
-      "price": 4076.0,
+      "price": 4061.0,
       "currency": "JPY",
-      "change_percent": 0.07365578197888534,
+      "change_percent": -0.29462312791554135,
       "decimals": 1,
       "instrument_type": "proxy_etf",
       "proxy_for": "TOPIX"
@@ -49,33 +49,33 @@
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 8007464.3291275585,
+      "price": 8068862.052587892,
       "currency": "JPY",
-      "change_percent": 4.87437,
+      "change_percent": 1.00916,
       "decimals": 0
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 253440.75505563352,
+      "price": 256822.83838999958,
       "currency": "JPY",
-      "change_percent": 2.39422,
+      "change_percent": 1.55608,
       "decimals": 0
     },
     {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 131.82152604550802,
+      "price": 132.36236334942723,
       "currency": "JPY",
-      "change_percent": 5.0508,
+      "change_percent": 0.78695,
       "decimals": 2
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 9956.149677055933,
+      "price": 9902.367681028132,
       "currency": "JPY",
-      "change_percent": 4.08798,
+      "change_percent": -0.24279,
       "decimals": 0
     }
   ],
@@ -83,17 +83,17 @@
     {
       "symbol": "USD/JPY",
       "name": "ドル円",
-      "price": 161.921,
+      "price": 161.8,
       "currency": "JPY",
-      "change_percent": 0.14224663091946352,
+      "change_percent": 0.06741253378358034,
       "decimals": 3
     },
     {
       "symbol": "EUR/JPY",
       "name": "ユーロ円",
-      "price": 173.227,
+      "price": 172.8,
       "currency": "JPY",
-      "change_percent": 0.31212359862874994,
+      "change_percent": 0.06485685166312842,
       "decimals": 3
     }
   ],
@@ -126,7 +126,7 @@
     "value": 15,
     "classification": "Extreme Fear",
     "classification_ja": "極度の恐怖",
-    "observed_at": "2026-12-25T00:00:00+00:00",
+    "observed_at": "2026-12-26T00:00:00+00:00",
     "source": "Alternative.me"
   }
 }
