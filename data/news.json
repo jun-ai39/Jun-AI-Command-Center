@@ -1,8 +1,44 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T01:06:55+00:00",
+  "updated_at": "2026-12-27T00:40:46+00:00",
   "source": "Official news RSS feeds",
   "items": [
+    {
+      "title": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cwp88nzy6740o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "europe",
+      "published_at": "Sat, 26 Dec 2026 02:50:52 GMT"
+    },
+    {
+      "title": "ローマ教皇、紛争地の子どもたちのために祈る　クリスマスのメッセージで",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c65yyg7dl4n7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "global",
+      "published_at": "Sat, 26 Dec 2026 04:35:03 GMT"
+    },
+    {
+      "title": "チャールズ英国王、テクノロジーが人間性の光を覆ってはならないと　クリスマスのメッセージ",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cvlyyk6rn01wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "europe",
+      "published_at": "Sat, 26 Dec 2026 04:49:14 GMT"
+    },
+    {
+      "title": "中国、「世界経済に大混乱」招くと警告　アメリカの半導体輸出規制法が成立すれば",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c62kkxn188wlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "経済",
+      "region": "north-america",
+      "published_at": "Sat, 26 Dec 2026 04:36:47 GMT"
+    },
     {
       "title": "【解説】 アメリカがキューバへの軍事行動を計画？　なぜ臆測が広がっているのか",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
@@ -47,42 +83,6 @@
       "category": "紛争",
       "region": "europe",
       "published_at": "Fri, 25 Dec 2026 02:07:30 GMT"
-    },
-    {
-      "title": "葬儀で自爆、少なくとも19人死亡　パキスタン",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c6kggr90yd0zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "asia",
-      "published_at": "Fri, 25 Dec 2026 03:55:53 GMT"
-    },
-    {
-      "title": "アメリカと中国、貿易「休戦」の6カ月延長で合意",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c60mmzr1lyrgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "経済",
-      "region": "north-america",
-      "published_at": "Thu, 24 Dec 2026 07:29:48 GMT"
-    },
-    {
-      "title": "スペースX、ウクライナでのスターリンク制限を認める　契約違反のドローン使用あったと",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cvj66k5r47ggo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "europe",
-      "published_at": "Thu, 24 Dec 2026 03:20:33 GMT"
-    },
-    {
-      "title": "紛争、AIの脅威、そして希望が持てるニュースも……激動の2026年を振り返る",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/watch/c6reezwlgn3po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "global",
-      "published_at": "Thu, 24 Dec 2026 05:09:52 GMT"
     }
   ]
 }
