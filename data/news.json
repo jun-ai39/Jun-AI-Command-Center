@@ -1,8 +1,80 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T01:00:09+00:00",
+  "updated_at": "2026-12-29T03:40:36+00:00",
   "source": "Official news RSS feeds",
   "items": [
+    {
+      "title": "トランプ氏、キューバ攻撃は「第1段階」で「終わりではない」　記者会見で説明",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cwzddl9412jvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "latin-america",
+      "published_at": "Mon, 28 Dec 2026 17:14:57 GMT"
+    },
+    {
+      "title": "プーチン大統領、ロシアの巡航ミサイルがフィンランド領空に侵入したと認める",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cmy99dq0px75o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "europe",
+      "published_at": "Tue, 29 Dec 2026 02:52:08 GMT"
+    },
+    {
+      "title": "アメリカ、キューバに「精密攻撃」を実施　トランプ氏が発表",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cwgkkjppgkkyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "latin-america",
+      "published_at": "Mon, 28 Dec 2026 14:52:23 GMT"
+    },
+    {
+      "title": "植松聖死刑囚の刑執行、障害者施設「やまゆり園」で19人を殺害",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cq5yy7zg1jp5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Mon, 28 Dec 2026 11:57:48 GMT"
+    },
+    {
+      "title": "シンガポール、エヌビディアの取引先メガスピードを起訴　チップ密輸疑惑めぐり",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cr2kk580lekyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "asia",
+      "published_at": "Mon, 28 Dec 2026 04:47:46 GMT"
+    },
+    {
+      "title": "トランプ氏、AI半導体の輸出規制強化法案に「署名しない」　米中関係に「深刻な打撃」与えると",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cmpqqlyjjp9zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "north-america",
+      "published_at": "Mon, 28 Dec 2026 03:40:05 GMT"
+    },
+    {
+      "title": "ゼレンスキー氏、初のウクライナ製ミサイルのみ使用のロシア攻撃が成功と評価",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cq999y7n437xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "europe",
+      "published_at": "Mon, 28 Dec 2026 02:51:32 GMT"
+    },
+    {
+      "title": "ベイルートでヒズボラ軍事部門トップの葬儀　イスラエルが殺害",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/ck0ee4d25r02o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "middle-east",
+      "published_at": "Mon, 28 Dec 2026 04:38:34 GMT"
+    },
     {
       "title": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
@@ -11,78 +83,6 @@
       "category": "紛争",
       "region": "europe",
       "published_at": "Sat, 26 Dec 2026 02:50:52 GMT"
-    },
-    {
-      "title": "ローマ教皇、紛争地の子どもたちのために祈る　クリスマスのメッセージで",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c65yyg7dl4n7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "global",
-      "published_at": "Sat, 26 Dec 2026 04:35:03 GMT"
-    },
-    {
-      "title": "チャールズ英国王、テクノロジーが人間性の光を覆ってはならないと　クリスマスのメッセージ",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cvlyyk6rn01wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "europe",
-      "published_at": "Sat, 26 Dec 2026 04:49:14 GMT"
-    },
-    {
-      "title": "中国、「世界経済に大混乱」招くと警告　アメリカの半導体輸出規制法が成立すれば",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c62kkxn188wlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "経済",
-      "region": "north-america",
-      "published_at": "Sat, 26 Dec 2026 04:36:47 GMT"
-    },
-    {
-      "title": "【解説】 アメリカがキューバへの軍事行動を計画？　なぜ臆測が広がっているのか",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/watch/c83vvl4l2w1zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "latin-america",
-      "published_at": "Fri, 25 Dec 2026 04:28:31 GMT"
-    },
-    {
-      "title": "メタのスマートグラス、オランダで販売禁止　プライバシー対策が不十分と地裁",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c3vgg5qjwd84o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Fri, 25 Dec 2026 02:46:28 GMT"
-    },
-    {
-      "title": "ローマ教皇、「クリスマスの平和」の拡大を祈る　ウクライナとロシアの停戦続く中",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cv6224kg3w0wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "europe",
-      "published_at": "Fri, 25 Dec 2026 06:29:34 GMT"
-    },
-    {
-      "title": "「クリスマス・ツリー」星団の画像　NASAがイブに公開",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cw1llg1r1v0no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Fri, 25 Dec 2026 04:01:35 GMT"
-    },
-    {
-      "title": "ロシアとウクライナのクリスマス停戦、おおむね維持と両大統領　ウクライナと支援各国は延長求める",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cxlyyv7mly36o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "europe",
-      "published_at": "Fri, 25 Dec 2026 02:07:30 GMT"
     }
   ]
 }

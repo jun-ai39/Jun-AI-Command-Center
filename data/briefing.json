@@ -1,70 +1,70 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T01:00:26+00:00",
+  "generated_at": "2026-12-29T03:40:47+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "チャールズ英国王、テクノロジーが人間性の光を覆ってはならないと　クリスマスのメッセージ",
-      "category": "世界情勢",
-      "source": "BBC News 日本語",
-      "published_at": "Sat, 26 Dec 2026 04:49:14 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cvlyyk6rn01wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "中国、「世界経済に大混乱」招くと警告　アメリカの半導体輸出規制法が成立すれば",
-      "category": "経済",
-      "source": "BBC News 日本語",
-      "published_at": "Sat, 26 Dec 2026 04:36:47 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c62kkxn188wlo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "ローマ教皇、紛争地の子どもたちのために祈る　クリスマスのメッセージで",
+      "title": "プーチン大統領、ロシアの巡航ミサイルがフィンランド領空に侵入したと認める",
       "category": "紛争",
       "source": "BBC News 日本語",
-      "published_at": "Sat, 26 Dec 2026 04:35:03 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c65yyg7dl4n7o?at_medium=RSS&at_campaign=rss"
+      "published_at": "Tue, 29 Dec 2026 02:52:08 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cmy99dq0px75o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "トランプ氏、キューバ攻撃は「第1段階」で「終わりではない」　記者会見で説明",
+      "category": "紛争",
+      "source": "BBC News 日本語",
+      "published_at": "Mon, 28 Dec 2026 17:14:57 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cwzddl9412jvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "アメリカ、キューバに「精密攻撃」を実施　トランプ氏が発表",
+      "category": "紛争",
+      "source": "BBC News 日本語",
+      "published_at": "Mon, 28 Dec 2026 14:52:23 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cwgkkjppgkkyo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
     {
       "label": "株式",
-      "value": "上昇 3・下落 2・横ばい 0",
-      "detail": "最大変動：S&P 500 +3.26%"
+      "value": "上昇 5・下落 0・横ばい 0",
+      "detail": "最大変動：NYダウ +1.83%"
     },
     {
       "label": "暗号資産",
-      "value": "上昇 0・下落 4・横ばい 0",
-      "detail": "最大変動：XRP -1.47%"
+      "value": "上昇 3・下落 1・横ばい 0",
+      "detail": "最大変動：Solana +2.05%"
     },
     {
       "label": "市場心理",
-      "value": "13 / 100",
+      "value": "12 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "161.894 JPY",
-      "detail": "前日比 +0.12%"
+      "value": "162.742 JPY",
+      "detail": "前日比 +0.70%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "チャールズ英国王、テクノロジーが人間性の光を覆ってはならないと　クリスマスのメッセージ",
-      "meta": "世界情勢・BBC News 日本語",
+      "detail": "プーチン大統領、ロシアの巡航ミサイルがフィンランド領空に侵入したと認める",
+      "meta": "紛争・BBC News 日本語",
       "level": "normal"
     },
     {
       "title": "株式市場の最大変動",
-      "detail": "S&P 500が前日比+3.26%です。",
+      "detail": "NYダウが前日比+1.83%です。",
       "meta": "取得対象の中で絶対値が最大",
-      "level": "alert"
+      "level": "normal"
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは13（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは12（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-28T01:00:09+00:00",
-    "market": "2026-12-28T01:00:25+00:00"
+    "news": "2026-12-29T03:40:36+00:00",
+    "market": "2026-12-29T03:40:47+00:00"
   }
 }
