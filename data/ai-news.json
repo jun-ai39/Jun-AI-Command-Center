@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "verified_at": "2026-12-29",
+  "verified_at": "2026-12-30",
   "display_timezone": "Asia/Tokyo",
   "notice": "OpenAIとGoogleは公式RSSから自動更新しています。Anthropicは確認済みの公式Newsroom記事を保持しています。詳細は必ず公式記事で確認してください。",
   "sources": [
@@ -21,6 +21,39 @@
     }
   ],
   "items": [
+    {
+      "id": "google-2270658696fa",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-30",
+      "category": "product",
+      "title_ja": "60 of our biggest announcements in 2026",
+      "original_title": "60 of our biggest announcements in 2026",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+    },
+    {
+      "id": "google-3a38614c1e11",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-30",
+      "category": "product",
+      "title_ja": "The latest AI news we announced in December 2026",
+      "original_title": "The latest AI news we announced in December 2026",
+      "summary_ja": "詳細は公式記事で確認してください。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+    },
+    {
+      "id": "google-06faff96d109",
+      "source": "google",
+      "source_name": "Google",
+      "published_at": "2026-12-29",
+      "category": "safety",
+      "title_ja": "Unauthorized exfiltration from a testing environment",
+      "original_title": "Unauthorized exfiltration from a testing environment",
+      "summary_ja": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
     {
       "id": "openai-7c825765ca73",
       "source": "openai",
@@ -209,39 +242,6 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
     },
     {
-      "id": "google-1c87461fab3f",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-18",
-      "category": "product",
-      "title_ja": "Here’s how we help cities time traffic lights to cut emissions.",
-      "original_title": "Here’s how we help cities time traffic lights to cut emissions.",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/"
-    },
-    {
-      "id": "google-7ac795cbc19b",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-18",
-      "category": "product",
-      "title_ja": "Inside our project to curb stop-and-go traffic",
-      "original_title": "Inside our project to curb stop-and-go traffic",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/"
-    },
-    {
-      "id": "google-573b9c4505cf",
-      "source": "google",
-      "source_name": "Google",
-      "published_at": "2026-12-18",
-      "category": "product",
-      "title_ja": "A new fund to help scientists validate AI-generated ideas",
-      "original_title": "A new fund to help scientists validate AI-generated ideas",
-      "summary_ja": "詳細は公式記事で確認してください。",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
-    },
-    {
       "id": "anthropic-claude-for-teachers-2026-07-14",
       "source": "anthropic",
       "source_name": "Anthropic",
@@ -275,7 +275,7 @@
       "url": "https://www.anthropic.com/news/claude-sonnet-5"
     }
   ],
-  "updated_at": "2026-12-29T03:40:37+00:00",
+  "updated_at": "2026-12-30T01:51:16+00:00",
   "source_status": {
     "openai": "updated",
     "google": "updated",

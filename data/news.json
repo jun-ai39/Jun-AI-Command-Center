@@ -1,16 +1,43 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T03:40:36+00:00",
+  "updated_at": "2026-12-30T01:51:15+00:00",
   "source": "Official news RSS feeds",
   "items": [
     {
-      "title": "トランプ氏、キューバ攻撃は「第1段階」で「終わりではない」　記者会見で説明",
+      "title": "アメリカの対キューバ攻撃、「国際法違反」と国際社会　トランプ氏は「非常に好評」だったと反論",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cwzddl9412jvo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cq5yy0e7p2djo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "紛争",
       "region": "latin-america",
-      "published_at": "Mon, 28 Dec 2026 17:14:57 GMT"
+      "published_at": "Tue, 29 Dec 2026 04:20:38 GMT"
+    },
+    {
+      "title": "キューバのドローンと兵器は脅威だとトランプ氏、専門家の意見は？",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/ck1ww0jgjgxeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "latin-america",
+      "published_at": "Tue, 29 Dec 2026 04:24:17 GMT"
+    },
+    {
+      "title": "アメリカのキューバ攻撃、国際法に違反か？",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/watch/c5m22nedwk0do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "latin-america",
+      "published_at": "Tue, 29 Dec 2026 04:54:44 GMT"
+    },
+    {
+      "title": "「待ち望んでいた」、「キューバに手を出すな」……アメリカの攻撃への反応分かれる",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/watch/c9zrrn710znzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "latin-america",
+      "published_at": "Tue, 29 Dec 2026 04:41:15 GMT"
     },
     {
       "title": "プーチン大統領、ロシアの巡航ミサイルがフィンランド領空に侵入したと認める",
@@ -20,6 +47,15 @@
       "category": "紛争",
       "region": "europe",
       "published_at": "Tue, 29 Dec 2026 02:52:08 GMT"
+    },
+    {
+      "title": "トランプ氏、キューバ攻撃は「第1段階」で「終わりではない」　記者会見で説明",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cwzddl9412jvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "latin-america",
+      "published_at": "Mon, 28 Dec 2026 17:14:57 GMT"
     },
     {
       "title": "アメリカ、キューバに「精密攻撃」を実施　トランプ氏が発表",
@@ -47,42 +83,6 @@
       "category": "世界情勢",
       "region": "asia",
       "published_at": "Mon, 28 Dec 2026 04:47:46 GMT"
-    },
-    {
-      "title": "トランプ氏、AI半導体の輸出規制強化法案に「署名しない」　米中関係に「深刻な打撃」与えると",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cmpqqlyjjp9zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "north-america",
-      "published_at": "Mon, 28 Dec 2026 03:40:05 GMT"
-    },
-    {
-      "title": "ゼレンスキー氏、初のウクライナ製ミサイルのみ使用のロシア攻撃が成功と評価",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cq999y7n437xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "europe",
-      "published_at": "Mon, 28 Dec 2026 02:51:32 GMT"
-    },
-    {
-      "title": "ベイルートでヒズボラ軍事部門トップの葬儀　イスラエルが殺害",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/ck0ee4d25r02o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "middle-east",
-      "published_at": "Mon, 28 Dec 2026 04:38:34 GMT"
-    },
-    {
-      "title": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cwp88nzy6740o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "europe",
-      "published_at": "Sat, 26 Dec 2026 02:50:52 GMT"
     }
   ]
 }
