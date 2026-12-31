@@ -1,16 +1,43 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T01:51:15+00:00",
+  "updated_at": "2026-12-31T01:41:20+00:00",
   "source": "Official news RSS feeds",
   "items": [
     {
-      "title": "アメリカの対キューバ攻撃、「国際法違反」と国際社会　トランプ氏は「非常に好評」だったと反論",
+      "title": "米のキューバ攻撃を中ロが激しく非難、米は反論　国連安保理",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cq5yy0e7p2djo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/c6d992pd583wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "紛争",
       "region": "latin-america",
-      "published_at": "Tue, 29 Dec 2026 04:20:38 GMT"
+      "published_at": "Wed, 30 Dec 2026 02:16:34 GMT"
+    },
+    {
+      "title": "米グーグル、最先端AIモデルのコードが盗まれたと発表　クリスマスのハッキング攻撃で",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cqgll03enl5wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "global",
+      "published_at": "Wed, 30 Dec 2026 03:45:36 GMT"
+    },
+    {
+      "title": "イギリスはアメリカのキューバ攻撃を「支持できない」とバーナム首相",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cm622z6evw0zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "latin-america",
+      "published_at": "Wed, 30 Dec 2026 03:37:59 GMT"
+    },
+    {
+      "title": "米軍の攻撃後、キューバ住民が不安と恐怖をBBCに語る",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cm9wwpe47xwyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "latin-america",
+      "published_at": "Wed, 30 Dec 2026 03:44:24 GMT"
     },
     {
       "title": "キューバのドローンと兵器は脅威だとトランプ氏、専門家の意見は？",
@@ -31,15 +58,6 @@
       "published_at": "Tue, 29 Dec 2026 04:54:44 GMT"
     },
     {
-      "title": "「待ち望んでいた」、「キューバに手を出すな」……アメリカの攻撃への反応分かれる",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/watch/c9zrrn710znzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "latin-america",
-      "published_at": "Tue, 29 Dec 2026 04:41:15 GMT"
-    },
-    {
       "title": "プーチン大統領、ロシアの巡航ミサイルがフィンランド領空に侵入したと認める",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
       "url": "https://www.bbc.com/japanese/articles/cmy99dq0px75o?at_medium=RSS&at_campaign=rss",
@@ -49,40 +67,22 @@
       "published_at": "Tue, 29 Dec 2026 02:52:08 GMT"
     },
     {
-      "title": "トランプ氏、キューバ攻撃は「第1段階」で「終わりではない」　記者会見で説明",
+      "title": "アメリカの対キューバ攻撃、「国際法違反」と国際社会　トランプ氏は「非常に好評」だったと反論",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cwzddl9412jvo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/articles/cq5yy0e7p2djo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "紛争",
       "region": "latin-america",
-      "published_at": "Mon, 28 Dec 2026 17:14:57 GMT"
+      "published_at": "Tue, 29 Dec 2026 04:20:38 GMT"
     },
     {
-      "title": "アメリカ、キューバに「精密攻撃」を実施　トランプ氏が発表",
+      "title": "「待ち望んでいた」、「キューバに手を出すな」……アメリカの攻撃への反応分かれる",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cwgkkjppgkkyo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/japanese/watch/c9zrrn710znzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News 日本語",
       "category": "紛争",
       "region": "latin-america",
-      "published_at": "Mon, 28 Dec 2026 14:52:23 GMT"
-    },
-    {
-      "title": "植松聖死刑囚の刑執行、障害者施設「やまゆり園」で19人を殺害",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cq5yy7zg1jp5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Mon, 28 Dec 2026 11:57:48 GMT"
-    },
-    {
-      "title": "シンガポール、エヌビディアの取引先メガスピードを起訴　チップ密輸疑惑めぐり",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cr2kk580lekyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "asia",
-      "published_at": "Mon, 28 Dec 2026 04:47:46 GMT"
+      "published_at": "Tue, 29 Dec 2026 04:41:15 GMT"
     }
   ]
 }

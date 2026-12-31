@@ -1,70 +1,70 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T01:51:26+00:00",
+  "generated_at": "2026-12-31T01:41:31+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "アメリカのキューバ攻撃、国際法に違反か？",
+      "title": "米グーグル、最先端AIモデルのコードが盗まれたと発表　クリスマスのハッキング攻撃で",
       "category": "紛争",
       "source": "BBC News 日本語",
-      "published_at": "Tue, 29 Dec 2026 04:54:44 GMT",
-      "url": "https://www.bbc.com/japanese/watch/c5m22nedwk0do?at_medium=RSS&at_campaign=rss"
+      "published_at": "Wed, 30 Dec 2026 03:45:36 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cqgll03enl5wo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "「待ち望んでいた」、「キューバに手を出すな」……アメリカの攻撃への反応分かれる",
+      "title": "米軍の攻撃後、キューバ住民が不安と恐怖をBBCに語る",
       "category": "紛争",
       "source": "BBC News 日本語",
-      "published_at": "Tue, 29 Dec 2026 04:41:15 GMT",
-      "url": "https://www.bbc.com/japanese/watch/c9zrrn710znzo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Wed, 30 Dec 2026 03:44:24 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cm9wwpe47xwyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "キューバのドローンと兵器は脅威だとトランプ氏、専門家の意見は？",
-      "category": "世界情勢",
+      "title": "イギリスはアメリカのキューバ攻撃を「支持できない」とバーナム首相",
+      "category": "紛争",
       "source": "BBC News 日本語",
-      "published_at": "Tue, 29 Dec 2026 04:24:17 GMT",
-      "url": "https://www.bbc.com/japanese/articles/ck1ww0jgjgxeo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Wed, 30 Dec 2026 03:37:59 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cm622z6evw0zo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
     {
       "label": "株式",
       "value": "上昇 4・下落 1・横ばい 0",
-      "detail": "最大変動：TOPIX連動ETF（参考値） +1.72%"
+      "detail": "最大変動：TOPIX連動ETF（参考値） +1.37%"
     },
     {
       "label": "暗号資産",
-      "value": "上昇 0・下落 4・横ばい 0",
-      "detail": "最大変動：XRP -2.46%"
+      "value": "上昇 4・下落 0・横ばい 0",
+      "detail": "最大変動：Ethereum +5.80%"
     },
     {
       "label": "市場心理",
-      "value": "10 / 100",
+      "value": "19 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "162.723 JPY",
-      "detail": "前日比 +0.56%"
+      "value": "162.315 JPY",
+      "detail": "前日比 +0.25%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "アメリカのキューバ攻撃、国際法に違反か？",
+      "detail": "米グーグル、最先端AIモデルのコードが盗まれたと発表　クリスマスのハッキング攻撃で",
       "meta": "紛争・BBC News 日本語",
       "level": "normal"
     },
     {
       "title": "株式市場の最大変動",
-      "detail": "TOPIX連動ETF（参考値）が前日比+1.72%です。",
+      "detail": "TOPIX連動ETF（参考値）が前日比+1.37%です。",
       "meta": "取得対象の中で絶対値が最大",
       "level": "normal"
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは10（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは19（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2026-12-30T01:51:15+00:00",
-    "market": "2026-12-30T01:51:26+00:00"
+    "news": "2026-12-31T01:41:20+00:00",
+    "market": "2026-12-31T01:41:31+00:00"
   }
 }
