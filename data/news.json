@@ -1,8 +1,44 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T01:41:20+00:00",
+  "updated_at": "2027-01-01T01:53:24+00:00",
   "source": "Official news RSS feeds",
   "items": [
+    {
+      "title": "ニュージーランドやオーストラリアで2027年始まる、花火で祝う人々",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c6q880d85449o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "oceania",
+      "published_at": "Thu, 31 Dec 2026 13:28:49 GMT"
+    },
+    {
+      "title": "ウクライナとロシア、2度目の48時間停戦が始まる",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c6qxx44pen0xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "europe",
+      "published_at": "Thu, 31 Dec 2026 02:49:49 GMT"
+    },
+    {
+      "title": "キューバは「帝国にひざまずかない」とディアス＝カネル大統領、アメリカに対する強硬姿勢崩さず",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/crwyy77x35nyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "latin-america",
+      "published_at": "Thu, 31 Dec 2026 02:33:29 GMT"
+    },
+    {
+      "title": "カシミールの村で大規模雪崩　少なくとも31人死亡、数十人が行方不明",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cw4gg2455p4do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Thu, 31 Dec 2026 13:59:45 GMT"
+    },
     {
       "title": "米のキューバ攻撃を中ロが激しく非難、米は反論　国連安保理",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
@@ -47,42 +83,6 @@
       "category": "世界情勢",
       "region": "latin-america",
       "published_at": "Tue, 29 Dec 2026 04:24:17 GMT"
-    },
-    {
-      "title": "アメリカのキューバ攻撃、国際法に違反か？",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/watch/c5m22nedwk0do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "latin-america",
-      "published_at": "Tue, 29 Dec 2026 04:54:44 GMT"
-    },
-    {
-      "title": "プーチン大統領、ロシアの巡航ミサイルがフィンランド領空に侵入したと認める",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cmy99dq0px75o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "europe",
-      "published_at": "Tue, 29 Dec 2026 02:52:08 GMT"
-    },
-    {
-      "title": "アメリカの対キューバ攻撃、「国際法違反」と国際社会　トランプ氏は「非常に好評」だったと反論",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cq5yy0e7p2djo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "latin-america",
-      "published_at": "Tue, 29 Dec 2026 04:20:38 GMT"
-    },
-    {
-      "title": "「待ち望んでいた」、「キューバに手を出すな」……アメリカの攻撃への反応分かれる",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/watch/c9zrrn710znzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "latin-america",
-      "published_at": "Tue, 29 Dec 2026 04:41:15 GMT"
     }
   ]
 }
