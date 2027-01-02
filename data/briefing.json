@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T01:53:35+00:00",
+  "generated_at": "2027-01-02T01:57:55+00:00",
   "mode": "rule_based",
   "mode_label": "ルールベース（AI未使用）",
   "ai_generated": false,
   "news_items": [
     {
-      "title": "カシミールの村で大規模雪崩　少なくとも31人死亡、数十人が行方不明",
+      "title": "ローマ教皇、チャウチャウの子犬「マックス」を迎え入れる",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Thu, 31 Dec 2026 13:59:45 GMT",
-      "url": "https://www.bbc.com/japanese/articles/cw4gg2455p4do?at_medium=RSS&at_campaign=rss"
+      "published_at": "Fri, 01 Jan 2027 06:27:14 GMT",
+      "url": "https://www.bbc.com/japanese/articles/cmreeqevlrgeo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "ニュージーランドやオーストラリアで2027年始まる、花火で祝う人々",
+      "title": "イギリス、2009年1月1日以降に生まれた人へのたばこ販売禁止　「無煙世代」の実現目指す",
       "category": "世界情勢",
       "source": "BBC News 日本語",
-      "published_at": "Thu, 31 Dec 2026 13:28:49 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c6q880d85449o?at_medium=RSS&at_campaign=rss"
+      "published_at": "Fri, 01 Jan 2027 05:55:56 GMT",
+      "url": "https://www.bbc.com/japanese/articles/crgqqvxx0w82o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "ウクライナとロシア、2度目の48時間停戦が始まる",
-      "category": "紛争",
+      "title": "トランプ氏、カナダ車への関税引き上げると発表　貿易戦争が激化か",
+      "category": "経済",
       "source": "BBC News 日本語",
-      "published_at": "Thu, 31 Dec 2026 02:49:49 GMT",
-      "url": "https://www.bbc.com/japanese/articles/c6qxx44pen0xo?at_medium=RSS&at_campaign=rss"
+      "published_at": "Fri, 01 Jan 2027 05:49:10 GMT",
+      "url": "https://www.bbc.com/japanese/articles/c9m22x2edx1do?at_medium=RSS&at_campaign=rss"
     }
   ],
   "market_snapshot": [
@@ -36,23 +36,23 @@
     {
       "label": "暗号資産",
       "value": "上昇 0・下落 4・横ばい 0",
-      "detail": "最大変動：XRP -3.37%"
+      "detail": "最大変動：Bitcoin -4.08%"
     },
     {
       "label": "市場心理",
-      "value": "19 / 100",
+      "value": "12 / 100",
       "detail": "極度の恐怖"
     },
     {
       "label": "ドル円",
-      "value": "162.750 JPY",
-      "detail": "前日比 +0.52%"
+      "value": "162.550 JPY",
+      "detail": "前日比 +0.40%"
     }
   ],
   "watch_points": [
     {
       "title": "最新ニュースを確認",
-      "detail": "カシミールの村で大規模雪崩　少なくとも31人死亡、数十人が行方不明",
+      "detail": "ローマ教皇、チャウチャウの子犬「マックス」を迎え入れる",
       "meta": "世界情勢・BBC News 日本語",
       "level": "normal"
     },
@@ -64,7 +64,7 @@
     },
     {
       "title": "Bitcoin市場心理",
-      "detail": "Fear & Greed Indexは19（極度の恐怖）です。",
+      "detail": "Fear & Greed Indexは12（極度の恐怖）です。",
       "meta": "Alternative.meの参考指標",
       "level": "alert"
     }
@@ -75,7 +75,7 @@
     "将来予測・売買判断・投資助言は生成していません。"
   ],
   "source_updated_at": {
-    "news": "2027-01-01T01:53:24+00:00",
-    "market": "2027-01-01T01:53:35+00:00"
+    "news": "2027-01-02T01:57:44+00:00",
+    "market": "2027-01-02T01:57:55+00:00"
   }
 }

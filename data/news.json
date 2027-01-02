@@ -1,8 +1,71 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T01:53:24+00:00",
+  "updated_at": "2027-01-02T01:57:44+00:00",
   "source": "Official news RSS feeds",
   "items": [
+    {
+      "title": "世界各地で2027年が始まる、英ロンドンの祝賀テーマは「希望と一体感」",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cw8rrgzr5z6eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Fri, 01 Jan 2027 03:49:14 GMT"
+    },
+    {
+      "title": "花火、ドローン、鐘の音……2027年迎えたお祝い",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/watch/cklyy1ez9qg6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Fri, 01 Jan 2027 04:35:43 GMT"
+    },
+    {
+      "title": "ロシアとウクライナ、さらに捕虜交換　一時停戦はおおむね維持",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c6y88elyj54lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "紛争",
+      "region": "europe",
+      "published_at": "Fri, 01 Jan 2027 03:42:23 GMT"
+    },
+    {
+      "title": "イギリス、2009年1月1日以降に生まれた人へのたばこ販売禁止　「無煙世代」の実現目指す",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/crgqqvxx0w82o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "europe",
+      "published_at": "Fri, 01 Jan 2027 05:55:56 GMT"
+    },
+    {
+      "title": "トランプ氏、カナダ車への関税引き上げると発表　貿易戦争が激化か",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/c9m22x2edx1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "経済",
+      "region": "north-america",
+      "published_at": "Fri, 01 Jan 2027 05:49:10 GMT"
+    },
+    {
+      "title": "インド・カシミールの大規模雪崩、死者が少なくとも60人に",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cmr44ng522qqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "asia",
+      "published_at": "Fri, 01 Jan 2027 04:20:06 GMT"
+    },
+    {
+      "title": "ローマ教皇、チャウチャウの子犬「マックス」を迎え入れる",
+      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
+      "url": "https://www.bbc.com/japanese/articles/cmreeqevlrgeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News 日本語",
+      "category": "世界情勢",
+      "region": "global",
+      "published_at": "Fri, 01 Jan 2027 06:27:14 GMT"
+    },
     {
       "title": "ニュージーランドやオーストラリアで2027年始まる、花火で祝う人々",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
@@ -13,15 +76,6 @@
       "published_at": "Thu, 31 Dec 2026 13:28:49 GMT"
     },
     {
-      "title": "ウクライナとロシア、2度目の48時間停戦が始まる",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c6qxx44pen0xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "europe",
-      "published_at": "Thu, 31 Dec 2026 02:49:49 GMT"
-    },
-    {
       "title": "キューバは「帝国にひざまずかない」とディアス＝カネル大統領、アメリカに対する強硬姿勢崩さず",
       "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
       "url": "https://www.bbc.com/japanese/articles/crwyy77x35nyo?at_medium=RSS&at_campaign=rss",
@@ -29,60 +83,6 @@
       "category": "世界情勢",
       "region": "latin-america",
       "published_at": "Thu, 31 Dec 2026 02:33:29 GMT"
-    },
-    {
-      "title": "カシミールの村で大規模雪崩　少なくとも31人死亡、数十人が行方不明",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cw4gg2455p4do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "global",
-      "published_at": "Thu, 31 Dec 2026 13:59:45 GMT"
-    },
-    {
-      "title": "米のキューバ攻撃を中ロが激しく非難、米は反論　国連安保理",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/c6d992pd583wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "latin-america",
-      "published_at": "Wed, 30 Dec 2026 02:16:34 GMT"
-    },
-    {
-      "title": "米グーグル、最先端AIモデルのコードが盗まれたと発表　クリスマスのハッキング攻撃で",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cqgll03enl5wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "global",
-      "published_at": "Wed, 30 Dec 2026 03:45:36 GMT"
-    },
-    {
-      "title": "イギリスはアメリカのキューバ攻撃を「支持できない」とバーナム首相",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cm622z6evw0zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "latin-america",
-      "published_at": "Wed, 30 Dec 2026 03:37:59 GMT"
-    },
-    {
-      "title": "米軍の攻撃後、キューバ住民が不安と恐怖をBBCに語る",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/cm9wwpe47xwyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "紛争",
-      "region": "latin-america",
-      "published_at": "Wed, 30 Dec 2026 03:44:24 GMT"
-    },
-    {
-      "title": "キューバのドローンと兵器は脅威だとトランプ氏、専門家の意見は？",
-      "summary": "見出しの詳細は、リンク先の情報源で確認してください。",
-      "url": "https://www.bbc.com/japanese/articles/ck1ww0jgjgxeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News 日本語",
-      "category": "世界情勢",
-      "region": "latin-america",
-      "published_at": "Tue, 29 Dec 2026 04:24:17 GMT"
     }
   ]
 }

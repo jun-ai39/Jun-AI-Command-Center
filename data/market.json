@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T01:53:35+00:00",
+  "updated_at": "2027-01-02T01:57:55+00:00",
   "stocks": [
     {
       "symbol": "^N225",
@@ -49,33 +49,33 @@
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 8009480.7464791555,
+      "price": 7679717.910164495,
       "currency": "JPY",
-      "change_percent": -3.08458,
+      "change_percent": -4.08395,
       "decimals": 0
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 258573.18050513775,
+      "price": 251955.64616796403,
       "currency": "JPY",
-      "change_percent": -2.88779,
+      "change_percent": -2.54231,
       "decimals": 0
     },
     {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 120.28099932589451,
+      "price": 117.44307470955734,
       "currency": "JPY",
-      "change_percent": -3.37392,
+      "change_percent": -2.41006,
       "decimals": 2
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 9692.935127119814,
+      "price": 9468.428041321697,
       "currency": "JPY",
-      "change_percent": -2.13671,
+      "change_percent": -2.36636,
       "decimals": 0
     }
   ],
@@ -83,17 +83,17 @@
     {
       "symbol": "USD/JPY",
       "name": "ドル円",
-      "price": 162.75,
+      "price": 162.55,
       "currency": "JPY",
-      "change_percent": 0.5206692731012181,
+      "change_percent": 0.3971415689253711,
       "decimals": 3
     },
     {
       "symbol": "EUR/JPY",
       "name": "ユーロ円",
-      "price": 171.545,
+      "price": 171.554,
       "currency": "JPY",
-      "change_percent": -0.9664066874880969,
+      "change_percent": -0.9612109526091203,
       "decimals": 3
     }
   ],
@@ -123,10 +123,10 @@
   "sentiment": {
     "name": "Crypto Fear & Greed Index",
     "scope": "Bitcoin market sentiment",
-    "value": 19,
+    "value": 12,
     "classification": "Extreme Fear",
     "classification_ja": "極度の恐怖",
-    "observed_at": "2027-01-01T00:00:00+00:00",
+    "observed_at": "2027-01-02T00:00:00+00:00",
     "source": "Alternative.me"
   }
 }
